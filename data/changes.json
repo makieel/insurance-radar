@@ -269,6 +269,50 @@
     "firstSeen": "2026-11-19"
   },
   {
+    "id": "c:insjournal:34184:ai",
+    "category": "general",
+    "title": "전세 계약 조기 종료 시 잔여 보증보험료 환급",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "12월부터",
+    "quote": "금융감독원과 SGI서울보증(서울보증보험)은 효력이 상실된 보증·신용보험 계약의 잔여 보험료를 소비자가 몰라서 찾아가지 못하는 사례를 막기 위해 보험료 찾아주기 방안을 마련해 12월부터 시행한다고 1일 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-11-30",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34184"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "c:insweek:73161:ai",
+    "category": "life",
+    "title": "생보사 저축성보험 연금전환 신청기간 확대 및 사전예약제",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "12월1일부터",
+    "quote": "올해 12월1일부터 시행 예정인 이번 개선의 핵심은 연금전환 신청기간 확대와 만기 전 사전예약이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-11-30",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73161"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-11-30"
+  },
+  {
     "id": "c:insjournal:34166:ai",
     "category": "life",
     "title": "라이나생명 건강보험 일부 특약 지급조건 변경",
@@ -2092,6 +2136,10 @@
       {
         "name": "보험신보",
         "url": "https://www.insweek.co.kr/news/articleView.html?idxno=72801"
+      },
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94035"
       }
     ],
     "origin": "ai",
