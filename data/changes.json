@@ -247,6 +247,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:110755:ai",
+    "category": "general",
+    "title": "보증·신용보험 미환급 보험료 찾아주기 방안 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "이달부터",
+    "quote": "1일 보험업계에 따르면 금융감독원은 SGI서울보증과 함께 보증·신용보험의 미환급 보험료 찾아주기 방안을 마련해 이달부터 시행한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-01",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110755"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-01"
+  },
+  {
     "id": "c:fss-press:249916:2026-12-01",
     "category": "general",
     "title": "저축성보험, 만기 후에도 최대 3년까지 연금으로 전환할 수 있습니다",
@@ -267,6 +289,98 @@
     "origin": "rule",
     "rate": null,
     "firstSeen": "2026-11-19"
+  },
+  {
+    "id": "c:insjournal:34193:ai",
+    "category": "auto",
+    "title": "보행자사고 변호사자문 특약 보장 범위 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "오는 12월 6일",
+    "quote": "DB손해보험은 누적가입 100만건 돌파에 대한 고객 성원에 보답하고 실질적인 보장혜택을 강화하기 위해 오는 12월 6일 책임개시 계약부터 보장 범위를 확대한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-01",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34193"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "c:insweek:73196:ai",
+    "category": "auto",
+    "title": "보행자사고 변호사자문 특약 보장 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "오는 6일",
+    "quote": "DB손보는 누적가입 100만건 돌파에 대한 고객 성원에 보답하고 실질적인 보장혜택을 강화하기 위해 오는 6일 책임개시 계약부터 보장 범위를 확대한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-01",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73196"
+      },
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110756"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "c:chosun:G43GEMRQMQ3WIMTFHFRTGOLBG4:ai",
+    "category": "general",
+    "title": "보증보험 미환급 보험료 환급 제도 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "다음 달부터",
+    "quote": "금융감독원은 서울보증보험과 협력하여 계약 조기 종료 시 소비자가 찾아가지 못한 보험료를 환급하는 제도 개선 방안을 다음 달부터 시행합니다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-11-30",
+    "sources": [
+      {
+        "name": "조선일보",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/11/30/G43GEMRQMQ3WIMTFHFRTGOLBG4/"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "c:chosun:GI3DGOJUG42DKMJXME3TIMBQHE:ai",
+    "category": "medical",
+    "title": "혈액암 및 혈우병 치료제 건강보험 급여 적용",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "12월부터",
+    "quote": "큐로셀의 국산 CAR-T 치료제 림카토와 한국화이자제약의 혈우병 치료제 하임파지가 12월부터 건강보험 급여를 적용받습니다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-11-30",
+    "sources": [
+      {
+        "name": "조선일보",
+        "url": "https://www.chosun.com/economy/science/2026/11/30/GI3DGOJUG42DKMJXME3TIMBQHE/"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-01"
   },
   {
     "id": "c:insjournal:34184:ai",

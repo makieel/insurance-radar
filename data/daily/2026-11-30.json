@@ -48,7 +48,7 @@
       "itemIds": [
         "fss-press:250091"
       ],
-      "summary": null,
+      "summary": "금융감독원과 우정사업본부가 우체국 소포상자를 활용해 민생금융범죄 피해 예방을 알리고 있어요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -72,7 +72,7 @@
       "itemIds": [
         "fss-press:250089"
       ],
-      "summary": null,
+      "summary": "전세 계약이 조기 종료되었다면 보험료도 환급받을 수 있어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -202,7 +202,7 @@
       "itemIds": [
         "insnews:94120"
       ],
-      "summary": null,
+      "summary": "KB손해보험이 가족이 드론을 조종하다 발생한 사고부터 에어쇼와 드론 경기 중 발생한 사고까지 보장하는 신규 특약을 탑재해 ‘KB드론배상책임보험’을 개정 출시했어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "rule",
@@ -250,7 +250,7 @@
       "itemIds": [
         "insnews:94070"
       ],
-      "summary": null,
+      "summary": "보험금청구권신탁을 활용하려는 수요가 늘어나면서 사망보험금에 한정된 현행 제도를 치매와 간병 등 생전에 지급되는 보험금까지 넓혀야 한다는 목소리가 커지고 있어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -706,7 +706,7 @@
       "itemIds": [
         "insweek:73189"
       ],
-      "summary": null,
+      "summary": "KB손해보험이 업계 처음으로 가족이 드론을 조종하다 발생한 사고부터 에어쇼와 드론 경기 중 발생한 사고까지 보장하는 특약을 탑재한 ‘KB드론배상책임보험’을 개정 출시했어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -1095,7 +1095,7 @@
       "itemIds": [
         "insweek:73161"
       ],
-      "summary": null,
+      "summary": "오는 12월 1일부터 저축성보험 만기보험금을 활용한 연금 전환 신청 기간이 만기일 당일에서 만기 후 최대 3년까지 확대돼요. 또한 만기 1년 전부터 연금 전환을 예약하고 만기 시 자동으로 전환되는 사전 예약제도가 도입돼요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -1119,7 +1119,7 @@
       "itemIds": [
         "insweek:73159"
       ],
-      "summary": null,
+      "summary": "11월부터 6개월간 기존 1·2세대 실손의보 가입자가 5세대 실손의보로 전환할 경우 3년간 보험료를 50% 할인받을 수 있어요. 이와 함께 일부 비급여 치료항목 보장을 제외하는 대신 보험료를 최대 35% 할인받는 선택형 할인특약도 도입돼요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -1239,7 +1239,7 @@
       "itemIds": [
         "insweek:73144"
       ],
-      "summary": null,
+      "summary": "보험연구원은 금융감독원과 오는 12월 3일 실손의료보험 30년 세미나를 개최해요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -1479,7 +1479,7 @@
       "itemIds": [
         "insjournal:34178"
       ],
-      "summary": null,
+      "summary": "직원 급여에서 공제한 4대 보험료 약 5300만원을 공단에 내지 않고 회사 운영자금으로 사용한 사업주에게 업무상 횡령죄를 적용할 수 있다는 대법원 판결이 나왔어요. 대법원은 2심 판결을 깨고 사건을 파기환송했어요.",
       "relevance": "high",
       "important": true,
       "relevanceBy": "ai",
@@ -1623,7 +1623,7 @@
       "itemIds": [
         "fins:110748"
       ],
-      "summary": null,
+      "summary": "금융감독원은 보증대상계약이 조기 종료됐을 때 소비자가 돌려받지 못한 보험료를 찾아주기 위해 안내를 강화해요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -1647,7 +1647,7 @@
       "itemIds": [
         "fins:110746"
       ],
-      "summary": null,
+      "summary": "KB손해보험이 가족의 드론 조종과 에어쇼 및 드론경기 중 배상책임을 보장하는 신규 특약을 출시했어요. 하루 가입 시 1만원 수준의 보험료로 최대 5억원까지 보장해요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -1671,7 +1671,7 @@
       "itemIds": [
         "fins:110744"
       ],
-      "summary": null,
+      "summary": "하나손해보험이 지난 23일부터 유병력자를 대상으로 암과 뇌·심장질환의 보장 영역을 구분해 심사하는 분리심사 플랜을 운영하고 있어요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -1743,7 +1743,7 @@
       "itemIds": [
         "chosun:G43GEMRQMQ3WIMTFHFRTGOLBG4"
       ],
-      "summary": null,
+      "summary": "금융감독원이 서울보증보험과 협력하여 계약 조기 종료 시 미환급 보험료를 환급하는 제도 개선 방안을 다음 달부터 시행해요. 12월부터는 신규 계약 상품설명서에 환급 절차 명시가 의무화돼요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -1767,7 +1767,7 @@
       "itemIds": [
         "chosun:G43TGOBSG44DEY3BGMYWEOJYHA"
       ],
-      "summary": null,
+      "summary": "금융 당국이 유튜브 보험 광고에 대한 첫 제재를 단행했어요. 심미필 및 필수 사항 누락 행위를 적발해 과태료와 업무 정지를 처분했어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -1815,7 +1815,7 @@
       "itemIds": [
         "yna:AKR20261130078300002"
       ],
-      "summary": null,
+      "summary": "전세계약 등 보증 대상 계약이 효력을 상실했을 때 잔여 보증보험료를 찾아갈 수 있도록 소비자 안내가 강화돼요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",

@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T00:57:23.501Z",
+  "groups": [
+    {
+      "id": "g:insweek:73196",
+      "topic": "auto",
+      "kind": "press",
+      "title": "DB손해보험, ‘보행자사고 변호사자문 특약’ 누적가입 100만건 돌파",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73196",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73196"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34193"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110756"
+        }
+      ],
+      "itemIds": [
+        "insweek:73196",
+        "insjournal:34193",
+        "fins:110756"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73197",
+      "topic": "general",
+      "kind": "press",
+      "title": "NH농협생명, 제8차 농촌의료지원사업 실시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73197",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73197"
+        }
+      ],
+      "itemIds": [
+        "insweek:73197"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110755",
+      "topic": "general",
+      "kind": "press",
+      "title": "전세보증보험 중도해지율 4.8%…금감원, 미환급 보험료 찾아준다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110755",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110755"
+        }
+      ],
+      "itemIds": [
+        "fins:110755"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110747",
+      "topic": "medical",
+      "kind": "press",
+      "title": "자발적 전환 더딘 5세대 실손…재가입 대상은 급증",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110747",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110747"
+        }
+      ],
+      "itemIds": [
+        "fins:110747"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94138",
+      "topic": "life",
+      "kind": "press",
+      "title": "치매 인구 100만 시대… NH농협금융, 금융안전망 넓히는 ‘안심돌봄’ 실험",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94138",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94138"
+        }
+      ],
+      "itemIds": [
+        "insnews:94138"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94130",
+      "topic": "general",
+      "kind": "press",
+      "title": "전세계약 일찍 끝나면 보증보험료도 환급… 안내체계 개선",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94130",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94130"
+        }
+      ],
+      "itemIds": [
+        "insnews:94130"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73195",
+      "topic": "industry",
+      "kind": "press",
+      "title": "DB생명, ‘2026년 금융소비자보호 GA 동행 간담회’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73195",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73195"
+        }
+      ],
+      "itemIds": [
+        "insweek:73195"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73194",
+      "topic": "general",
+      "kind": "press",
+      "title": "금융당국, 불법 보험광고 철퇴···금소법 시행 후 첫 제재",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73194",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73194"
+        }
+      ],
+      "itemIds": [
+        "insweek:73194"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34187",
+      "topic": "general",
+      "kind": "press",
+      "title": "[발행인 칼럼] 수수료 깎인 자리, 소비자의 ‘치즈’는 어디로 갔을까",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34187",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34187"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34187"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34185",
+      "topic": "life",
+      "kind": "press",
+      "title": "DB손보, '5만원 PASS'로 수술·간병 연계 완화…암 1억6000만원·순환계 6000만원까지 보장 확대(영상+)",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34185",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-01",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34185"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34185"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": false,
+      "count": 0,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: The operation was aborted due to timeout",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 145건)",
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}
