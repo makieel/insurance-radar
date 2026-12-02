@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T01:07:46.834Z",
+  "groups": [
+    {
+      "id": "g:insweek:73207",
+      "topic": "general",
+      "kind": "press",
+      "title": "NH농협손해보험, '제2차 소비자권익보호위원회' 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73207",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73207"
+        }
+      ],
+      "itemIds": [
+        "insweek:73207"
+      ],
+      "summary": "NH농협손해보험은 지난 1일 본사에서 제2차 소비자권익보호위원회를 개최했어요. 외부위원 7명이 참석해 디지털 금융 환경 변화에 따른 소비자 보호 방안과 AI 서비스 공정성 등을 점검했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73206",
+      "topic": "industry",
+      "kind": "press",
+      "title": "현대해상, 연말 가족행사 '온 동네가 초대합니다' 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73206",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73206"
+        }
+      ],
+      "itemIds": [
+        "insweek:73206"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34214",
+      "topic": "general",
+      "kind": "press",
+      "title": "음주운전 경험률 조사 이래 최저...숙취운전 예방 의식은 여전히 미흡",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34214",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34214"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34214"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:hanwha:3584",
+      "topic": "general",
+      "kind": "insurer",
+      "title": "한화금융 PLUS, 63빌딩 경험을 한곳에 담은 ‘PLUS 63 멤버십’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3584",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "한화생명",
+          "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3584"
+        },
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94142"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73201"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34199"
+        }
+      ],
+      "itemIds": [
+        "hanwha:3584",
+        "insnews:94142",
+        "insweek:73201",
+        "insjournal:34199"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94165",
+      "topic": "general",
+      "kind": "press",
+      "title": "한화생명, 외부 공격으로 해킹 사고… “재발 방지 최선”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94165",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94165"
+        }
+      ],
+      "itemIds": [
+        "insnews:94165"
+      ],
+      "summary": "한화생명은 다이렉트 홈페이지에서 외부의 비인가 접근으로 고객과 보험설계사 288명의 개인정보가 유출되는 사고가 발생했어요. 회사는 즉시 관련 IP를 차단하고 해당 서비스를 중단했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94145",
+      "topic": "industry",
+      "kind": "press",
+      "title": "신한라이프, 고객 의견 반영해 보험 안내 개선… ‘고객컨설턴트 발표회’ 개최",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94145",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94145"
+        }
+      ],
+      "itemIds": [
+        "insnews:94145"
+      ],
+      "summary": "신한라이프는 지난달 30일 고객컨설턴트 발표회를 열고 고객 제안을 반영해 보험금 지급 조건과 보장 내용 안내를 개선했어요. 장기요양과 치매 진단 기준은 도표로 정리하고 변액연금보험 안내장의 원금 손실 가능성 표시는 강화했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94140",
+      "topic": "auto",
+      "kind": "press",
+      "title": "DB손보 ‘보행자사고 변호사자문 특약’ 가입 100만건 돌파",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94140",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94140"
+        }
+      ],
+      "itemIds": [
+        "insnews:94140"
+      ],
+      "summary": "DB손해보험은 오는 6일 책임개시 계약부터 보행자사고 변호사자문비용 지원 특약의 보장을 사고당 최대 50만원씩 보험기간 중 두 차례까지 확대해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73200",
+      "topic": "industry",
+      "kind": "press",
+      "title": "대산농촌재단, ‘제2회 대산농촌포럼’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73200",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73200"
+        }
+      ],
+      "itemIds": [
+        "insweek:73200"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73199",
+      "topic": "industry",
+      "kind": "press",
+      "title": "신한라이프, ‘고객컨설턴트 발표회’ 개최···고객목소리 듣고 서비스 개선",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73199",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73199"
+        }
+      ],
+      "itemIds": [
+        "insweek:73199"
+      ],
+      "summary": "신한라이프는 고객컨설턴트 발표회를 개최해 고객이 제안한 개선점을 상품과 서비스에 반영했어요. 장기요양 보험금 지급 조건과 치매 진단 평가 기준을 도표로 설명하고, 항암치료비 지급금액과 보장 횟수를 요약표에 표시했어요. 변액연금보험 안내장에는 원금손실 가능성을 더 눈에 띄게 표시하고 펀드 위험등급 안내를 강화했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73198",
+      "topic": "general",
+      "kind": "press",
+      "title": "푸본현대생명, 이사회 대상 ‘금융윤리·내부통제’ 교육 실시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73198",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73198"
+        }
+      ],
+      "itemIds": [
+        "insweek:73198"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34204",
+      "topic": "general",
+      "kind": "press",
+      "title": "AI가 금융상품 추천부터 가입까지 실증…금융당국, '망분리·데이터·판매규제' 대수술",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34204",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34204"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34204"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34201",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성화재, 투석 월 최대 50만원·천자 30만원…간·폐·신장 치료비 ‘6개월 배타적 사용권’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34201",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34201"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34201"
+      ],
+      "summary": "삼성화재는 간·폐·신장질환의 반복치료 보장을 강화하고 6개월 배타적 사용권을 확보했어요. 특정 간·폐·신장질환 통합치료비는 표준형 기준 연간 최대 1억원까지 보장해요. 투석, 인공호흡 등은 월 1회 한도로 50만원을, 천자와 배액술 등은 월 1회 한도로 30만원을 보장해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34195",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[기자의 눈] ‘신계약비’에서 ‘계약체결비용’으로… 보험사 영업비가 ‘소비자와 설계사의 거래 비용’ 됐다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34195",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34195"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34195"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34200",
+      "topic": "general",
+      "kind": "press",
+      "title": "폐업 등으로 못 찾은 퇴직연금 1710억원… 금융당국·업권 ‘비대면 청구·환급’ 총력",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34200",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34200"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34200"
+      ],
+      "summary": "고용노동부와 금융위원회 등은 이달부터 미청구 퇴직연금 찾아주기 캠페인을 실시해요. 가입자는 계좌정보통합관리서비스 홈페이지와 모바일 앱에서 미청구 적립금을 조회할 수 있어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34198",
+      "topic": "general",
+      "kind": "press",
+      "title": "메리츠화재, 2·3종 수술비 한도 ‘추가 상향’… 체증형 최대 2배·순환계 치료비 연 1억3000만원",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34198",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34198"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34198"
+      ],
+      "summary": "메리츠화재는 질병과 상해 1~5종 수술비 가입한도를 높이고 순환계 및 암 통합치료비 보장을 강화했어요. 12월에는 2종 수술비 한도를 50만원으로, 3종은 300만원으로 상향했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:hanwha:3582",
+      "topic": "general",
+      "kind": "insurer",
+      "title": "한화생명, ‘위케어리셋’ 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3582",
+      "published": "2026-11-27",
+      "firstSeen": "2026-12-02",
+      "sources": [
+        {
+          "name": "한화생명",
+          "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3582"
+        }
+      ],
+      "itemIds": [
+        "hanwha:3582"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 503 for http://www.fins.co.kr/news/articleView.html?idxno=110779",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": false,
+      "count": 0,
+      "error": "The operation was aborted due to timeout",
+      "note": "과거 기사 수집 중단: The operation was aborted due to timeout",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}
