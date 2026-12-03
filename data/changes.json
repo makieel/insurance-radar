@@ -247,6 +247,50 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:110806:ai",
+    "category": "life",
+    "title": "IRP 온라인 계좌전환서비스 내년 전면 도입",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "금융감독원이 보험사를 포함한 퇴직연금사업자의 개인형퇴직연금(IRP) 온라인 계좌전환서비스를 내년 전면 도입하는 방안을 추진한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-03",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110806"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "c:insjournal:34238:ai",
+    "category": "life",
+    "title": "건강보험 보장한도 비경증 질환까지 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2027년",
+    "quote": "개정 기준은 2027년 신계약부터 적용할 예정으로, 기존 가입계약의 보장금액이 자동으로 줄어드는 것은 아니다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-03",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34238"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-03"
+  },
+  {
     "id": "c:fins:110755:ai",
     "category": "general",
     "title": "보증·신용보험 미환급 보험료 찾아주기 방안 시행",
