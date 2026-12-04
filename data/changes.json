@@ -269,6 +269,28 @@
     "firstSeen": "2026-12-03"
   },
   {
+    "id": "c:fins:110812:ai",
+    "category": "medical",
+    "title": "내년 건강보험 예산 15조4662억원으로 확정",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "내년도 보건복지부 소관 건강보험 부문 예산이 올해보다 8% 증가한 15조4,662억원으로 확정됐다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-03",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110812"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-04"
+  },
+  {
     "id": "c:insjournal:34238:ai",
     "category": "life",
     "title": "건강보험 보장한도 비경증 질환까지 확대",

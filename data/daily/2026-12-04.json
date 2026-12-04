@@ -1,0 +1,829 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:29:40.899Z",
+  "groups": [
+    {
+      "id": "g:insnews:94236",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험개발원, 연탄으로 전하는 온기… 지역 이웃 겨울나기 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94236",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94236"
+        }
+      ],
+      "itemIds": [
+        "insnews:94236"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73250",
+      "topic": "general",
+      "kind": "press",
+      "title": "교보생명, 우수고객 초청 ‘살롱 드 교보’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73250",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73250"
+        }
+      ],
+      "itemIds": [
+        "insweek:73250"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73240",
+      "topic": "general",
+      "kind": "press",
+      "title": "흥국생명, 연말연시 보이스피싱 예방교육 실시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73240",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73240"
+        }
+      ],
+      "itemIds": [
+        "insweek:73240"
+      ],
+      "summary": "흥국생명은 지난 3일 마포노인종합복지관에서 지역 어르신 100여명을 대상으로 연말연시 4대 피싱 수법과 예방법을 다루는 찾아가는 보이스피싱 예방교육을 진행했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73239",
+      "topic": "general",
+      "kind": "press",
+      "title": "ABL생명, ‘소비자보호의 날’ 맞아 소비자보호 실천 강화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73239",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73239"
+        }
+      ],
+      "itemIds": [
+        "insweek:73239"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73226",
+      "topic": "medical",
+      "kind": "press",
+      "title": "금융감독원·보험연구원, 실손의료보험 정책 토론회 진행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73226",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73226"
+        }
+      ],
+      "itemIds": [
+        "insweek:73226"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34258",
+      "topic": "life",
+      "kind": "press",
+      "title": "기존 보험 그대로, 보장은 더 얹는다…건강보험시장 ‘추가 보장’ 경쟁, 수술비 최대 2배·간병 365일",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34258",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34258"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34258"
+      ],
+      "summary": "메리츠화재는 질병 및 상해 1~5종 체증형 수술비와 반복수술 추가 보장을 결합해 수술 횟수에 따라 보험금이 단계적으로 증가하며 약관 체증한도 도달 시 최대 2배를 지급해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34264",
+      "topic": "general",
+      "kind": "press",
+      "title": "아파트 누수 보장 2배로 키웠다…삼성화재, 모니모 전용 ‘주택화재플랜’ 출시",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34264",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34264"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34264"
+      ],
+      "summary": "삼성화재는 지난 11월 17일 모니모 전용 주택화재플랜을 출시하고 준공 후 10년 이내 아파트의 급배수시설 누출손해 가입금액을 기존 500만 원에서 최대 1,000만 원으로 두 배 확대했어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34259",
+      "topic": "general",
+      "kind": "press",
+      "title": "법인대상 ‘경영인정기·종신보험’계약 마무리 주의해야… 까딱하면 민원·불완전판매 우려",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34259",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34259"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34259"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34256",
+      "topic": "industry",
+      "kind": "press",
+      "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34256",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34256"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34256"
+      ],
+      "summary": "보험 판매수수료 분급제 시행을 한 달 앞두고 제도의 전면 재검토와 보험설계사의 권익 보호를 요구하는 국민동의청원이 등장했어요. 지난 2일 공개된 전국 보험설계사 권익보호에 관한 청원의 동의자 수는 4일 오전 3만3604명으로 집계됐으며, 동의기간은 내년 1월 1일까지예요. 금융당국은 내년 1월부터 2028년까지 4년 분급제를 시행하고, 2029년 1월부터는 7년 분급제를 적용할 예정이에요.",
+      "relevance": "high",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34253",
+      "topic": "life",
+      "kind": "press",
+      "title": "[팩트체크] 월 보험료 다른 ‘투스텝 종신보험’도… 10년 유지·계약자별 합산 1억원 이하 땐 비과세",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34253",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34253"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34253"
+      ],
+      "summary": "NH농협생명의 투스텝NH종신보험처럼 첫 5년에 보험료의 83%를 내고 6년 차부터 월 보험료가 줄어들더라도, 10년간 유지하고 계약자별 합산 1억원 이하면 보험차익에 비과세 혜택을 받아요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110817",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성화재, 준공 10년 이내 아파트 누수 보장 2배 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110817",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110817"
+        }
+      ],
+      "itemIds": [
+        "fins:110817"
+      ],
+      "summary": "삼성화재는 지난달 17일 모니모 전용 주택화재플랜을 출시하며 준공 후 10년 이내 아파트의 급배수시설 누출손해 가입금액을 기존 500만원에서 최대 1,000만원으로 확대했어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110816",
+      "topic": "general",
+      "kind": "press",
+      "title": "ABL생명, 완전판매 점검 연 8회로 확대…소비자보호 강화",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110816",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110816"
+        }
+      ],
+      "itemIds": [
+        "fins:110816"
+      ],
+      "summary": "ABL생명은 전속설계사 채널의 완전판매 교육과 현장점검을 기존 연 2회에서 연 8회로 확대하고, 금융소비자보호 내부통제 자체점검 주기를 반기 1회에서 분기 1회로 단축했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110814",
+      "topic": "life",
+      "kind": "press",
+      "title": "간병보험도 제3자 리스크 부각 ...감독 강화되나",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110814",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110814"
+        }
+      ],
+      "itemIds": [
+        "fins:110814"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110813",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 자본관리, 사옥 팔고 후순위채 찍고",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110813",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110813"
+        }
+      ],
+      "itemIds": [
+        "fins:110813"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261204121900008",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성증권, 정보유출 고객에 인당 3만원·보상보험 지원",
+      "url": "https://www.yna.co.kr/view/AKR20261204121900008",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204121900008"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261204121900008"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94227",
+      "topic": "general",
+      "kind": "press",
+      "title": "신한금융, 차기 은행장에 김정남 신한펀드파트너스 대표 내정",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94227",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94227"
+        }
+      ],
+      "itemIds": [
+        "insnews:94227"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94221",
+      "topic": "medical",
+      "kind": "press",
+      "title": "실손보험 운영 성과·한계 진단… 백서 발간하고 과제 논의",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94221",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94221"
+        }
+      ],
+      "itemIds": [
+        "insnews:94221"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94220",
+      "topic": "general",
+      "kind": "press",
+      "title": "KB손보, 도서산간지역 어르신 금융안전·디지털 교육 성료… ‘지역사회 상생’ 실천",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94220",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94220"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34249"
+        }
+      ],
+      "itemIds": [
+        "insnews:94220",
+        "insjournal:34249"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73225",
+      "topic": "general",
+      "kind": "press",
+      "title": "한화생명, 퇴직연금 저위험 디폴트옵션 1년 수익률 1위",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73225",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73225"
+        }
+      ],
+      "itemIds": [
+        "insweek:73225"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73221",
+      "topic": "general",
+      "kind": "press",
+      "title": "KB손해보험, 고령층 대상 '금융범죄ㆍ디지털 문해력 교육' 진행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73221",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73221"
+        }
+      ],
+      "itemIds": [
+        "insweek:73221"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73214",
+      "topic": "industry",
+      "kind": "press",
+      "title": "NH농협손해보험, '2026 사랑의 김장김치 나눔 행사' 실시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73214",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73214"
+        }
+      ],
+      "itemIds": [
+        "insweek:73214"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73213",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성화재, 특정 간·폐·신장질환 장기보조·특정약물치료비 배타적사용권 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73213",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73213"
+        }
+      ],
+      "itemIds": [
+        "insweek:73213"
+      ],
+      "summary": "삼성화재는 지난 10월 12일 출시한 THE FIT 상품의 특정 간·폐·신장질환 장기보조치료비와 특정약물치료비에 대해 각각 6개월의 배타적사용권을 획득했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73223",
+      "topic": "general",
+      "kind": "press",
+      "title": "에이플러스에셋, 성평등가족부 ‘가족친화기업’ 인증 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73223",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73223"
+        }
+      ],
+      "itemIds": [
+        "insweek:73223"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73222",
+      "topic": "general",
+      "kind": "press",
+      "title": "신한라이프, ‘지배구조 최우수기업’ 선정",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73222",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73222"
+        }
+      ],
+      "itemIds": [
+        "insweek:73222"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34252",
+      "topic": "industry",
+      "kind": "press",
+      "title": "‘대주주 1주=일반주주 1주’…메리츠 김용범 주도 ‘자본시장 대전환위원회’ 출범",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34252",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34252"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34252"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110812",
+      "topic": "life",
+      "kind": "press",
+      "title": "내년 건강보험 예산 15조4,662억원…전년比 8%↑",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110812",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110812"
+        }
+      ],
+      "itemIds": [
+        "fins:110812"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110809",
+      "topic": "general",
+      "kind": "press",
+      "title": "배성완 하나손보 대표 연임 성공…하나생명은?",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110809",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110809"
+        }
+      ],
+      "itemIds": [
+        "fins:110809"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 88,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 13,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}
