@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T20:16:13.547Z",
+  "groups": [
+    {
+      "id": "g:insnews:94248",
+      "topic": "general",
+      "kind": "press",
+      "title": "하나금융, 남궁원 하나생명 사장 연임 추천… 경영 연속성에 무게",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94248",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94248"
+        }
+      ],
+      "itemIds": [
+        "insnews:94248"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94240",
+      "topic": "general",
+      "kind": "press",
+      "title": "기후위기에 금융권 추가 손실 31조원 추정… 손보사 건전성 관리 과제",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94240",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94240"
+        }
+      ],
+      "itemIds": [
+        "insnews:94240"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94245",
+      "topic": "general",
+      "kind": "press",
+      "title": "증안펀드 출자 확대 논의… 보험·은행·증권 재무부담은 제한적",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94245",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94245"
+        }
+      ],
+      "itemIds": [
+        "insnews:94245"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73273",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성화재, 모니모 전용 ‘주택화재플랜’ 출시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73273",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73273"
+        }
+      ],
+      "itemIds": [
+        "insweek:73273"
+      ],
+      "summary": "삼성화재는 지난 11월17일 삼성금융 통합 플랫폼 모니모 고객을 위한 전용 상품 ‘주택화재플랜’을 출시했어요. 준공 후 10년 이내 아파트의 급배수시설 누출손해 가입금액을 기존 500만원에서 최대 1000만원으로 확대했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110819",
+      "topic": "life",
+      "kind": "press",
+      "title": "즉시연금 분쟁 8년 만에 종결…생보사 370억 자율보상",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110819",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110819"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204169200002"
+        }
+      ],
+      "itemIds": [
+        "fins:110819",
+        "yna:AKR20261204169200002"
+      ],
+      "summary": "17개 생보사는 즉시연금 판매 당시 최저보증금액으로 제시했던 금액과 실제 지급액 간 차액 370억원을 자율적으로 보상하기로 했어요. 별도로 300억원 규모의 상생기금도 조성할 예정이에요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": false,
+      "count": 0,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": false,
+      "count": 0,
+      "error": "The operation was aborted due to timeout",
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}
