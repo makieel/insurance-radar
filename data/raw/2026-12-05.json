@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-04T20:16:13.547Z",
+  "generatedAt": "2026-12-05T05:55:01.511Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -5216,6 +5216,114 @@
       "published": "2026-12-04",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "hanwha:3585",
+      "source": "hanwha",
+      "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 상품 수익률 ‘전체 사업자 1위’",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3585",
+      "published": "2026-12-03",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3584",
+      "source": "hanwha",
+      "title": "한화금융 PLUS, 63빌딩 경험을 한곳에 담은 ‘PLUS 63 멤버십’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3584",
+      "published": "2026-12-01",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3582",
+      "source": "hanwha",
+      "title": "한화생명, ‘위케어리셋’ 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3582",
+      "published": "2026-11-27",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3581",
+      "source": "hanwha",
+      "title": "한화생명, IRP 상품 매도 없이 연금 받는 ‘분할연금’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3581",
+      "published": "2026-11-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3580",
+      "source": "hanwha",
+      "title": "한화생명, 증여 자산관리 앱 「PLUS 파이」 전면 개편",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3580",
+      "published": "2026-11-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3578",
+      "source": "hanwha",
+      "title": "3040 자산가, 부동산보다 금융투자상품 물려준다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3578",
+      "published": "2026-11-17",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3575",
+      "source": "hanwha",
+      "title": "한화금융, 뉴욕 월가의 미래 이끌 인재 키운다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3575",
+      "published": "2026-11-16",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3576",
+      "source": "hanwha",
+      "title": "한화생명, 자립준비·가족돌봄청년의 ‘첫 목돈’ 만든다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3576",
+      "published": "2026-11-15",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3574",
+      "source": "hanwha",
+      "title": "한화생명, 「보조기기 지원금특약」 배타적사용권 획득",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3574",
+      "published": "2026-11-13",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110823",
+      "source": "fins",
+      "title": "보험사 제재보다 피해구제…감독기조 달라지나",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110823",
+      "published": "2026-12-05",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110822",
+      "source": "fins",
+      "title": "보험사 연말 자본확충 러시…흥국화재 최대 1,500억원 추진",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110822",
+      "published": "2026-12-05",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135112778",
+      "source": "donga",
+      "title": "강남에 집 두 채 있어도 불안하다…25년 재무설계사가 말하는 돈의 역설 [머니뷰 스페셜]",
+      "url": "https://www.donga.com/news/Economy/article/all/20261204/135112778/2",
+      "published": "2026-12-05",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5286,9 +5394,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -5343,7 +5451,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
@@ -5358,9 +5466,9 @@
     },
     {
       "source": "donga",
-      "ok": false,
-      "count": 0,
-      "error": "The operation was aborted due to timeout",
+      "ok": true,
+      "count": 1,
+      "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
