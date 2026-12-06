@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T15:10:45.751Z",
+  "generatedAt": "2026-12-06T05:42:35.061Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -6984,6 +6984,118 @@
       "published": "2026-03-12",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "hanwha:3585",
+      "source": "hanwha",
+      "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 상품 수익률 ‘전체 사업자 1위’",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3585",
+      "published": "2026-12-03",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3584",
+      "source": "hanwha",
+      "title": "한화금융 PLUS, 63빌딩 경험을 한곳에 담은 ‘PLUS 63 멤버십’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3584",
+      "published": "2026-12-01",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3582",
+      "source": "hanwha",
+      "title": "한화생명, ‘위케어리셋’ 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3582",
+      "published": "2026-11-27",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3581",
+      "source": "hanwha",
+      "title": "한화생명, IRP 상품 매도 없이 연금 받는 ‘분할연금’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3581",
+      "published": "2026-11-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3580",
+      "source": "hanwha",
+      "title": "한화생명, 증여 자산관리 앱 「PLUS 파이」 전면 개편",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3580",
+      "published": "2026-11-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3578",
+      "source": "hanwha",
+      "title": "3040 자산가, 부동산보다 금융투자상품 물려준다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3578",
+      "published": "2026-11-17",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3575",
+      "source": "hanwha",
+      "title": "한화금융, 뉴욕 월가의 미래 이끌 인재 키운다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3575",
+      "published": "2026-11-16",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3576",
+      "source": "hanwha",
+      "title": "한화생명, 자립준비·가족돌봄청년의 ‘첫 목돈’ 만든다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3576",
+      "published": "2026-11-15",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3574",
+      "source": "hanwha",
+      "title": "한화생명, 「보조기기 지원금특약」 배타적사용권 획득",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3574",
+      "published": "2026-11-13",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34270",
+      "source": "insjournal",
+      "title": "경영권 대신 ‘지분 15.7%’…日 다이이치, 유럽 보험·자산운용시장 공략",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34270",
+      "published": "2026-12-06",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34273",
+      "source": "insjournal",
+      "title": "스페인 마프레, 15억4000만 달러에 美 경쟁사 인수 추진…자동차·주택보험 ‘수평통합’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34273",
+      "published": "2026-12-06",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "chosun:ME2TSMRUMIZDSYRQGFRTKOBVME",
+      "source": "chosun",
+      "title": "쪼개고 깎고… 보험 수수료 분급제 앞두고 GA ‘부글부글’",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/06/ME2TSMRUMIZDSYRQGFRTKOBVME/",
+      "published": "2026-12-06",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -6993,7 +7105,7 @@
       "ok": true,
       "count": 61,
       "error": null,
-      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
       "disabled": false
     },
     {
@@ -7001,7 +7113,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7009,7 +7121,7 @@
       "ok": true,
       "count": 86,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7017,7 +7129,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7025,7 +7137,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "note": null,
       "disabled": false
     },
     {
@@ -7041,7 +7153,7 @@
       "ok": true,
       "count": 13,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7054,9 +7166,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://company.hanwhalife.com/api/comp/v1/get/press-releases",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -7103,7 +7215,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
@@ -7126,18 +7238,18 @@
     },
     {
       "source": "donga",
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 100건)",
+      "note": null,
       "disabled": false
     },
     {

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T15:10:45.751Z",
+  "generatedAt": "2026-12-06T05:42:35.061Z",
   "groups": [
     {
       "id": "g:fins:110824",
@@ -25,6 +25,54 @@
       "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34270",
+      "topic": "life",
+      "kind": "press",
+      "title": "경영권 대신 ‘지분 15.7%’…日 다이이치, 유럽 보험·자산운용시장 공략",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34270",
+      "published": "2026-12-06",
+      "firstSeen": "2026-12-06",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34270"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34270"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34273",
+      "topic": "general",
+      "kind": "press",
+      "title": "스페인 마프레, 15억4000만 달러에 美 경쟁사 인수 추진…자동차·주택보험 ‘수평통합’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34273",
+      "published": "2026-12-06",
+      "firstSeen": "2026-12-06",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34273"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34273"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
     }
   ],
   "status": [
@@ -33,7 +81,7 @@
       "ok": true,
       "count": 61,
       "error": null,
-      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
       "disabled": false
     },
     {
@@ -41,7 +89,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -49,7 +97,7 @@
       "ok": true,
       "count": 86,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -57,7 +105,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -65,7 +113,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "note": null,
       "disabled": false
     },
     {
@@ -81,7 +129,7 @@
       "ok": true,
       "count": 13,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -94,9 +142,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://company.hanwhalife.com/api/comp/v1/get/press-releases",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -143,7 +191,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
@@ -166,18 +214,18 @@
     },
     {
       "source": "donga",
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 100건)",
+      "note": null,
       "disabled": false
     },
     {
