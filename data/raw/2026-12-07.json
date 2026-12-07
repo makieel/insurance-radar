@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T15:11:35.060Z",
+  "generatedAt": "2026-12-07T06:03:44.103Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -4411,7 +4411,7 @@
     {
       "id": "insjournal:34250",
       "source": "insjournal",
-      "title": "[인사] 장병철 NH농협생명 신임 부사장…GA·전속·농축협 두루 거친 ‘영업통’",
+      "title": "[프로필] 장병철 NH농협생명 신임 부사장…GA·전속·농축협 두루 거친 ‘영업통’",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34250",
       "published": "2026-12-03",
       "hints": [
@@ -6993,6 +6993,1366 @@
       "published": "2026-03-12",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "fss-press:250359",
+      "source": "fss-press",
+      "title": "보험약관, 내가 가입한 것만 담아 얇아지고 쉬워집니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250359&menuNo=200218",
+      "published": "2026-12-07",
+      "hints": [
+        "보험상품분쟁1국/보험감독국/보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "261207_(보도자료) 보험약관, 내가 가입한 것만 담아 얇아지고 쉬워집니다.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f19445c5ce414eba91ff0f0c18b2da04&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261207_(보도자료) 보험약관, 내가 가입한 것만 담아 얇아지고 쉬워집니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f19445c5ce414eba91ff0f0c18b2da04&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "hanwha:3586",
+      "source": "hanwha",
+      "title": "한화금융, ‘중동 최대 금융 무대’ 선다… 2년 연속 아부다비금융주간(ADFW) 참여",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3586",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3585",
+      "source": "hanwha",
+      "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 상품 수익률 ‘전체 사업자 1위’",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3585",
+      "published": "2026-12-03",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3584",
+      "source": "hanwha",
+      "title": "한화금융 PLUS, 63빌딩 경험을 한곳에 담은 ‘PLUS 63 멤버십’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3584",
+      "published": "2026-12-01",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3582",
+      "source": "hanwha",
+      "title": "한화생명, ‘위케어리셋’ 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3582",
+      "published": "2026-11-27",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3581",
+      "source": "hanwha",
+      "title": "한화생명, IRP 상품 매도 없이 연금 받는 ‘분할연금’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3581",
+      "published": "2026-11-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3580",
+      "source": "hanwha",
+      "title": "한화생명, 증여 자산관리 앱 「PLUS 파이」 전면 개편",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3580",
+      "published": "2026-11-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3578",
+      "source": "hanwha",
+      "title": "3040 자산가, 부동산보다 금융투자상품 물려준다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3578",
+      "published": "2026-11-17",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3575",
+      "source": "hanwha",
+      "title": "한화금융, 뉴욕 월가의 미래 이끌 인재 키운다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3575",
+      "published": "2026-11-16",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3576",
+      "source": "hanwha",
+      "title": "한화생명, 자립준비·가족돌봄청년의 ‘첫 목돈’ 만든다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3576",
+      "published": "2026-11-15",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94262",
+      "source": "insnews",
+      "title": "우리은행 ‘우리WON인증서’, 한국인터넷진흥원장 표창 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94262",
+      "published": "2026-12-07",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94261",
+      "source": "insnews",
+      "title": "NH농협손보, 소비자패널 의견 반영해 상품·서비스 개선",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94261",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94260",
+      "source": "insnews",
+      "title": "DB생명, 1사1교 ‘금융교육 발전 지원금’ 전달",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94260",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94259",
+      "source": "insnews",
+      "title": "KB금융 ‘별방 수면회’ 성료… 음악과 이야기로 채운 크리스마스의 밤",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94259",
+      "published": "2026-12-07",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94258",
+      "source": "insnews",
+      "title": "신용회복위원회·금융산업공익재단, 신용상승 미취업청년 1074명에 ‘신용개선격려금’ 지급",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94258",
+      "published": "2026-12-07",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94257",
+      "source": "insnews",
+      "title": "화재보험협회, 경북 4개 전통시장서 ‘화재예방 교육’ 펼쳐",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94257",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94256",
+      "source": "insnews",
+      "title": "현대해상, 여주시에 ‘마음챌린지’ 기부금 1400만원 전달",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94256",
+      "published": "2026-12-07",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94254",
+      "source": "insnews",
+      "title": "무보, 방산 중소기업에 해외 시설 자금 900만 달러 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94254",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94255",
+      "source": "insnews",
+      "title": "대산문화재단, ‘제34회 대산문학상 시상식’ 개최… 시·소설·평론·번역 부문 시상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94255",
+      "published": "2026-12-07",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94253",
+      "source": "insnews",
+      "title": "삼성생명, ‘자동가입설계시스템’ 도입… 설계 시간 10초로 단축",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94253",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94251",
+      "source": "insnews",
+      "title": "한화금융, 2년 연속 ‘아부다비 파이낸스 위크’ 참가… 중동 금융시장 협력 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94251",
+      "published": "2026-12-07",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94252",
+      "source": "insnews",
+      "title": "메리츠화재, 서민금융진흥원 ‘사람 살리는 금융’ 캠페인 동참",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94252",
+      "published": "2026-12-07",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94226",
+      "source": "insnews",
+      "title": "[1160호 장영우의 만평]",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94226",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94223",
+      "source": "insnews",
+      "title": "실손의료보험 30년, 의료비 증가·과잉진료에 지속가능성 과제",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94223",
+      "published": "2026-12-07",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94214",
+      "source": "insnews",
+      "title": "[금융이슈 Summary] 기본자본비율 규제 앞둔 보험사 ‘무상감자’ 결정",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94214",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94209",
+      "source": "insnews",
+      "title": "고령자엔 작게 들리는 화재 비상방송… ‘음성명료도’ 기준 필요",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94209",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94208",
+      "source": "insnews",
+      "title": "메리츠화재, 장기인보험 시장 역성장에도 신계약 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94208",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94206",
+      "source": "insnews",
+      "title": "못 찾아간 퇴직연금 1710억원… 온라인 조회·청구 안내 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94206",
+      "published": "2026-12-07",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94204",
+      "source": "insnews",
+      "title": "금융권 AI 투자 전략 변화… 자체구축 늘리고 외부 위탁 축소",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94204",
+      "published": "2026-12-07",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94198",
+      "source": "insnews",
+      "title": "“암 앓았어도 뇌·심장 보장”, 보험업계 ‘분리심사’ 확산",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94198",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94193",
+      "source": "insnews",
+      "title": "[연중기획-새로운 리스크, 새로운 규제 ⑩] 수출 1조 달러 시대… 안전 거래의 출발점 ‘바이어 신용검증’",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94193",
+      "published": "2026-12-07",
+      "hints": [
+        "기획/연재"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94190",
+      "source": "insnews",
+      "title": "中 상하이, 과학기술보험 상품 126종 공개",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94190",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94189",
+      "source": "insnews",
+      "title": "중국인민재산보험, 상업용 위성 궤도운용보험 첫선",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94189",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94188",
+      "source": "insnews",
+      "title": "중국 혜민보험, 보장 확대·보험료 차등화로 지속가능성 모색",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94188",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94187",
+      "source": "insnews",
+      "title": "‘MS 365’ 서비스 장애로 보험손실 최대 5억 달러 전망",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94187",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94185",
+      "source": "insnews",
+      "title": "아시아 보험가입자 78% “고액 치료비 부담 감당 어려워”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94185",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94184",
+      "source": "insnews",
+      "title": "일본 9대 생명보험사 환헤지 비율 역대 최저… 엔화 약세 압력 확대 우려",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94184",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94180",
+      "source": "insnews",
+      "title": "[도서] ‘사고의 외주화’ 시대, 다시 읽는 철학자 러셀",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94180",
+      "published": "2026-12-07",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94176",
+      "source": "insnews",
+      "title": "금융권 AI 전환 속도… 서비스 실증·제도 정비 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94176",
+      "published": "2026-12-07",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94175",
+      "source": "insnews",
+      "title": "유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94175",
+      "published": "2026-12-07",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94174",
+      "source": "insnews",
+      "title": "시장안정 역할 커진 금융그룹… 자본 운용 부담 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94174",
+      "published": "2026-12-07",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94173",
+      "source": "insnews",
+      "title": "해외 카드 사용액 역대 최대… 은행권, 여행객 공략 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94173",
+      "published": "2026-12-07",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94172",
+      "source": "insnews",
+      "title": "‘돌봄 부담’ 여전, 장기요양 보완하는 민간보험",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94172",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94170",
+      "source": "insnews",
+      "title": "[기자의 눈] 한 해의 끝에서 돌아보는 금융의 온기",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94170",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94169",
+      "source": "insnews",
+      "title": "[이은옥의 보험 읽어주는 사람] 아이가 성인이 되면 보험도 점검해야 한다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94169",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94160",
+      "source": "insnews",
+      "title": "[데스크 칼럼] 소외는 비용으로 돌아온다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94160",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94154",
+      "source": "insnews",
+      "title": "제도 정착하기 전 또 규제… GA 업계 “시장 혼란 가중”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94154",
+      "published": "2026-12-07",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94144",
+      "source": "insnews",
+      "title": "[최수영의 과실비율 구조보기] 정체 고속도로 진로변경 차량 추돌… 법원 “4:6 책임”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94144",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94143",
+      "source": "insnews",
+      "title": "[강상삼의 부자들의 돈 인문학] 거지 마음, 부자 마음",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94143",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94136",
+      "source": "insnews",
+      "title": "[신문로] 버킷리스트에는 차마 담지 못했지만",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94136",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94134",
+      "source": "insnews",
+      "title": "[이종범의 60+Life story] 중년기 재취업, 새 직장 적응이 어려운 이유",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94134",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94133",
+      "source": "insnews",
+      "title": "[비즈파트너즈의 실전 법인영업] 가업승계공제 1000억원, 한도보다 먼저 따져봐야 할 것들",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94133",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94132",
+      "source": "insnews",
+      "title": "일본 사이버 공격 확산… 위탁업체발 보험사 정보유출 잇따라",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94132",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94131",
+      "source": "insnews",
+      "title": "일본보험업계, 고객 중심으로 사업모델 전환 과제",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94131",
+      "published": "2026-12-07",
+      "hints": [
+        "해외/제휴기사"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73286",
+      "source": "insweek",
+      "title": "보험사 가입한 특약만 담은 ‘맞춤형 약관’ 제공···어려운 의학·법률 용어 순화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73286",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73284",
+      "source": "insweek",
+      "title": "현대해상·SK, 청년 지역사회 문제 해결 ‘트레일마크 프론티어’ 1기 모집",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73284",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73283",
+      "source": "insweek",
+      "title": "DB생명, 특수학교 3개교에 1사1교 금융교육 발전 지원금 전달",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73283",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73282",
+      "source": "insweek",
+      "title": "대산문화재단, ‘제34회 대산문학상 시상식’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73282",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73279",
+      "source": "insweek",
+      "title": "화재보험협회, 경북 4개 전통시장 대상 화재예방 안전교육 진행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73279",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73281",
+      "source": "insweek",
+      "title": "한화금융, 중동 최대 금융행사 '아부다비금융주간(ADFW)' 참여",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73281",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73280",
+      "source": "insweek",
+      "title": "삼성생명, ‘자동가입설계시스템’ 오픈",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73280",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73278",
+      "source": "insweek",
+      "title": "김중현 메리츠화재 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73278",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73276",
+      "source": "insweek",
+      "title": "NH농협손해보험, ‘제13기 소비자패널 종합결과 발표회’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73276",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73275",
+      "source": "insweek",
+      "title": "현대해상, 여주시에 ‘마음챌린지’ 기부금 1400만원 전달",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73275",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73267",
+      "source": "insweek",
+      "title": "성공적 영업위한 고객관리시장 확대-연금보험의 진화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73267",
+      "published": "2026-12-07",
+      "hints": [
+        "영업/광장"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73266",
+      "source": "insweek",
+      "title": "현장컨설팅-‘나 홀로 가구’의 생존을 지키는 보험컨설팅[1]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73266",
+      "published": "2026-12-07",
+      "hints": [
+        "영업/광장"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73265",
+      "source": "insweek",
+      "title": "영업 25시-스스로의 힘으로 살아왔을까?",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73265",
+      "published": "2026-12-07",
+      "hints": [
+        "영업/광장"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73264",
+      "source": "insweek",
+      "title": "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73264",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73263",
+      "source": "insweek",
+      "title": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73263",
+      "published": "2026-12-07",
+      "hints": [
+        "영업/광장"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73262",
+      "source": "insweek",
+      "title": "신규판매 중단·계약관리업무 이관 증권사 방카슈랑스 소극적",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73262",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73259",
+      "source": "insweek",
+      "title": "고령운전자 초래 교통사고 증가세 지속··· 자보 가입자 건강관리 지원강화 필요",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73259",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73258",
+      "source": "insweek",
+      "title": "GA, ‘연말을 이웃과 더 따뜻하게’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73258",
+      "published": "2026-12-07",
+      "hints": [
+        "채널"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73257",
+      "source": "insweek",
+      "title": "KFG, ‘단기납 종신보험 영업전략’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73257",
+      "published": "2026-12-07",
+      "hints": [
+        "채널"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73256",
+      "source": "insweek",
+      "title": "한화생명금융서비스, ‘FP 성장프로그램 Vision 과정’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73256",
+      "published": "2026-12-07",
+      "hints": [
+        "채널"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73255",
+      "source": "insweek",
+      "title": "하나금융파인드, ‘대학생 금융전문가 양성과정’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73255",
+      "published": "2026-12-07",
+      "hints": [
+        "채널"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73254",
+      "source": "insweek",
+      "title": "토스인슈어런스, ‘사람 살리는 금융’ 캠페인 동참",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73254",
+      "published": "2026-12-07",
+      "hints": [
+        "채널"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73253",
+      "source": "insweek",
+      "title": "DB생명, ‘백년친구 더블업 암치료 보장보험’ 치료·회복 집중 설계",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73253",
+      "published": "2026-12-07",
+      "hints": [
+        "상품"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73252",
+      "source": "insweek",
+      "title": "특집-소비자보호인증설계사 '소비자보호 실천하는 전문가'",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73252",
+      "published": "2026-12-07",
+      "hints": [
+        "기획/특집"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73249",
+      "source": "insweek",
+      "title": "의료급여 수급자 실손의보 일시적 중지 소비자에 적합한 방안",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73249",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73248",
+      "source": "insweek",
+      "title": "생보 설계사 교육콘텐츠 활용 제고",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73248",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73247",
+      "source": "insweek",
+      "title": "연말 실적 최대화 신계약 증대 전력",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73247",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73246",
+      "source": "insweek",
+      "title": "KB라이프, 자회사GA 설계사 지원 강화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73246",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73245",
+      "source": "insweek",
+      "title": "‘보장금액한도 산정 가이드라인’ 개정 건강보험 보장구조 개편 분주",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73245",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73244",
+      "source": "insweek",
+      "title": "자율주행자동차 사고 신속·정확한 피해자보상",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73244",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73243",
+      "source": "insweek",
+      "title": "생명·손해보험협회, 자격시험 ‘정당하게’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73243",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73242",
+      "source": "insweek",
+      "title": "비만치료제 건보 적용 실손의보 악재 걱정",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73242",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73241",
+      "source": "insweek",
+      "title": "하나손해보험, 장기 보장성상품 ‘우선’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73241",
+      "published": "2026-12-07",
+      "hints": [
+        "생명/손해"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73238",
+      "source": "insweek",
+      "title": "[사설] 비급여 표준화 작업 속도 내야한다",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73238",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73237",
+      "source": "insweek",
+      "title": "[사설] 판매수수료 개편 일방통행은 안된다",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73237",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73236",
+      "source": "insweek",
+      "title": "▨본지·화재보험협회 공동기획-‘국민의 내일을 지키는 화재안전망’[2]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73236",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73235",
+      "source": "insweek",
+      "title": "리스크관리학회, ‘도덕적 해이와 보험금 지급구조: 보험산업의 과제와 대응’ 세미나",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73235",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73234",
+      "source": "insweek",
+      "title": "자동차손해배상진흥원, 정부보장사업 현장안내행사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73234",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73233",
+      "source": "insweek",
+      "title": "보험계리사회, ‘CSM과 K-ICS 관리’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73233",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73232",
+      "source": "insweek",
+      "title": "보험연수원, ‘보험약관을 활용한 성공적인 보험계약 클로징’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73232",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73231",
+      "source": "insweek",
+      "title": "교보교육재단, ‘제25기 교보생명 희망다솜 장학생’ 선발",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73231",
+      "published": "2026-12-07",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73230",
+      "source": "insweek",
+      "title": "‘비급여 관리체계 개선’ 실손의보 손해율 관리 ‘최대효과’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73230",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73229",
+      "source": "insweek",
+      "title": "운전자보험 변호사선임 현물급부 ‘가입자 호응’ 제휴법인 확대",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73229",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73228",
+      "source": "insweek",
+      "title": "미스터리쇼핑제도 대면판매방식 점검 탈피",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73228",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73227",
+      "source": "insweek",
+      "title": "피플-김용태 보험GA협회 회장",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73227",
+      "published": "2026-12-07",
+      "hints": [
+        "종합/분석"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34288",
+      "source": "insjournal",
+      "title": "GA 잠자는 고객 DB 깨우는 법…‘동의 공백·고아계약 민원’ 넘어 사후관리로 승부",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34288",
+      "published": "2026-12-07",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34287",
+      "source": "insjournal",
+      "title": "1611쪽 약관 190쪽으로 뚝…보장·면책 '색깔' 입히고, 만기 후 장해·MRA 등 7대 '분쟁 조항' 명문화",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34287",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34286",
+      "source": "insjournal",
+      "title": "[단독] 쪼갰던 건강보험 담보 다시 묶는다… 금감원, 질병위험률 심사 기준 10배 상향",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34286",
+      "published": "2026-12-07",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34284",
+      "source": "insjournal",
+      "title": "AI 시대, 학점 넘어 ‘문제 해결력’ 증명한다…현대해상·SK, ‘트레일마크 프론티어’ 1기 선발",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34284",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34283",
+      "source": "insjournal",
+      "title": "DB생명, 특수학교 등 3개교에 ‘1사1교 금융교육 발전 지원금’ 전달",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34283",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34281",
+      "source": "insjournal",
+      "title": "[프로필] DB손보 현열석 전략사업부문장…영업기획·현장 경험 바탕 GA채널 총괄",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34281",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34282",
+      "source": "insjournal",
+      "title": "2027년 '고액보장' 셈법 달라진다…‘10억원 리필’부터 진단비 체증까지",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34282",
+      "published": "2026-12-07",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34280",
+      "source": "insjournal",
+      "title": "김중현 메리츠화재 대표이사,서민금융진흥원‘사람 살리는 금융’캠페인 동참",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34280",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34279",
+      "source": "insjournal",
+      "title": "‘뱅크 3.0·디지털자산’ 앞세워 중동 정조준…한화금융, 2년 연속 ADFW 출격",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34279",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34278",
+      "source": "insjournal",
+      "title": "[강관우 칼럼] 낸드 8% 하락에도 D램 상승…삼전·하이닉스, 'AI 신뢰' 회복이 관건",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34278",
+      "published": "2026-12-07",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34277",
+      "source": "insjournal",
+      "title": "30분 걸리던 보험 설계, 10초 만에 끝…삼성생명, ‘자동가입설계시스템’ 가동",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34277",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34276",
+      "source": "insjournal",
+      "title": "현대해상, 여주시에 ‘마음챌린지’ 기부금 1400만원 전달",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34276",
+      "published": "2026-12-07",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34275",
+      "source": "insjournal",
+      "title": "내년 손보시장, 보장한도·인수조건 조정 예고… DB손보, 12월 '9가지' 미리 손봤다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34275",
+      "published": "2026-12-07",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:110835",
+      "source": "fins",
+      "title": "가입한 특약만 담는다…보험약관 1611쪽→190쪽",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110835",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110834",
+      "source": "fins",
+      "title": "제주 감귤밭 덮친 겨울 우박…농작물재해보험 사각지대 주목",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110834",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110833",
+      "source": "fins",
+      "title": "한화손보-현대해상 부동산 재편…자본관리 셈법은",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110833",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110832",
+      "source": "fins",
+      "title": "예보, 가상자산 정보 확보 시 사전통지 배제 가능",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110832",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110830",
+      "source": "fins",
+      "title": "‘AI 비서’ 대리 상담 등장…보험 상담체계에도 변수 될까",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110830",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110831",
+      "source": "fins",
+      "title": "KDB생명 인수 검토하는 기업은행…보험사업 청사진은",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110831",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110829",
+      "source": "fins",
+      "title": "삼성생명, 가입 설계 30분→10초…자동설계 시스템 도입",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110829",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110828",
+      "source": "fins",
+      "title": "농협손보, 소비자 의견 반영해 치매·간병보험 안내 강화",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110828",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110827",
+      "source": "fins",
+      "title": "화보협회, 겨울철 전통시장 화재 피해 예방 나서",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110827",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110825",
+      "source": "fins",
+      "title": "보험사 GA채널, 주도 상품 부재 매출 답보",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110825",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110810",
+      "source": "fins",
+      "title": "‘붉은 양의 해’ 정미년 기운 받는 보험사 CEO는",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110810",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:MNSTGYLGHE3TMYJTGU2TGNBYGE",
+      "source": "chosun",
+      "title": "보험약관 1600쪽→190쪽으로 줄인다… 가입 특약만 담아 제공",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/07/MNSTGYLGHE3TMYJTGU2TGNBYGE/",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:IFOV5EKT75ALRHEYNQ4CTVUDEE",
+      "source": "chosun",
+      "title": "1600쪽 넘던 보험 약관 190쪽으로 확 줄인다… 보험금 지급 기준도 명확히",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/07/IFOV5EKT75ALRHEYNQ4CTVUDEE/",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261207033500530",
+      "source": "yna",
+      "title": "프리랜서·배달기사라면 챙기세요…고용보험료·출산급여 지원",
+      "url": "https://www.yna.co.kr/view/AKR20261207033500530",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261207080400002",
+      "source": "yna",
+      "title": "내년부터 보험약관 확 줄인다…가입한 특약만 담고 용어 쉽게",
+      "url": "https://www.yna.co.kr/view/AKR20261207080400002",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -7016,7 +8376,7 @@
     {
       "source": "fss-press",
       "ok": true,
-      "count": 86,
+      "count": 87,
       "error": null,
       "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
@@ -7063,9 +8423,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://company.hanwhalife.com/api/comp/v1/get/press-releases",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -7096,7 +8456,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 94,
       "error": null,
       "note": null,
       "disabled": false
@@ -7104,7 +8464,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 95,
       "error": null,
       "note": null,
       "disabled": false
@@ -7112,7 +8472,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 63,
       "error": null,
       "note": null,
       "disabled": false
@@ -7120,7 +8480,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -7138,13 +8498,13 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null,
       "note": null,
       "disabled": false
@@ -7152,7 +8512,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null,
       "note": null,
       "disabled": false
