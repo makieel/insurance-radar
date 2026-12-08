@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T01:12:19.648Z",
+  "groups": [
+    {
+      "id": "g:insnews:94268",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성화재, ESG 우수기업 2년 연속 선정… CDP 기후변화 평가도 최고 등급",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94268",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94268"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34294"
+        }
+      ],
+      "itemIds": [
+        "insnews:94268",
+        "insjournal:34294"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73291",
+      "topic": "life",
+      "kind": "press",
+      "title": "동양생명, ‘우리WON하는다시온암보험’ 배타적사용권 9개월 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73291",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73291"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110842"
+        }
+      ],
+      "itemIds": [
+        "insweek:73291",
+        "fins:110842"
+      ],
+      "summary": "동양생명의 ‘우리WON하는다시온암보험’이 생명보험협회 신상품심의위원회로부터 배타적사용권 9개월을 획득했어요. 현재 암 치료 중이거나 최근 5년 이내 암 치료 이력이 있는 고객도 가입할 수 있도록 차별화된 심사 구조를 개발한 점을 인정받았어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34299",
+      "topic": "life",
+      "kind": "press",
+      "title": "금리 올라도 잔액 무조건 안 늘린다…日 생보사, '저수익 채권 교체' 승부수",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34299",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34299"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34299"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34296",
+      "topic": "industry",
+      "kind": "press",
+      "title": "밤·주말에도 약관·인수기준 즉시 답변…한화생명, 설계사용 'FP AI 비서' 오픈",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34296",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34296"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34296"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34295",
+      "topic": "life",
+      "kind": "press",
+      "title": "'암 치료 중 가입 불가' 벽 허물었다…동양생명, 새 암보험 9개월 배타적사용권",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34295",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34295"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34295"
+      ],
+      "summary": "동양생명은 지난 2일 ‘(무)우리WON하는다시온암보험(갱신형)’이 생명보험협회로부터 배타적사용권 9개월을 획득했다고 밝혔어요. 4대암 진단 후 현재 치료 중이거나 최근 5년 이내 암 치료 이력이 있는 고객도 선택심사형을 통해 새로운 암 보장을 준비할 수 있어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110846",
+      "topic": "auto",
+      "kind": "press",
+      "title": "보험사 손해율 개선 조짐…내년 보험손익 회복 기대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110846",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110846"
+        }
+      ],
+      "itemIds": [
+        "fins:110846"
+      ],
+      "summary": "지난 10월 삼성화재·DB손해보험·현대해상·KB손해보험 등 대형 손보 4사의 평균 자동차보험 손해율은 80.5%로 전년 동기 대비 6.9%포인트 개선되었어요. 소방청 자료에 따르면 올해 10~11월 공장·창고 화재로 인한 재산피해는 월평균 169억원으로 1~9월 평균의 4분의 1 수준에 그쳤어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110845",
+      "topic": "general",
+      "kind": "press",
+      "title": "교보라플, 보험약관 이해도 평가 1위",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110845",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110845"
+        }
+      ],
+      "itemIds": [
+        "fins:110845"
+      ],
+      "summary": "금융위원회와 보험개발원이 실시한 제32차 보험약관등 이해도 평가에서 무배당 교보라플 치아보험이 1위를 기록했어요. 교보라플의 암보험 25회차 계약 유지율은 85.1%로 업계 평균보다 20.7%포인트 높았어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110841",
+      "topic": "general",
+      "kind": "press",
+      "title": "환율 2년 2개월 만에 최저…보험사 건전성 관리에 긍정적",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110841",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110841"
+        }
+      ],
+      "itemIds": [
+        "fins:110841"
+      ],
+      "summary": "전날 원·달러 환율은 오후 3시 30분 기준 1,314.4원으로 거래를 마쳤고 장중 한때 1,312.8원까지 떨어지며 2년 2개월여 만에 최저치를 기록했어요. 예보의 분석에 따르면 환율이 100원 하락하면 보험사 K-ICS 비율은 평균 1.35%포인트 상승해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110839",
+      "topic": "life",
+      "kind": "press",
+      "title": "간병보험 실손화 변수 ‘급여 수가’…이달 윤곽 나오나",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110839",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110839"
+        }
+      ],
+      "itemIds": [
+        "fins:110839"
+      ],
+      "summary": "간병인사용일당 특약의 실손형 전환 논의가 이어지는 가운데 보건복지부의 간병급여 수가가 상품 구조 개편의 변수로 떠올랐어요. 이달 간병비 급여화 관련 주요 일정이 예정되어 있어 급여 기준 구체화에 따라 보험업계의 논의에도 속도가 붙을 전망이에요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110838",
+      "topic": "general",
+      "kind": "press",
+      "title": "메리츠화재, 수수료 규제 앞두고 전속채널 키운다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110838",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110838"
+        }
+      ],
+      "itemIds": [
+        "fins:110838"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261208027800008",
+      "topic": "auto",
+      "kind": "press",
+      "title": "신한증권 \"보험, 주주환원 기대…최선호주 삼성생명·DB손보\"",
+      "url": "https://www.yna.co.kr/view/AKR20261208027800008",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208027800008"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261208027800008"
+      ],
+      "summary": "신한투자증권은 손해율 개선 등을 근거로 보험업종에 대한 투자의견 비중확대를 유지하고 삼성생명과 DB손해보험을 최선호주로 제시했어요. 지난 10월 4사 평균 자동차 손해율은 80.5%, 일평균 손해율은 4.03%로 지난해보다 84bp 개선되었어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94266",
+      "topic": "general",
+      "kind": "press",
+      "title": "내년부터 보험약관, 가입한 특약만 담아 분량 줄이고 이해 쉽게",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94266",
+      "published": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94266"
+        }
+      ],
+      "itemIds": [
+        "insnews:94266"
+      ],
+      "summary": "소비자가 가입한 특약 중심의 맞춤형 보험약관이 제작되고, 약관 수령 형태도 전자파일과 책자 중에서 선택할 수 있게 바뀌어요. 어려운 의학 및 법률 용어가 쉽게 정비되며, 보험금 지급 기준과 절차를 둘러싼 분쟁을 줄이기 위한 약관 개정도 추진돼요.",
+      "relevance": "high",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34292",
+      "topic": "general",
+      "kind": "press",
+      "title": "[단독] 무턱대고 올렸다간 ‘득보다 실’… 갑자기 내년 보험료 인상 논의 쏙 들어간 까닭",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34292",
+      "published": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34292"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34292"
+      ],
+      "summary": "손해율 악화에도 불구하고 생·손보사들이 신계약 보험료 인상에 신중한 입장을 보이고 있어요. 올해 말 금융당국의 계리가정 감독이 강화되면서 보험료 인상의 근거가 된 손해율 악화분을 기존 보유계약의 미래 현금흐름 평가에도 반영해야 하는 부담이 커졌기 때문이에요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110837",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험사 CEO 인선, 경영 안정 속 영업·재무에 방점",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110837",
+      "published": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110837"
+        }
+      ],
+      "itemIds": [
+        "fins:110837"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 87,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 13,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 99건)",
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}
