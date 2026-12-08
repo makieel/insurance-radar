@@ -1,5 +1,30 @@
 [
   {
+    "id": "c:insjournal:34310:ai",
+    "category": "general",
+    "title": "한화손보 가족친화기업 인증 기간 연장",
+    "when": "period",
+    "date": null,
+    "period": {
+      "start": "2029-11-01",
+      "end": "2029-11-30"
+    },
+    "phrase": "2029년 11월까지",
+    "quote": "인증 유효기간은 3년이며, 한화손보는 지난 2023년 첫 인증에 이어 이번 재인증을 통해 2029년 11월까지 가족친화기업 자격을 유지하게 됐다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-08",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34310"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "c:fsc-press:88081:2028-01-01",
     "category": "general",
     "title": "계리가정보고서 도입 등 ｢보험업감독규정｣ 개정안 금융위원회 의결",
@@ -292,6 +317,50 @@
     "origin": "ai",
     "rate": null,
     "firstSeen": "2026-10-25"
+  },
+  {
+    "id": "c:insjournal:34308:ai",
+    "category": "life",
+    "title": "단기납종신·경영인정기 기본수수료율 변경",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일 이후",
+    "quote": "금융위원회 행정지도에 따르면 내년 1월 1일 이후 체결되는 계약부터 보험사는 선지급수수료와 유지관리수수료 각각에 대해 해당 지급 목적으로 보험료에 반영한 계약체결비용과 표준해약공제액 중 작은 금액을 한도로 적용해야 한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-08",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34308"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "c:insnews:94276:ai",
+    "category": "general",
+    "title": "보험사 경영공시 개선 및 위험관리 정보 공개 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2026년",
+    "quote": "보험사들은 2026년 결산 공시부터 개선안을 적용하며, GA 운영위험액은 관련 제도 개정 이후인 2027년 상반기 공시부터 반영된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-08",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94276"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-09"
   },
   {
     "id": "c:chosun:MNSTGYLGHE3TMYJTGU2TGNBYGE:ai",
@@ -2692,32 +2761,6 @@
     "rate": {
       "company": "현대해상",
       "kind": "업무용",
-      "total": 0
-    },
-    "firstSeen": "2026-10-23"
-  },
-  {
-    "id": "r:하나손보:개인용:2026-06-08",
-    "category": "auto",
-    "title": "하나손보 개인용 자동차보험료 0%",
-    "when": "exact",
-    "date": "2026-06-08",
-    "period": null,
-    "phrase": "시행시기 20260608",
-    "quote": "하나손보 개인용 0% 20260608 손해실적에 따른 담보별 보험료 조정(자동차상해특약, 차량단독사고 특약 포함)",
-    "status": "confirmed",
-    "past": false,
-    "announced": "2026-10-23",
-    "sources": [
-      {
-        "name": "손보협회 공시실",
-        "url": "https://kpub.knia.or.kr/carInsuranceDisc/adjustment/carAdjustmentCompare.do"
-      }
-    ],
-    "origin": "rates",
-    "rate": {
-      "company": "하나손보",
-      "kind": "개인용",
       "total": 0
     },
     "firstSeen": "2026-10-23"
