@@ -1,1 +1,261 @@
-[]
+[
+  {
+    "type": "relevance",
+    "id": "g:fss-press:250426",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250426&menuNo=200218",
+    "date": "2026-12-09",
+    "source": "fss-press"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insnews:94299",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94299",
+    "date": "2026-12-09",
+    "source": "insnews"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34322",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34322",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insnews:94330",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94330",
+    "date": "2026-12-09",
+    "source": "insnews"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insnews:94331",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94331",
+    "date": "2026-12-09",
+    "source": "insnews"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insnews:94317",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94317",
+    "date": "2026-12-09",
+    "source": "insnews"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insnews:94313",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94313",
+    "date": "2026-12-09",
+    "source": "insnews"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insnews:94306",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94306",
+    "date": "2026-12-09",
+    "source": "insnews"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insweek:73309",
+    "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73309",
+    "date": "2026-12-09",
+    "source": "insweek"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insweek:73301",
+    "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73301",
+    "date": "2026-12-09",
+    "source": "insweek"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insweek:73307",
+    "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73307",
+    "date": "2026-12-09",
+    "source": "insweek"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insweek:73306",
+    "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73306",
+    "date": "2026-12-09",
+    "source": "insweek"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34319",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34319",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34330",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34330",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34324",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34324",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34323",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34323",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34321",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34321",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34316",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34316",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:insjournal:34312",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34312",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "relevance",
+    "id": "g:fins:110879",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110879",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "relevance",
+    "id": "g:fins:110874",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110874",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "relevance",
+    "id": "g:fins:110872",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110872",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "relevance",
+    "id": "g:fins:110871",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110871",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "relevance",
+    "id": "g:fins:110870",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110870",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "relevance",
+    "id": "g:fins:110868",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110868",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "relevance",
+    "id": "g:fins:110858",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110858",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "relevance",
+    "id": "g:chosun:GYZTAYRYG4YTQMZTMEYDCMJUGE",
+    "url": "https://www.chosun.com/economy/stock-finance/2026/12/09/GYZTAYRYG4YTQMZTMEYDCMJUGE/",
+    "date": "2026-12-09",
+    "source": "chosun"
+  },
+  {
+    "type": "summary",
+    "id": "g:fss-press:250426",
+    "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250426&menuNo=200218",
+    "date": "2026-12-09",
+    "source": "fss-press"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34322",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34322",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insnews:94306",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94306",
+    "date": "2026-12-09",
+    "source": "insnews"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34324",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34324",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34323",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34323",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34321",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34321",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34316",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34316",
+    "date": "2026-12-09",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:110879",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110879",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:110868",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110868",
+    "date": "2026-12-09",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:110858",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110858",
+    "date": "2026-12-09",
+    "source": "fins"
+  }
+]

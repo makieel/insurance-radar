@@ -319,6 +319,72 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:110872:ai",
+    "category": "general",
+    "title": "보험 판매채널 판매수수료 분급 제도 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "올해 3월",
+    "quote": "보험 판매채널에는 올해 3월 차익거래 금지에 이어 7월 ‘1200% 룰’이 확대 시행됐고, 내년 1월에는 판매수수료 분급이 예정돼 있다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-09",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110872"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "c:insjournal:34312:ai",
+    "category": "general",
+    "title": "내년 1월부터 판매수수료 지급한도 기준 변경",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월부터",
+    "quote": "내년 1월부터 판매수수료 지급한도가 보험료에 수수료 지급 목적으로 반영한 계약체결비용과 표준해약공제액 중 작은 금액을 기준으로 바뀌면서 보험업계의 표준해약공제액에 대한 관심이 커지고 있다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-09",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34312"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "c:insnews:94330:ai",
+    "category": "general",
+    "title": "예보료율 조정 및 차등보험료율제 개편",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 상반기까지",
+    "quote": "김 사장은 “늦어도 내년 상반기까지 업권과의 협의 및 관련 시행령 개정이 이뤄질 것”이라고 말했다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-09",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94330"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "c:insjournal:34308:ai",
     "category": "life",
     "title": "단기납종신·경영인정기 기본수수료율 변경",
