@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T21:56:14.347Z",
+  "groups": [
+    {
+      "id": "g:insjournal:34377",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[4년 분급 D-1개월] 첫해 1,200%룰 ‘착시’ 주의… GA 설계사, 익월 선지급 수수료 225%p 감소에 대비해야",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34377",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34377"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34377"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:donga:135179698",
+      "topic": "general",
+      "kind": "press",
+      "title": "“카드-캐피털사 고객에 책임 떠넘긴 약관 고쳐야”",
+      "url": "https://www.donga.com/news/Economy/article/all/20261210/135179698/2",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261210/135179698/2"
+        }
+      ],
+      "itemIds": [
+        "donga:135179698"
+      ],
+      "summary": "공정거래위원회는 여신전문금융회사 약관 1150개를 심사해 30개의 불공정 조항을 찾아내 금융위원회에 시정을 요청했어요. 금융사의 귀책 사유로 손실이 발생해도 책임을 면제하거나 고객에게 떠넘기는 책임회피 유형이 가장 많았어요. 고객이 내야 할 수수료를 금융사가 일방적으로 정하도록 한 조항도 있었어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:chosun:2PQ5FJTC5BAZLDRXLZ2QVV2X4I",
+      "topic": "general",
+      "kind": "press",
+      "title": "증시 약세에 보험사 자산 가치도 떨어져",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/2PQ5FJTC5BAZLDRXLZ2QVV2X4I/",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/2PQ5FJTC5BAZLDRXLZ2QVV2X4I/"
+        }
+      ],
+      "itemIds": [
+        "chosun:2PQ5FJTC5BAZLDRXLZ2QVV2X4I"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94365",
+      "topic": "general",
+      "kind": "press",
+      "title": "푸본현대생명, 상품설명서 전면 개편… 고객 정보 접근성 높인다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94365",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94365"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73319"
+        }
+      ],
+      "itemIds": [
+        "insnews:94365",
+        "insweek:73319"
+      ],
+      "summary": "푸본현대생명은 상품설명서의 정보 배치와 표현 방식을 고객 중심으로 전면 개편했어요. 표지에는 고객명과 담당 설계사 등의 정보를 배치하고 목차를 새롭게 추가했어요. 주계약과 특약의 보장내용도 핵심 정보 위주로 재정리했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94366",
+      "topic": "general",
+      "kind": "press",
+      "title": "애자일소다, ‘Agentic OCR 2.1’ 출시… AI 문서 인식 솔루션 고도화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94366",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94366"
+        }
+      ],
+      "itemIds": [
+        "insnews:94366"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94362",
+      "topic": "auto",
+      "kind": "press",
+      "title": "하나손보, AI 기반 자동차보험 광고로 디지털 광고대상 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94362",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94362"
+        }
+      ],
+      "itemIds": [
+        "insnews:94362"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94361",
+      "topic": "industry",
+      "kind": "press",
+      "title": "메리츠화재, 보험사기 방지·적발 역량 최우수… 기관·직원 ‘금감원장상’ 동시 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94361",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94361"
+        }
+      ],
+      "itemIds": [
+        "insnews:94361"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94359",
+      "topic": "auto",
+      "kind": "press",
+      "title": "손보업계, 긴급출동 사각지대 섬에 ‘차량 경정비 키트’ 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94359",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94359"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73315"
+        }
+      ],
+      "itemIds": [
+        "insnews:94359",
+        "insweek:73315"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94354",
+      "topic": "general",
+      "kind": "press",
+      "title": "무보, 카타르개발은행과 협약… 방산·에너지 수주 지원 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94354",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94354"
+        }
+      ],
+      "itemIds": [
+        "insnews:94354"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94356",
+      "topic": "industry",
+      "kind": "press",
+      "title": "신한라이프, 보험사기 방지 유공기관 ‘금융감독원장상’ 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94356",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94356"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73320"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110900"
+        }
+      ],
+      "itemIds": [
+        "insnews:94356",
+        "insweek:73320",
+        "fins:110900"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94351",
+      "topic": "life",
+      "kind": "press",
+      "title": "KB손해보험 오병주 대표 내정… KB금융 CEO 세대교체 가속",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94351",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94351"
+        }
+      ],
+      "itemIds": [
+        "insnews:94351"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94352",
+      "topic": "life",
+      "kind": "press",
+      "title": "산업은행, KDB생명·IBK연금보험 합병 검토",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94352",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94352"
+        }
+      ],
+      "itemIds": [
+        "insnews:94352"
+      ],
+      "summary": "한국산업은행과 IBK기업은행은 각각 자회사로 두고 있는 KDB생명과 IBK연금보험을 합병하는 방안을 검토하고 있어요. 산은은 한국투자금융지주와 매각 협상 종료 이후 다양한 대안을 모색하고 있으나 구체적으로 정해진 사항은 없다고 밝혔어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73321",
+      "topic": "life",
+      "kind": "press",
+      "title": "KB라이프, ‘KB골든라이프 시니어 컨설턴트 양성과정’ 2기 수료식 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73321",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73321"
+        }
+      ],
+      "itemIds": [
+        "insweek:73321"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73317",
+      "topic": "industry",
+      "kind": "press",
+      "title": "하나손해보험, '2026 대한민국 디지털 광고대상' 동상 수상",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73317",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73317"
+        }
+      ],
+      "itemIds": [
+        "insweek:73317"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73318",
+      "topic": "general",
+      "kind": "press",
+      "title": "한화생명, 국내외 ESG 평가서 우수 등급 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73318",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73318"
+        }
+      ],
+      "itemIds": [
+        "insweek:73318"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73316",
+      "topic": "industry",
+      "kind": "press",
+      "title": "NH농협생명, ‘윤리경영 실천 캠페인’ 실시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73316",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73316"
+        }
+      ],
+      "itemIds": [
+        "insweek:73316"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110908",
+      "topic": "medical",
+      "kind": "press",
+      "title": "비급여 로봇수술 가격 24배 격차…실손보험 부담 가중",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110908",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110908"
+        }
+      ],
+      "itemIds": [
+        "fins:110908"
+      ],
+      "summary": "경제정의실천시민연합이 발표한 보고서에 따르면 비급여 로봇수술 시장이 빠르게 확대되는 가운데 병원별 수술비가 최대 24배까지 차이 나는 것으로 나타났어요. 갑상선수술과 자궁근종절제술 등의 항목에서 가격 차이가 컸어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110906",
+      "topic": "auto",
+      "kind": "press",
+      "title": "손보업계, 긴급출동 안 닿는 섬에 '자동차 응급키트' 제공",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110906",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110906"
+        }
+      ],
+      "itemIds": [
+        "fins:110906"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110904",
+      "topic": "industry",
+      "kind": "press",
+      "title": "적자 보험사 잇단 자본조달…건전성 관리 ‘딜레마’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110904",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110904"
+        }
+      ],
+      "itemIds": [
+        "fins:110904"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110898",
+      "topic": "life",
+      "kind": "press",
+      "title": "인구 정점 2030년으로 늦춰져…50년 뒤 절반이 고령층",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110898",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110898"
+        }
+      ],
+      "itemIds": [
+        "fins:110898"
+      ],
+      "summary": "국가데이터처가 발표한 장래인구추계에 따르면 우리나라 총인구는 지난해 5182만명에서 2030년 5194만명으로 증가한 뒤 감소세로 돌아설 전망이에요. 향후 10년간 생산연령인구는 380만명 이상 줄어드는 반면 고령인구는 480만명 넘게 늘어날 것으로 전망됐어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 89,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 13,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}
