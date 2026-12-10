@@ -1,0 +1,738 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T02:20:38.451Z",
+  "groups": [
+    {
+      "id": "g:hanwha:3588",
+      "topic": "life",
+      "kind": "insurer",
+      "title": "한화생명, 국내외 ESG 평가서 잇단 성과",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3588",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "한화생명",
+          "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3588"
+        }
+      ],
+      "itemIds": [
+        "hanwha:3588"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94345",
+      "topic": "industry",
+      "kind": "press",
+      "title": "한화손보, ‘여성 웰니스’ 브랜드 경쟁력 입증",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94345",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94345"
+        }
+      ],
+      "itemIds": [
+        "insnews:94345"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94320",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 지급여력비율 214.9%… 전분기 比 0.3%p 하락",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94320",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94320"
+        }
+      ],
+      "itemIds": [
+        "insnews:94320"
+      ],
+      "summary": "올해 3분기 말 기준 보험사의 경과조치 적용 후 지급여력비율은 214.9%로 직전 분기 말보다 0.3%포인트 하락했어요. 생명보험사는 206.0%로 전분기보다 0.8%포인트 하락했고, 손해보험사는 230.7%로 0.2%포인트 하락했어요. 가용자본은 주가 하락에 따른 기타포괄손익누계액 감소로 직전 분기 말보다 27조3천억원 줄었어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34367",
+      "topic": "industry",
+      "kind": "press",
+      "title": "메리츠화재,보험사기 방지·적발 역량 최우수...금감원장상 기관·직원 동시 수상",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34367",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34367"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110891"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34367",
+        "fins:110891"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34366",
+      "topic": "general",
+      "kind": "press",
+      "title": "푸본현대생명, 상품설명서 ‘고객 중심’ 전면 개편…자동화로 제작 공수 40% 절감",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34366",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34366"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34366"
+      ],
+      "summary": "푸본현대생명은 고객이 주요 정보를 쉽게 확인할 수 있도록 상품설명서를 전면 개편하고, 관련 시스템을 통해 제작 공수를 약 40% 절감할 수 있을 것으로 기대했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34363",
+      "topic": "general",
+      "kind": "press",
+      "title": "'뜨거운 감자'된 금융당국 예시 계약체결비용 2390%… 실제 달성 상품 얼마나 될까",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34363",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34363"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34363"
+      ],
+      "summary": "내년 1월 신계약부터 판매수수료 집행 한도가 상품별 계약체결비용과 표준해약공제액 중 작은 금액 이내로 제한돼요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34356",
+      "topic": "life",
+      "kind": "press",
+      "title": "한화생명, 생보사 유일 KCGS 7년 연속 ‘통합 A’…글로벌 MSCI도 ‘AA’ 리더 등급",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34356",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34356"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34356"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34355",
+      "topic": "industry",
+      "kind": "press",
+      "title": "한화손보, ‘여성 웰니스’ 브랜드 활동으로 주요 어워드 잇따라 석권",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34355",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34355"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34355"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110897",
+      "topic": "general",
+      "kind": "press",
+      "title": "금융·보험 중요도 2위에도…소비자 만족도 ‘최하위’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110897",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110897"
+        }
+      ],
+      "itemIds": [
+        "fins:110897"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110894",
+      "topic": "general",
+      "kind": "press",
+      "title": "푸본현대생명, 상품설명서 전면 개편…가독성 높여",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110894",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110894"
+        }
+      ],
+      "itemIds": [
+        "fins:110894"
+      ],
+      "summary": "푸본현대생명은 고객이 보험상품의 주요 정보를 쉽게 확인할 수 있도록 상품설명서를 전면 개편했어요. 표지 배치와 목차를 추가하고 주계약 및 특약의 보장 내용을 한눈에 볼 수 있도록 정리했어요. 서체와 레이아웃을 개선하고 자동화 시스템을 도입했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110893",
+      "topic": "life",
+      "kind": "press",
+      "title": "희귀질환 건보 본인부담금 지원 확대…대상 질환 76개 추가",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110893",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110893"
+        }
+      ],
+      "itemIds": [
+        "fins:110893"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110889",
+      "topic": "life",
+      "kind": "press",
+      "title": "기대수명 첫 84세…길어지는 노후 대비 과제",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110889",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110889"
+        }
+      ],
+      "itemIds": [
+        "fins:110889"
+      ],
+      "summary": "지난해 태어난 아이의 기대수명이 84.0년으로 집계되었고, 65세 남성과 여성의 기대여명은 각각 19.8년, 23.9년으로 나타났어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110886",
+      "topic": "industry",
+      "kind": "press",
+      "title": "KDB생명, 매각 대신 합병…자본이 관건",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110886",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110886"
+        }
+      ],
+      "itemIds": [
+        "fins:110886"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110885",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 가용자본 27조 증발…자본관리 비상",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110885",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110885"
+        }
+      ],
+      "itemIds": [
+        "fins:110885"
+      ],
+      "summary": "올해 3분기 보험업계의 경과조치 적용 후 지급여력비율은 214.9%로 전분기 대비 0.3%포인트 하락했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110877",
+      "topic": "life",
+      "kind": "press",
+      "title": "간병급여 수가안 공개…간병보험 실손화 ‘속도’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110877",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110877"
+        }
+      ],
+      "itemIds": [
+        "fins:110877"
+      ],
+      "summary": "보건복지부는 요양병원 간병수가와 본인부담률을 담은 세부 추진계획안을 공개하고 내년 상반기 시범사업에 착수할 계획이에요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110876",
+      "topic": "general",
+      "kind": "press",
+      "title": "새 출발 앞둔 보험사들…상품 경쟁 불붙나",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110876",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110876"
+        }
+      ],
+      "itemIds": [
+        "fins:110876"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110884",
+      "topic": "industry",
+      "kind": "press",
+      "title": "美 추가 긴축…보험사 자본·수익성 셈법 복잡해진다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110884",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110884"
+        }
+      ],
+      "itemIds": [
+        "fins:110884"
+      ],
+      "summary": "미 연방준비제도가 기준금리를 4.00~4.25%로 0.25%포인트 인상했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:HA4WGOBYMQ2DOZBYMVSTIZBTGA",
+      "topic": "general",
+      "kind": "press",
+      "title": "서울시, 100억원 미만 공사도 손해보험 가입 의무화",
+      "url": "https://www.chosun.com/economy/real_estate/2026/12/10/HA4WGOBYMQ2DOZBYMVSTIZBTGA/",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/real_estate/2026/12/10/HA4WGOBYMQ2DOZBYMVSTIZBTGA/"
+        }
+      ],
+      "itemIds": [
+        "chosun:HA4WGOBYMQ2DOZBYMVSTIZBTGA"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261210060400030",
+      "topic": "general",
+      "kind": "press",
+      "title": "\"금융·보험 중요하지만 만족도는 꼴찌\"…통계로 본 소비 생활",
+      "url": "https://www.yna.co.kr/view/AKR20261210060400030",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261210060400030"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261210060400030"
+      ],
+      "summary": "한국소비자원이 발간한 통계시각화 소책자에 따르면 금융·보험 분야는 소비생활 11개 분야 중 중요도가 상위 3개에 속했으나 만족도는 가장 낮았어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:yna:AKR20261209167500004",
+      "topic": "general",
+      "kind": "press",
+      "title": "서울시, 소규모 공사까지 '공사손해보험' 확대",
+      "url": "https://www.yna.co.kr/view/AKR20261209167500004",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209167500004"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261209167500004"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261209165700002",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 동반 하락",
+      "url": "https://www.yna.co.kr/view/AKR20261209165700002",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209165700002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261209165700002"
+      ],
+      "summary": "올해 3분기 보험회사의 경과조치 적용 후 지급여력비율은 214.9%로 전분기 대비 0.3%포인트 하락했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110882",
+      "topic": "life",
+      "kind": "press",
+      "title": "산업은행, KDB생명·IBK연금보험 합병 검토",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110882",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110882"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209177700002"
+        }
+      ],
+      "itemIds": [
+        "fins:110882",
+        "yna:AKR20261209177700002"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110881",
+      "topic": "life",
+      "kind": "press",
+      "title": "대만 생명보험사 2곳 해킹 피해…고객정보 54만여건 유출",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110881",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-10",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110881"
+        }
+      ],
+      "itemIds": [
+        "fins:110881"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 89,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 13,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}

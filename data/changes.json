@@ -319,6 +319,50 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:110893:ai",
+    "category": "medical",
+    "title": "희귀질환자 건강보험 본인부담금 지원 대상 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "10일 질병관리청에 따르면 내년 1월 1일부터 희귀질환자 의료비 지원사업 대상 질환이 기존 1,413개에서 1,489개로 확대된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-10",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110893"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "c:insjournal:34363:ai",
+    "category": "general",
+    "title": "내년 1월부터 신계약 판매수수료 집행 한도 제한",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월",
+    "quote": "지난달 금융당국이 내년 1월 신계약부터 판매수수료 집행 한도를 상품별 계약체결비용과 표준해약공제액 중 작은 금액 이내로 제한하면서, 분급 구조 설명에 사용된 2390%가 업계의 쟁점으로 떠올랐다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-10",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34363"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-10"
+  },
+  {
     "id": "c:fins:110872:ai",
     "category": "general",
     "title": "보험 판매채널 판매수수료 분급 제도 시행",

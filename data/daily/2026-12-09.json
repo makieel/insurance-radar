@@ -507,7 +507,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -530,8 +530,8 @@
       ],
       "summary": null,
       "relevance": "low",
-      "important": false,
-      "relevanceBy": "rule",
+      "important": true,
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -555,7 +555,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -579,7 +579,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -603,7 +603,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -625,9 +625,9 @@
         "insnews:94306"
       ],
       "summary": null,
-      "relevance": "medium",
+      "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
     },
@@ -656,7 +656,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -680,7 +680,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -704,7 +704,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -728,7 +728,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -752,7 +752,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -776,7 +776,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -799,8 +799,8 @@
       ],
       "summary": null,
       "relevance": "low",
-      "important": false,
-      "relevanceBy": "rule",
+      "important": true,
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -824,7 +824,7 @@
       "summary": null,
       "relevance": "high",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 3,
       "importanceVersion": 2
     },
@@ -846,9 +846,9 @@
         "insjournal:34323"
       ],
       "summary": null,
-      "relevance": "medium",
+      "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 1,
       "importanceVersion": 2
     },
@@ -872,7 +872,7 @@
       "summary": null,
       "relevance": "medium",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
     },
@@ -901,7 +901,7 @@
       "summary": null,
       "relevance": "medium",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 3,
       "importanceVersion": 2
     },
@@ -925,7 +925,7 @@
       "summary": null,
       "relevance": "medium",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
     },
@@ -947,11 +947,11 @@
         "insjournal:34312"
       ],
       "summary": null,
-      "relevance": "low",
+      "relevance": "medium",
       "important": false,
-      "relevanceBy": "rule",
-      "importance": null,
-      "importanceVersion": null
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
     },
     {
       "id": "g:fins:110879",
@@ -971,9 +971,9 @@
         "fins:110879"
       ],
       "summary": null,
-      "relevance": "medium",
-      "important": false,
-      "relevanceBy": "rule",
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
     },
@@ -997,7 +997,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -1021,7 +1021,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -1045,7 +1045,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -1069,7 +1069,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     },
@@ -1091,9 +1091,9 @@
         "fins:110868"
       ],
       "summary": null,
-      "relevance": "medium",
+      "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
     },
@@ -1115,9 +1115,9 @@
         "fins:110858"
       ],
       "summary": null,
-      "relevance": "medium",
+      "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
     },
@@ -1141,7 +1141,7 @@
       "summary": null,
       "relevance": "low",
       "important": false,
-      "relevanceBy": "rule",
+      "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
     }
