@@ -319,6 +319,50 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:insweek:73336:ai",
+    "category": "auto",
+    "title": "삼성화재, 겨울철 공항·KTX역 전진출동포스트 확대 운영",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "오는 14일부터",
+    "quote": "운영기간은 오는 14일부터 내년 2월28일까지다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-11",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73336"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "c:samsungfire:1427:ai",
+    "category": "auto",
+    "title": "삼성화재, 겨울철 공항·KTX역 전진출동포스트 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "12월 14일부터",
+    "quote": "전진출동포스트는 12월 14일부터 2월 28일까지 운영되며, 고객은 기존과 동일하게 삼성화재 고객콜센터 및 모바일 웹 등을 통해 긴급출동을 요청하면 현장에 배치된 인력의 도움을 받을 수 있다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-11",
+    "sources": [
+      {
+        "name": "삼성화재",
+        "url": "https://www.samsungfire.com/vh/page/VH.HPMK0602.do?articleId=1427"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-11"
+  },
+  {
     "id": "c:fins:110893:ai",
     "category": "medical",
     "title": "희귀질환자 건강보험 본인부담금 지원 대상 확대",

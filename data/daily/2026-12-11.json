@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T21:56:14.347Z",
+  "generatedAt": "2026-12-11T13:34:44.558Z",
   "groups": [
     {
       "id": "g:insjournal:34377",
@@ -501,6 +501,425 @@
       "relevanceBy": "ai",
       "importance": 1,
       "importanceVersion": 2
+    },
+    {
+      "id": "g:samsungfire:1427",
+      "topic": "general",
+      "kind": "insurer",
+      "title": "삼성화재, 공항·KTX역 '전진출동포스트' 확대 운영",
+      "url": "https://www.samsungfire.com/vh/page/VH.HPMK0602.do?articleId=1427",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "삼성화재",
+          "url": "https://www.samsungfire.com/vh/page/VH.HPMK0602.do?articleId=1427"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73336"
+        }
+      ],
+      "itemIds": [
+        "samsungfire:1427",
+        "insweek:73336"
+      ],
+      "summary": "삼성화재는 오는 12월 14일부터 내년 2월 28일까지 공항과 KTX역 주차장에 전진출동포스트 운영 거점을 김해공항과 광명역까지 확대해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94381",
+      "topic": "industry",
+      "kind": "press",
+      "title": "예보·서금원, 금융교육 활성화 공로로 ‘교육부장관상’ 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94381",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94381"
+        }
+      ],
+      "itemIds": [
+        "insnews:94381"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94379",
+      "topic": "general",
+      "kind": "press",
+      "title": "한투, 카디프생명 지분 인수 계약 체결… 보험업 진출 본격화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94379",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94379"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110917"
+        },
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/HFRGGMZRGFTDGMLGHBSTOMDBMY/"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211109652008"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211109651008"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211109600008"
+        }
+      ],
+      "itemIds": [
+        "insnews:94379",
+        "fins:110917",
+        "chosun:HFRGGMZRGFTDGMLGHBSTOMDBMY",
+        "yna:AKR20261211109652008",
+        "yna:AKR20261211109651008",
+        "yna:AKR20261211109600008"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94373",
+      "topic": "life",
+      "kind": "press",
+      "title": "금감원, 금융권과 취약계층 겨울나기 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94373",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94373"
+        }
+      ],
+      "itemIds": [
+        "insnews:94373"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94371",
+      "topic": "life",
+      "kind": "press",
+      "title": "생명보험재단, 서초구에 ‘AI 마음건강 상담공간’ 조성",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94371",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94371"
+        }
+      ],
+      "itemIds": [
+        "insnews:94371"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94369",
+      "topic": "general",
+      "kind": "press",
+      "title": "어선보험부터 선박금융까지… 국립목포대, 해양산업 과제 모색",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94369",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94369"
+        }
+      ],
+      "itemIds": [
+        "insnews:94369"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94370",
+      "topic": "industry",
+      "kind": "press",
+      "title": "한화손보, 2026 ESG 자원순환 어워즈 ‘기후에너지환경부 장관상’ 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94370",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94370"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73337"
+        }
+      ],
+      "itemIds": [
+        "insnews:94370",
+        "insweek:73337"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73342",
+      "topic": "general",
+      "kind": "press",
+      "title": "KB라이프, ‘KB 라이프 Wish Day’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73342",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73342"
+        }
+      ],
+      "itemIds": [
+        "insweek:73342"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73338",
+      "topic": "general",
+      "kind": "press",
+      "title": "마이브라운, 브라운즈 멤버십 가입자 7000명 돌파",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73338",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73338"
+        }
+      ],
+      "itemIds": [
+        "insweek:73338"
+      ],
+      "summary": "마이브라운반려동물전문보험은 브라운즈 멤버십 누적 가입자가 7450명을 넘어섰다고 밝혔어요. 멤버십은 앱 회원이라면 누구나 무료로 이용할 수 있어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110921",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험금 1억 노려 친동생 살해한 50대 징역 30년",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110921",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110921"
+        }
+      ],
+      "itemIds": [
+        "fins:110921"
+      ],
+      "summary": "보험금을 노리고 친동생을 살해한 50대 여성에게 징역 30년이 선고됐어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110918",
+      "topic": "general",
+      "kind": "press",
+      "title": "KDB생명서 카디프생명으로…한투의 숨은 셈법",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110918",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110918"
+        }
+      ],
+      "itemIds": [
+        "fins:110918"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110916",
+      "topic": "general",
+      "kind": "press",
+      "title": "유병자보험 분쟁…가입 전 질병도 약관 따져야",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110916",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110916"
+        }
+      ],
+      "itemIds": [
+        "fins:110916"
+      ],
+      "summary": "유병자보험 가입 전 질병이 있더라도 약관의 보험사고 규정에 따라 보험금 지급 여부가 달라질 수 있어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110912",
+      "topic": "auto",
+      "kind": "press",
+      "title": "현대해상, 자동차 안전장치 연계 보험료 할인 확대 추진",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110912",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110912"
+        }
+      ],
+      "itemIds": [
+        "fins:110912"
+      ],
+      "summary": "현대해상은 한국교통안전공단과 업무협약을 맺고 페달 오조작 방지장치 등 안전장치에 대한 자동차보험료 할인 혜택 확대를 추진해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110911",
+      "topic": "general",
+      "kind": "press",
+      "title": "한화손보, 폐전자제품 재활용으로 온실가스 25톤 감축",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110911",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110911"
+        }
+      ],
+      "itemIds": [
+        "fins:110911"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:joongang:25486774",
+      "topic": "life",
+      "kind": "press",
+      "title": "한국금융지주, BNP파리바카디프생명 인수…보험업 첫 진출",
+      "url": "https://www.joongang.co.kr/article/25486774",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/25486774"
+        }
+      ],
+      "itemIds": [
+        "joongang:25486774"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:GRSWKYRYMU3TEODEGU3TMZRQMQ",
+      "topic": "general",
+      "kind": "press",
+      "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직… 기본급 최대 40개월치 지급",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/GRSWKYRYMU3TEODEGU3TMZRQMQ/",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/GRSWKYRYMU3TEODEGU3TMZRQMQ/"
+        }
+      ],
+      "itemIds": [
+        "chosun:GRSWKYRYMU3TEODEGU3TMZRQMQ"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
     }
   ],
   "status": [
@@ -509,7 +928,7 @@
       "ok": true,
       "count": 61,
       "error": null,
-      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
       "disabled": false
     },
     {
@@ -517,7 +936,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -525,7 +944,7 @@
       "ok": true,
       "count": 89,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -533,7 +952,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -541,7 +960,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "note": null,
       "disabled": false
     },
     {
@@ -557,7 +976,7 @@
       "ok": true,
       "count": 13,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -587,7 +1006,7 @@
     {
       "source": "samsungfire",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": null,
       "note": null,
       "disabled": false
@@ -603,7 +1022,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 62,
       "error": null,
       "note": null,
       "disabled": false
@@ -611,23 +1030,23 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
     },
     {
       "source": "insjournal",
-      "ok": true,
+      "ok": false,
       "count": 50,
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "note": null,
       "disabled": false
     },
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 62,
       "error": null,
       "note": null,
       "disabled": false
@@ -635,15 +1054,15 @@
     {
       "source": "joongang",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "note": "과거 기사 채우기 완료: 중앙일보",
       "disabled": false
     },
     {
       "source": "donga",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -651,7 +1070,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null,
       "note": null,
       "disabled": false
@@ -659,7 +1078,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 2,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false

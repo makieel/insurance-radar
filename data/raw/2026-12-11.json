@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T21:56:14.347Z",
+  "generatedAt": "2026-12-11T13:34:44.558Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -242,14 +242,14 @@
       ],
       "attachments": [
         {
-          "name": "260930(보도자료) 의료계·플랫폼 협력으로 “실손24” 연계율 제고 나선다..hwp",
-          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=87818&fileTy=ATTACH&fileNo=1",
-          "type": "hwp"
-        },
-        {
           "name": "260930(보도자료) 의료계·플랫폼 협력으로 “실손24” 연계율 제고 나선다..pdf",
           "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=87818&fileTy=ATTACH&fileNo=2",
           "type": "pdf"
+        },
+        {
+          "name": "260930(보도자료) 의료계·플랫폼 협력으로 “실손24” 연계율 제고 나선다..hwpx",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=87818&fileTy=ATTACH&fileNo=3",
+          "type": "hwp"
         }
       ]
     },
@@ -4858,7 +4858,7 @@
     {
       "id": "fins:110901",
       "source": "fins",
-      "title": "KB금융 인사, 손보 세대교체·생보 경영 연속성…수익성 회복 과제",
+      "title": "KB금융, 손보 세대교체·생보 경영 연속성…수익성 회복 과제",
       "url": "http://www.fins.co.kr/news/articleView.html?idxno=110901",
       "published": "2026-12-10",
       "hints": [],
@@ -7153,6 +7153,428 @@
       "published": "2026-03-12",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "samsungfire:1427",
+      "source": "samsungfire",
+      "title": "삼성화재, 공항·KTX역 '전진출동포스트' 확대 운영",
+      "url": "https://www.samsungfire.com/vh/page/VH.HPMK0602.do?articleId=1427",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94381",
+      "source": "insnews",
+      "title": "예보·서금원, 금융교육 활성화 공로로 ‘교육부장관상’ 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94381",
+      "published": "2026-12-11",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94379",
+      "source": "insnews",
+      "title": "한투, 카디프생명 지분 인수 계약 체결… 보험업 진출 본격화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94379",
+      "published": "2026-12-11",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94373",
+      "source": "insnews",
+      "title": "금감원, 금융권과 취약계층 겨울나기 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94373",
+      "published": "2026-12-11",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94376",
+      "source": "insnews",
+      "title": "[인사] 메리츠금융지주·메리츠화재",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94376",
+      "published": "2026-12-11",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94375",
+      "source": "insnews",
+      "title": "신한라이프케어, 쏠라체 홈 미사 ‘의료서비스’ 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94375",
+      "published": "2026-12-11",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94374",
+      "source": "insnews",
+      "title": "현대해상, 교통안전공단과 자동차 안전기술 활용 협력",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94374",
+      "published": "2026-12-11",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94372",
+      "source": "insnews",
+      "title": "카카오페이 임직원 ‘산타원정대’, 취약계층 아동에 연말 나눔 실천",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94372",
+      "published": "2026-12-11",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94371",
+      "source": "insnews",
+      "title": "생명보험재단, 서초구에 ‘AI 마음건강 상담공간’ 조성",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94371",
+      "published": "2026-12-11",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94369",
+      "source": "insnews",
+      "title": "어선보험부터 선박금융까지… 국립목포대, 해양산업 과제 모색",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94369",
+      "published": "2026-12-11",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94370",
+      "source": "insnews",
+      "title": "한화손보, 2026 ESG 자원순환 어워즈 ‘기후에너지환경부 장관상’ 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94370",
+      "published": "2026-12-11",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94368",
+      "source": "insnews",
+      "title": "삼성화재, 겨울철 공항·KTX역 차량 ‘긴급출동 서비스’ 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94368",
+      "published": "2026-12-11",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94367",
+      "source": "insnews",
+      "title": "KB라이프 임직원이 함께 만든 특별한 무대… 어린이의 MC 꿈 실현",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94367",
+      "published": "2026-12-11",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73361",
+      "source": "insweek",
+      "title": "메리츠금융지주 등 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73361",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73353",
+      "source": "insweek",
+      "title": "신한라이프케어, 강동경희대병원과 의료연계체계 구축 업무협약 체결",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73353",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73341",
+      "source": "insweek",
+      "title": "현대해상, 한국교통안전공단과 '자동차 안전기술·교통데이터 활용' 업무협약",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73341",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73343",
+      "source": "insweek",
+      "title": "생명보험사회공헌재단, 서초구와 AI 마음건강 상담공간 조성 업무협약 체결",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73343",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73342",
+      "source": "insweek",
+      "title": "KB라이프, ‘KB 라이프 Wish Day’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73342",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73338",
+      "source": "insweek",
+      "title": "마이브라운, 브라운즈 멤버십 가입자 7000명 돌파",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73338",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73337",
+      "source": "insweek",
+      "title": "한화손해보험, ESG 자원순환 어워즈 기후에너지환경부 장관상 수상",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73337",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73336",
+      "source": "insweek",
+      "title": "삼성화재, 공항·KTX역 '전진출동포스트' 확대 운영",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73336",
+      "published": "2026-12-11",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73340",
+      "source": "insweek",
+      "title": "신한라이프 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73340",
+      "published": "2026-12-10",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73323",
+      "source": "insweek",
+      "title": "보험사 공시항목 확대···금리위험·주가민감도 공개",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73323",
+      "published": "2026-12-08",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:110921",
+      "source": "fins",
+      "title": "보험금 1억 노려 친동생 살해한 50대 징역 30년",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110921",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110920",
+      "source": "fins",
+      "title": "ABL생명, 후순위채 수요예측 700억 모집에 2천억 참여",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110920",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110919",
+      "source": "fins",
+      "title": "GA 규제 강화 속 머스트운용, 인카금융 연일 매수…왜?",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110919",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110918",
+      "source": "fins",
+      "title": "KDB생명서 카디프생명으로…한투의 숨은 셈법",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110918",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110917",
+      "source": "fins",
+      "title": "한투, 카디프생명 품는다…보험업 진출 본격화",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110917",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110916",
+      "source": "fins",
+      "title": "유병자보험 분쟁…가입 전 질병도 약관 따져야",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110916",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110915",
+      "source": "fins",
+      "title": "신한라이프케어, 요양시설 입주자 방문 진료 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110915",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110914",
+      "source": "fins",
+      "title": "[인사] 메리츠화재 2027년 정기 임원 인사",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110914",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110913",
+      "source": "fins",
+      "title": "\"삼성생명, 자사주 매입·소각 병행으로 자본정책 개편”",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110913",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110912",
+      "source": "fins",
+      "title": "현대해상, 자동차 안전장치 연계 보험료 할인 확대 추진",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110912",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110911",
+      "source": "fins",
+      "title": "한화손보, 폐전자제품 재활용으로 온실가스 25톤 감축",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110911",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:110910",
+      "source": "fins",
+      "title": "삼성화재, 겨울철 공항·KTX역 차량 긴급출동 거점 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110910",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "joongang:25486774",
+      "source": "joongang",
+      "title": "한국금융지주, BNP파리바카디프생명 인수…보험업 첫 진출",
+      "url": "https://www.joongang.co.kr/article/25486774",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135185203",
+      "source": "donga",
+      "title": "건강보험심사평가원-제주특별자치도, ‘지역 완결적 필수의료 강화’ MOU 체결",
+      "url": "https://www.donga.com/news/Economy/article/all/20261211/135185203/1",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:GRSWKYRYMU3TEODEGU3TMZRQMQ",
+      "source": "chosun",
+      "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직… 기본급 최대 40개월치 지급",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/GRSWKYRYMU3TEODEGU3TMZRQMQ/",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:HFRGGMZRGFTDGMLGHBSTOMDBMY",
+      "source": "chosun",
+      "title": "한국투자금융지주, 카디프생명 인수 계약 체결… 보험업 진출",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/HFRGGMZRGFTDGMLGHBSTOMDBMY/",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261211109652008",
+      "source": "yna",
+      "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261211109652008",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261211109651008",
+      "source": "yna",
+      "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261211109651008",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261211109600008",
+      "source": "yna",
+      "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"",
+      "url": "https://www.yna.co.kr/view/AKR20261211109600008",
+      "published": "2026-12-11",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -7162,7 +7584,7 @@
       "ok": true,
       "count": 61,
       "error": null,
-      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: fetch failed",
+      "note": "RSS 점검 중(503) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
       "disabled": false
     },
     {
@@ -7170,7 +7592,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7178,7 +7600,7 @@
       "ok": true,
       "count": 89,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7186,7 +7608,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7194,7 +7616,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "note": null,
       "disabled": false
     },
     {
@@ -7210,7 +7632,7 @@
       "ok": true,
       "count": 13,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -7240,7 +7662,7 @@
     {
       "source": "samsungfire",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": null,
       "note": null,
       "disabled": false
@@ -7256,7 +7678,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 62,
       "error": null,
       "note": null,
       "disabled": false
@@ -7264,23 +7686,23 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
     },
     {
       "source": "insjournal",
-      "ok": true,
+      "ok": false,
       "count": 50,
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "note": null,
       "disabled": false
     },
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 62,
       "error": null,
       "note": null,
       "disabled": false
@@ -7288,15 +7710,15 @@
     {
       "source": "joongang",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "note": "과거 기사 채우기 완료: 중앙일보",
       "disabled": false
     },
     {
       "source": "donga",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -7304,7 +7726,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null,
       "note": null,
       "disabled": false
@@ -7312,7 +7734,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 2,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false
