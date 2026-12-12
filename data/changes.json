@@ -319,6 +319,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:insjournal:34408:ai",
+    "category": "life",
+    "title": "생명보험재단, 서초구에 AI 마음건강 상담부스 조성",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월 중",
+    "quote": "생명보험재단과 서초구는 내년 1월 중 양재도서관과 서초청년센터 등 구내 주요 공공시설 2곳에 AI 마음건강 상담부스 '마인드버디'를 조성한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-11",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34408"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-12"
+  },
+  {
     "id": "c:insweek:73336:ai",
     "category": "auto",
     "title": "삼성화재, 겨울철 공항·KTX역 전진출동포스트 확대 운영",
