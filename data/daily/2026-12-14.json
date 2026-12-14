@@ -1,0 +1,2025 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T03:11:17.420Z",
+  "groups": [
+    {
+      "id": "g:fsc-rule:4197",
+      "topic": "general",
+      "kind": "gov",
+      "title": "｢보험업감독규정｣ 일부개정고시안 규정변경예고",
+      "url": "https://www.fsc.go.kr/po040301/view?noticeId=4197",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "금융위원회 입법·규정변경예고",
+          "url": "https://www.fsc.go.kr/po040301/view?noticeId=4197"
+        }
+      ],
+      "itemIds": [
+        "fsc-rule:4197"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fss-press:250493",
+      "topic": "general",
+      "kind": "gov",
+      "title": "보험 상품설명서, 중요한 정보부터 알기 쉽게 안내합니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250493&menuNo=200218",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "금융감독원",
+          "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250493&menuNo=200218"
+        }
+      ],
+      "itemIds": [
+        "fss-press:250493"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94390",
+      "topic": "general",
+      "kind": "press",
+      "title": "KDB생명, CSM·계약유지율 관리 강화… 수익성 중심 영업전략 정비",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94390",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94390"
+        }
+      ],
+      "itemIds": [
+        "insnews:94390"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94389",
+      "topic": "industry",
+      "kind": "press",
+      "title": "DB손해보험, 따뜻한 마음 나누는 ‘프로미 우체통’ 캠페인 펼쳐",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94389",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94389"
+        }
+      ],
+      "itemIds": [
+        "insnews:94389"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94388",
+      "topic": "general",
+      "kind": "press",
+      "title": "KB손해보험, ‘런런챌린지’ 6기 성료… 자립준비청년의 꿈 실현 도와",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94388",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94388"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73374"
+        }
+      ],
+      "itemIds": [
+        "insnews:94388",
+        "insweek:73374"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94349",
+      "topic": "general",
+      "kind": "press",
+      "title": "의료 혁신이 바꾸는 보험산업, 보장과 위험관리 새 과제",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94349",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94349"
+        }
+      ],
+      "itemIds": [
+        "insnews:94349"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94347",
+      "topic": "general",
+      "kind": "press",
+      "title": "다가오는 2026 연말정산… 달라진 공제 혜택은",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94347",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94347"
+        }
+      ],
+      "itemIds": [
+        "insnews:94347"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94344",
+      "topic": "industry",
+      "kind": "press",
+      "title": "미래에셋생명, CSM 중심 성장 지속… 보험·투자 수익원 다변화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94344",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94344"
+        }
+      ],
+      "itemIds": [
+        "insnews:94344"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94342",
+      "topic": "general",
+      "kind": "press",
+      "title": "예보, 부실 보험사 정리제도 개편… 계약 조건 변경·이전 검토",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94342",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94342"
+        }
+      ],
+      "itemIds": [
+        "insnews:94342"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94341",
+      "topic": "life",
+      "kind": "press",
+      "title": "보험사, 조직 재편 본격화… 미래 성장동력 확보",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94341",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94341"
+        }
+      ],
+      "itemIds": [
+        "insnews:94341"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94333",
+      "topic": "general",
+      "kind": "press",
+      "title": "[1161호 장영우의 만평]",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94333",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94333"
+        }
+      ],
+      "itemIds": [
+        "insnews:94333"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94329",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 자본건전성 관리 전환점… 기본자본 확보가 관건",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94329",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94329"
+        }
+      ],
+      "itemIds": [
+        "insnews:94329"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94324",
+      "topic": "general",
+      "kind": "press",
+      "title": "4대 은행장 인선 마무리, 내년 경영전략 윤곽",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94324",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94324"
+        }
+      ],
+      "itemIds": [
+        "insnews:94324"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94323",
+      "topic": "life",
+      "kind": "press",
+      "title": "보험사 위험관리 공시 확대… “시장 감시 기능 높인다”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94323",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94323"
+        }
+      ],
+      "itemIds": [
+        "insnews:94323"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94322",
+      "topic": "auto",
+      "kind": "press",
+      "title": "겨울철 맞은 車보험, 손해율 개선 흐름 이어질까",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94322",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94322"
+        }
+      ],
+      "itemIds": [
+        "insnews:94322"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94321",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험산업 경쟁구도 재편… 기술·자본·고객경험이 좌우",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94321",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94321"
+        }
+      ],
+      "itemIds": [
+        "insnews:94321"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94318",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험약관 ‘필요한 내용만 쏙’… 보험금 분쟁 줄인다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94318",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94318"
+        }
+      ],
+      "itemIds": [
+        "insnews:94318"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94315",
+      "topic": "life",
+      "kind": "press",
+      "title": "[은지 아빠의 인생 2막 준비학교] 치료와 노후 책임지는 건강보험",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94315",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94315"
+        }
+      ],
+      "itemIds": [
+        "insnews:94315"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94298",
+      "topic": "life",
+      "kind": "press",
+      "title": "중국 광둥성, 장기요양보험 전면 도입 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94298",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94298"
+        }
+      ],
+      "itemIds": [
+        "insnews:94298"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94297",
+      "topic": "general",
+      "kind": "press",
+      "title": "중국 보험업계, AI 서비스 위험 보장 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94297",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94297"
+        }
+      ],
+      "itemIds": [
+        "insnews:94297"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94294",
+      "topic": "life",
+      "kind": "press",
+      "title": "대만, 내년부터 건강보험 입원 본인부담금 상한 인상 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94294",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94294"
+        }
+      ],
+      "itemIds": [
+        "insnews:94294"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94292",
+      "topic": "general",
+      "kind": "press",
+      "title": "에이온, 아시아 데이터센터 건설 지원 전용 보험 프로그램 출시",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94292",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94292"
+        }
+      ],
+      "itemIds": [
+        "insnews:94292"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94291",
+      "topic": "life",
+      "kind": "press",
+      "title": "일본 개인보험 신계약 금액 1.6% 감소… 해약환급금은 29.2% 급증",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94291",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94291"
+        }
+      ],
+      "itemIds": [
+        "insnews:94291"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94289",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[2026 소비자보호인증설계사 ― 축사] 보험대리점업계가 추구하는 ‘소비자보호 실천’의 상징이자 새로운 기준",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94289",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94289"
+        },
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94287"
+        }
+      ],
+      "itemIds": [
+        "insnews:94289",
+        "insnews:94287"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94285",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[티금융서비스의 머니 프리즘] 2027년 보험 판매수수료 개편, 영업 관행도 바뀔까",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94285",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94285"
+        }
+      ],
+      "itemIds": [
+        "insnews:94285"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94284",
+      "topic": "life",
+      "kind": "press",
+      "title": "무디스, 일본 보험산업 성장전략·리스크 관리 과제 조명",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94284",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94284"
+        }
+      ],
+      "itemIds": [
+        "insnews:94284"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94283",
+      "topic": "life",
+      "kind": "press",
+      "title": "[오동근의 보험맹 탈출하기] 치매 부모님 보험금, 대리청구인 없으면 발만 동동",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94283",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94283"
+        }
+      ],
+      "itemIds": [
+        "insnews:94283"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94196",
+      "topic": "general",
+      "kind": "press",
+      "title": "중국 C-IASI, 2026년 자동차 안전성 평가 결과 발표",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94196",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94196"
+        }
+      ],
+      "itemIds": [
+        "insnews:94196"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94191",
+      "topic": "life",
+      "kind": "press",
+      "title": "필리핀 샌드위치 세대, 가족 부양에 노후 준비 부담 가중",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94191",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94191"
+        }
+      ],
+      "itemIds": [
+        "insnews:94191"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73380",
+      "topic": "general",
+      "kind": "press",
+      "title": "미래에셋생명, 소비자중심경영 사업자 지정 4회 연속 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73380",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73380"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73373"
+        }
+      ],
+      "itemIds": [
+        "insweek:73380",
+        "insweek:73373"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73379",
+      "topic": "general",
+      "kind": "press",
+      "title": "인카금융서비스, ‘희망온돌 따뜻한 겨울나기’ 성금 1000만원 전달",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73379",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73379"
+        }
+      ],
+      "itemIds": [
+        "insweek:73379"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73376",
+      "topic": "general",
+      "kind": "press",
+      "title": "하나생명, 인천지역사회 아동들에 크리스마스 선물 전달",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73376",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73376"
+        }
+      ],
+      "itemIds": [
+        "insweek:73376"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73377",
+      "topic": "general",
+      "kind": "press",
+      "title": "KDB생명, ‘2027년 영업전략회의’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73377",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73377"
+        }
+      ],
+      "itemIds": [
+        "insweek:73377"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73375",
+      "topic": "industry",
+      "kind": "press",
+      "title": "DB손해보험, '2026 연말 프로미 우체통' 캠페인 진행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73375",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73375"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34443"
+        }
+      ],
+      "itemIds": [
+        "insweek:73375",
+        "insjournal:34443"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73367",
+      "topic": "life",
+      "kind": "press",
+      "title": "성공적 영업위한 고객관리시장 확대-보험 리모델링에서 보장 업그레이드의 시대로",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73367",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73367"
+        }
+      ],
+      "itemIds": [
+        "insweek:73367"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73366",
+      "topic": "life",
+      "kind": "press",
+      "title": "현장컨설팅-‘나 홀로 가구’의 생존을 지키는 보험컨설팅[2]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73366",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73366"
+        }
+      ],
+      "itemIds": [
+        "insweek:73366"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73364",
+      "topic": "general",
+      "kind": "press",
+      "title": "영업 25시-보험약관 ‘요건 충족’은 시작일 뿐",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73364",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73364"
+        }
+      ],
+      "itemIds": [
+        "insweek:73364"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73360",
+      "topic": "life",
+      "kind": "press",
+      "title": "특별 인터뷰-존 스쿤비 스위스리 글로벌 최고의료책임자",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73360",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73360"
+        }
+      ],
+      "itemIds": [
+        "insweek:73360"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73359",
+      "topic": "auto",
+      "kind": "press",
+      "title": "손해사정사회, 의료감정업무 효율성 제고",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73359",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73359"
+        }
+      ],
+      "itemIds": [
+        "insweek:73359"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73357",
+      "topic": "general",
+      "kind": "press",
+      "title": "외화보험 비대면 계약관리 서비스 고객 편의성 우선 다양한 기능 보강",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73357",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73357"
+        }
+      ],
+      "itemIds": [
+        "insweek:73357"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73356",
+      "topic": "general",
+      "kind": "press",
+      "title": "개인정보유출 배책보험 최적 가입금액 상향은 여전 제자리",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73356",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73356"
+        }
+      ],
+      "itemIds": [
+        "insweek:73356"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73355",
+      "topic": "general",
+      "kind": "press",
+      "title": "대형 손보사 AI 데이터 관리체계 구축 본격화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73355",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73355"
+        }
+      ],
+      "itemIds": [
+        "insweek:73355"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73354",
+      "topic": "general",
+      "kind": "press",
+      "title": "지자체 기후보험 안정적 정착 기대",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73354",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73354"
+        }
+      ],
+      "itemIds": [
+        "insweek:73354"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73352",
+      "topic": "auto",
+      "kind": "press",
+      "title": "자보 공임비 지급 갈등 해소 별도 분쟁심의기구 마련 실효성 ‘글쎄’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73352",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73352"
+        }
+      ],
+      "itemIds": [
+        "insweek:73352"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73350",
+      "topic": "general",
+      "kind": "press",
+      "title": "EU 자연재해보험 공통 정의체계 마련 국내 손보사도 영향",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73350",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73350"
+        }
+      ],
+      "itemIds": [
+        "insweek:73350"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73348",
+      "topic": "industry",
+      "kind": "press",
+      "title": "GA, ‘금융소비자보호 실태평가’ 대비",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73348",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73348"
+        }
+      ],
+      "itemIds": [
+        "insweek:73348"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73347",
+      "topic": "auto",
+      "kind": "press",
+      "title": "쇼엠인슈어런스, 자보 비교 서비스 홈페이지 개편",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73347",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73347"
+        }
+      ],
+      "itemIds": [
+        "insweek:73347"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73346",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보맵, ‘보맵파트너스’ 근무 채용설명회",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73346",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73346"
+        }
+      ],
+      "itemIds": [
+        "insweek:73346"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73345",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성화재금융서비스, 상품연구위원회 4기 컨퍼런스",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73345",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73345"
+        }
+      ],
+      "itemIds": [
+        "insweek:73345"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73344",
+      "topic": "life",
+      "kind": "press",
+      "title": "하나손해보험, ‘하나더넥스트 치매플러스보험’ 환자·가족 ‘희망’ 적극 반영",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73344",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73344"
+        }
+      ],
+      "itemIds": [
+        "insweek:73344"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73335",
+      "topic": "general",
+      "kind": "press",
+      "title": "[사설] 기후보험 발전 다각적인 협력이 우선이다",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73335",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73335"
+        }
+      ],
+      "itemIds": [
+        "insweek:73335"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73334",
+      "topic": "general",
+      "kind": "press",
+      "title": "[사설] 개인정보유출 배책보험 개선 서둘러야 한다",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73334",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73334"
+        }
+      ],
+      "itemIds": [
+        "insweek:73334"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73331",
+      "topic": "medical",
+      "kind": "press",
+      "title": "보험연수원, ‘보험영업 실손의료비 마스터’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73331",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73331"
+        }
+      ],
+      "itemIds": [
+        "insweek:73331"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73329",
+      "topic": "auto",
+      "kind": "press",
+      "title": "자동차손해배상진흥원, ‘자동차사고 피해자 가정재활 교육’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73329",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73329"
+        }
+      ],
+      "itemIds": [
+        "insweek:73329"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73328",
+      "topic": "general",
+      "kind": "press",
+      "title": "정비사업 조합 대상 추가이주비 대출 ‘PF 사업성 평가기준에서 제외’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73328",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73328"
+        }
+      ],
+      "itemIds": [
+        "insweek:73328"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73327",
+      "topic": "general",
+      "kind": "press",
+      "title": "제3자 리스크 관리업무 효율 제고 평가자료 제출창구 일원화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73327",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73327"
+        }
+      ],
+      "itemIds": [
+        "insweek:73327"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73326",
+      "topic": "general",
+      "kind": "press",
+      "title": "‘자금용도외 유용 사후점검’ 강화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73326",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73326"
+        }
+      ],
+      "itemIds": [
+        "insweek:73326"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34449",
+      "topic": "general",
+      "kind": "press",
+      "title": "[신간] 보험·법인컨설팅 베테랑 박중환 소장, 신간...‘씨름하는 당신은 아름답다’ 출간",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34449",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34449"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34449"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34444",
+      "topic": "general",
+      "kind": "press",
+      "title": "KB손보, ‘런런챌린지’ 6기 성료…6년간 104명 수료·72명 취·창업",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34444",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34444"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34444"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34437",
+      "topic": "life",
+      "kind": "press",
+      "title": "내년 1월 보장한도 가이드라인 2차 적용…담보 범위 유지한 채 '한도·지급조건' 손질",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34437",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34437"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34437"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34419",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[이슈분석] '자산운용 시너지' 내건 한투의 카디프생명 인수…장기 자본의 시험대 오르다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34419",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34419"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34419"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110952",
+      "topic": "general",
+      "kind": "press",
+      "title": "최저임금·사회보험료율 동반 인상…근로자 보험료 부담↑",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110952",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110952"
+        }
+      ],
+      "itemIds": [
+        "fins:110952"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110949",
+      "topic": "general",
+      "kind": "press",
+      "title": "KDB생명, 영업전략회의 개최…수익성·계약유지율 관리 집중",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110949",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110949"
+        }
+      ],
+      "itemIds": [
+        "fins:110949"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110948",
+      "topic": "general",
+      "kind": "press",
+      "title": "피델리티는 현대해상, 머스트는 인카금융…보험株 주목하는 기관들",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110948",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110948"
+        }
+      ],
+      "itemIds": [
+        "fins:110948"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110945",
+      "topic": "industry",
+      "kind": "press",
+      "title": "DB손보, 연말 카드 보내기·안전퀴즈 캠페인 운영",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110945",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110945"
+        }
+      ],
+      "itemIds": [
+        "fins:110945"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110944",
+      "topic": "auto",
+      "kind": "press",
+      "title": "신호위반 사고 오토바이 운전자 치료비 환수는 위법",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110944",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110944"
+        }
+      ],
+      "itemIds": [
+        "fins:110944"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110941",
+      "topic": "general",
+      "kind": "press",
+      "title": "AI가 낸 업무상 사고, 배상책임보험도 달라져야",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110941",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110941"
+        }
+      ],
+      "itemIds": [
+        "fins:110941"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110940",
+      "topic": "general",
+      "kind": "press",
+      "title": "동물병원 진료비 공개만으론 펫보험 손해율 개선 한계",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110940",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110940"
+        }
+      ],
+      "itemIds": [
+        "fins:110940"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:110902",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험업계, 건전성 관리에 내년 이자 부담 또 ‘눈덩이’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110902",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110902"
+        }
+      ],
+      "itemIds": [
+        "fins:110902"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110929",
+      "topic": "general",
+      "kind": "press",
+      "title": "“퇴직연금 디폴트옵션, 독립지배구조위원회 도입해야”",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110929",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110929"
+        }
+      ],
+      "itemIds": [
+        "fins:110929"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:ME2TGYZTME2GCNJTMU3GINBQGE",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험 상품설명서 쉽게 개편… 주요 계약정보 첫 장에 담는다",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/14/ME2TGYZTME2GCNJTMU3GINBQGE/",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/14/ME2TGYZTME2GCNJTMU3GINBQGE/"
+        }
+      ],
+      "itemIds": [
+        "chosun:ME2TGYZTME2GCNJTMU3GINBQGE"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:chosun:NFMSMMVJEFGEXOD3ZA5K6TJP2I",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험료 얼마 내고, 중간에 해지하면 얼마 돌려받나… 상품설명서 첫 장에 담는다",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/14/NFMSMMVJEFGEXOD3ZA5K6TJP2I/",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/14/NFMSMMVJEFGEXOD3ZA5K6TJP2I/"
+        }
+      ],
+      "itemIds": [
+        "chosun:NFMSMMVJEFGEXOD3ZA5K6TJP2I"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:yna:AKR20261214075200530",
+      "topic": "general",
+      "kind": "press",
+      "title": "청년 고용보험 가입자 51개월 연속 감소…경력직 선호·AI 영향",
+      "url": "https://www.yna.co.kr/view/AKR20261214075200530",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214075200530"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261214075200530"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261214084300002",
+      "topic": "general",
+      "kind": "press",
+      "title": "내년 4월부터 보험 상품설명서 바뀐다…첫 장에 핵심정보",
+      "url": "https://www.yna.co.kr/view/AKR20261214084300002",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214084300002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261214084300002"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73372",
+      "topic": "general",
+      "kind": "press",
+      "title": "한화손해보험, 소비자중심경영 10회 연속 인증 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73372",
+      "published": "2026-12-13",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73372"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34440"
+        }
+      ],
+      "itemIds": [
+        "insweek:73372",
+        "insjournal:34440"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:110939",
+      "topic": "life",
+      "kind": "press",
+      "title": "노후생활비도 못 채우는 연금…보험사 공급 확대해야",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110939",
+      "published": "2026-12-13",
+      "firstSeen": "2026-12-14",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=110939"
+        }
+      ],
+      "itemIds": [
+        "fins:110939"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(404) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}

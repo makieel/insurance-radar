@@ -297,6 +297,31 @@
     "firstSeen": "2026-11-16"
   },
   {
+    "id": "c:insweek:73327:ai",
+    "category": "general",
+    "title": "판매위탁리스크 측정 지원 시스템 구축",
+    "when": "period",
+    "date": null,
+    "period": {
+      "start": "2027-01-01",
+      "end": "2027-06-30"
+    },
+    "phrase": "2027년 상반기 내",
+    "quote": "오는 2027년 상반기 내 작업을 마무리한다는 계획이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-14",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73327"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-14"
+  },
+  {
     "id": "c:joongang:25465476:ai",
     "category": "life",
     "title": "18세 청년 생애 첫 연금보험료 국가 지원",
@@ -317,6 +342,72 @@
     "origin": "ai",
     "rate": null,
     "firstSeen": "2026-10-25"
+  },
+  {
+    "id": "c:fsc-rule:4197:notice",
+    "category": "general",
+    "title": "｢보험업감독규정｣ 일부개정고시안 규정변경예고",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "예고기간 ~1.4",
+    "quote": "예고기간 : 2026-12-14 ~ 2027-01-04",
+    "status": "proposed",
+    "past": false,
+    "announced": "2026-12-14",
+    "sources": [
+      {
+        "name": "금융위원회 입법·규정변경예고",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4197"
+      }
+    ],
+    "origin": "rule",
+    "rate": null,
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "c:fss-press:250493:ai",
+    "category": "general",
+    "title": "보험 상품설명서 소비자 중심 구성체계로 전면 개편",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2026.12.15.(화)",
+    "quote": "보 도 자 료 보도 2026.12.15.(화) 조간 배포 2026.12.14.(월) 담당부서 금융감독원 보험감독국 책임자 국 장 이권홍 (02-3145-7460) 담당자 팀 장 박원규 (02-3145-7474) 생명보험협회 공시통계팀 책임자 본부장 박순근 (02-2262-6566) 담당자 부 장 홍양희 (02-2262-6665) 손해보험협회 공시통계팀 책임자 본부장 최종수 (02-3702-8523) 담당자 부 장 이용섭 (02-3702-8670) 보험개발원 경영관리부문 책임자 부문장 오승철 (02-368-4057) 담당자 팀 장 홍성호 (02-368-4263) < 제5차 금융소비자보호자문위원회 논의 안건 > 보험 상품설명서, 중요한 정보부터 알기 쉽게 안내합니다. - 사전예방적 소비자 보호를 위한 「보험 상",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-14",
+    "sources": [
+      {
+        "name": "금융감독원",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250493&menuNo=200218"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "c:insnews:94347:ai",
+    "category": "general",
+    "title": "2026년 귀속 연말정산 세제혜택 및 제도 변경",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "내년 1~2월 진행되는 2026년 귀속 연말정산에서는 자녀 양육·교육비와 주거비 부담을 덜어주는 세제혜택이 확대된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-14",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94347"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-14"
   },
   {
     "id": "c:insjournal:34408:ai",
