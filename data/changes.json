@@ -344,6 +344,50 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:110958:ai",
+    "category": "general",
+    "title": "내년부터 판매수수료 4년 분급제 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년부터",
+    "quote": "내년부터는 판매수수료 4년 분급제가 시행되며, 오는 2029년에는 분급 기간이 7년으로 확대된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-15",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110958"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-15"
+  },
+  {
+    "id": "c:fins:110953:ai",
+    "category": "life",
+    "title": "보험 상품설명서 전면 개편",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 4월부터",
+    "quote": "이번 개선방안은 생·손보협회의 공시세칙 개정과 보험회사별 시스템 구축을 거쳐 내년 4월부터 시행될 예정이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-14",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110953"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-15"
+  },
+  {
     "id": "c:fsc-rule:4197:notice",
     "category": "general",
     "title": "｢보험업감독규정｣ 일부개정고시안 규정변경예고",
