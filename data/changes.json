@@ -366,6 +366,50 @@
     "firstSeen": "2026-12-15"
   },
   {
+    "id": "c:fins:110971:ai",
+    "category": "general",
+    "title": "보험사기 특별 신고·포상 기간 연장 및 운영",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 12일부터",
+    "quote": "금융감독원은 보험협회 및 보험회사와 함께 올해 1월 12일부터 10월 31일까지 ‘보험사기 특별 신고·포상 기간’을 운영한 결과 총 155건의 제보가 접수됐다고 15일 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-15",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110971"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "c:insjournal:34485:ai",
+    "category": "life",
+    "title": "내년 2월부터 계약체결비용 공시 전체 연령 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2월 1일 이후",
+    "quote": "내년 2월 1일 이후 체결되는 보험계약부터는 기준연령 요건뿐 아니라 전체 연령·보험료 납입기간 등 모든 가입조건에서 계약체결비용이 표준해약공제액을 초과하는 경우 공시의무를 부과한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-15",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34485"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-16"
+  },
+  {
     "id": "c:fins:110953:ai",
     "category": "life",
     "title": "보험 상품설명서 전면 개편",
