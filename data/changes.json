@@ -435,6 +435,28 @@
     "firstSeen": "2026-12-17"
   },
   {
+    "id": "c:insjournal:34539:ai",
+    "category": "general",
+    "title": "보장성보험 수수료 4년 분급 및 판매수수료 체계 개편 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월부터",
+    "quote": "내년 1월부터 시행되는 보장성보험 수수료 4년 분급은 판매수수료를 선지급수수료와 유지관리수수료로 나누는 제도다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-17",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34539"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-17"
+  },
+  {
     "id": "c:insnews:94493:ai",
     "category": "life",
     "title": "건강보험 상품설명서 암 분류 기준 인체 그림 안내",
@@ -454,6 +476,32 @@
       {
         "name": "보험매일",
         "url": "http://www.fins.co.kr/news/articleView.html?idxno=111005"
+      },
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73414"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-17"
+  },
+  {
+    "id": "c:yna:AKR20261217117500004:ai",
+    "category": "life",
+    "title": "서대문구 구민안전보험, 실비형으로 개편",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1일부터",
+    "quote": "서울 서대문구(구청장 박운기)는 다음 달 1일부터 기존 사망·후유장해 중심의 정액형 구민안전보험을 실제 의료비 지원 중심의 실비형으로 전환한다고 17일 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-17",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261217117500004"
       }
     ],
     "origin": "ai",

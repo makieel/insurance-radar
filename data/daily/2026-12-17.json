@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T04:34:47.814Z",
+  "generatedAt": "2026-12-17T12:19:13.437Z",
   "groups": [
     {
       "id": "g:donga:135213421",
@@ -952,6 +952,366 @@
       "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94498",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험대리점협회, 대형 GA 소비자보호 책임자 워크숍 개최",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94498",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94498"
+        }
+      ],
+      "itemIds": [
+        "insnews:94498"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73407",
+      "topic": "general",
+      "kind": "press",
+      "title": "NH농협손해보험, ‘국제표준 부패방지·규범준수 경영시스템 인증’ 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73407",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73407"
+        }
+      ],
+      "itemIds": [
+        "insweek:73407"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73417",
+      "topic": "general",
+      "kind": "press",
+      "title": "교보생명, 보호아동과 베트남에 ‘사랑의 집’ 건립",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73417",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73417"
+        }
+      ],
+      "itemIds": [
+        "insweek:73417"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73415",
+      "topic": "general",
+      "kind": "press",
+      "title": "iM라이프, 시각장애 아동위한 촉각도사 제작",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73415",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73415"
+        }
+      ],
+      "itemIds": [
+        "insweek:73415"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73414",
+      "topic": "general",
+      "kind": "press",
+      "title": "한화생명, 고객패널 성과공유회 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73414",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73414"
+        }
+      ],
+      "itemIds": [
+        "insweek:73414"
+      ],
+      "summary": "한화생명은 고객패널의 의견을 반영해 내년 1월부터 건강보험 상품설명서 앞부분에 암 분류 기준을 인체 그림으로 안내할 예정이에요. 의학계와 보험업계는 암을 처음 생긴 부위를 기준으로 분류해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73411",
+      "topic": "general",
+      "kind": "press",
+      "title": "AIA생명, 소아암 환아 위해 ‘꿈나누기기금’ 전달",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73411",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73411"
+        }
+      ],
+      "itemIds": [
+        "insweek:73411"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73410",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험GA협회, 회원사 경영지원위한 법률복지 서비스 시행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73410",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73410"
+        }
+      ],
+      "itemIds": [
+        "insweek:73410"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34539",
+      "topic": "general",
+      "kind": "press",
+      "title": "[단독] 3차 FAQ 최종본 공개 앞두고…알아두어야 할 10가지 원칙, 자의적 해석 말아야",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34539",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34539"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34539"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34538",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험저널 뉴스레터 [2026년 12월 17일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34538",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34538"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34538"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34531",
+      "topic": "life",
+      "kind": "press",
+      "title": "금융당국 눈치보기에 멈춰 선 '생·손보협회장' 인선…'자율 선출' 원칙 바로 세워야",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34531",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34531"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34531"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34527",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험 판매부터 계약 유지·관리까지…보험GA협회, 대형 GA 소비자보호 강화",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34527",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34527"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34527"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111021",
+      "topic": "general",
+      "kind": "press",
+      "title": "한투증권, 퇴직연금 ELB 발행 일시 중단…대체상품 조달",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111021",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111021"
+        }
+      ],
+      "itemIds": [
+        "fins:111021"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111019",
+      "topic": "auto",
+      "kind": "press",
+      "title": "자율주행차 사고책임 가이드라인 마련…車보험 보상체계 정비 논의",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111019",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111019"
+        }
+      ],
+      "itemIds": [
+        "fins:111019"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:yna:AKR20261217048251008",
+      "topic": "general",
+      "kind": "press",
+      "title": "[특징주] 해약환급금준비금 제도 완화 관측에 보험주 강세 마감(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261217048251008",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217048251008"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261217048251008"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261217117500004",
+      "topic": "medical",
+      "kind": "press",
+      "title": "서대문구, 구민보험 개편…일상 상해부터 한파 질환까지 보장",
+      "url": "https://www.yna.co.kr/view/AKR20261217117500004",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217117500004"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261217117500004"
+      ],
+      "summary": "서대문구는 다음 달 1일부터 기존 사망·후유장해 중심의 구민안전보험을 실제 의료비 지원 중심의 실비형으로 전환해요. 이에 따라 상해의료비 사고당 최대 30만원, 상해사망 장례비 1인당 최대 500만원, 사회재난사고 상해진단위로금 15만원, 온열질환 및 한랭질환 진단비 각 10만원을 보장해요. 서대문구에 주민등록을 둔 구민과 등록외국인 약 31만5천명은 별도의 가입 절차나 보험료 부담 없이 자동 가입돼요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
     }
   ],
   "status": [
@@ -1054,7 +1414,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 57,
+      "count": 70,
       "error": null,
       "note": null,
       "disabled": false
@@ -1062,7 +1422,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
@@ -1070,7 +1430,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 69,
+      "count": 78,
       "error": null,
       "note": null,
       "disabled": false
@@ -1078,7 +1438,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 64,
+      "count": 68,
       "error": null,
       "note": null,
       "disabled": false
@@ -1104,13 +1464,13 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
       "disabled": false
     },
     {
       "source": "yna",
       "ok": true,
-      "count": 2,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false
