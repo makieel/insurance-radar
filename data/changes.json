@@ -73,6 +73,31 @@
     "firstSeen": "2026-11-16"
   },
   {
+    "id": "c:insjournal:34521:ai",
+    "category": "life",
+    "title": "보험상품 보장한도 가이드라인 2차 시행일정 확정",
+    "when": "period",
+    "date": null,
+    "period": {
+      "start": "2027-04-01",
+      "end": "2027-04-30"
+    },
+    "phrase": "2027년 4월",
+    "quote": "보험상품 보장한도 가이드라인 2차 기준이 2027년 4월 시행된다고 보험업계 관계자가 전했다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-17",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34521"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-17"
+  },
+  {
     "id": "c:fsc-press:88198:2027-03-09",
     "category": "general",
     "title": "보험업법 시행령‧금융기관검사및제재에관한규정 개정안 입법예고('26.11.25.~'27.1.4.) 실시",
@@ -364,6 +389,76 @@
     "origin": "ai",
     "rate": null,
     "firstSeen": "2026-10-25"
+  },
+  {
+    "id": "c:chosun:GQ3GGNLBMUZWENJTHAYDMM3BMM:ai",
+    "category": "general",
+    "title": "보험 상품 설명서 간소화 및 주요 정보 요약 신설",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 4월부터",
+    "quote": "금감원은 내년 4월부터 소비자가 보험 상품의 주요 내용을 쉽게 이해하고 합리적으로 가입 여부를 결정할 수 있도록 상품 설명서 전면 개편에 나선다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-17",
+    "sources": [
+      {
+        "name": "조선일보",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/12/17/GQ3GGNLBMUZWENJTHAYDMM3BMM/"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-17"
+  },
+  {
+    "id": "c:insjournal:34517:ai",
+    "category": "life",
+    "title": "한화생명, 내년 1월 건강보험 상품설명서 개편",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월부터",
+    "quote": "이에 한화생명은 내년 1월부터 건강보험 상품설명서 앞부분에 암 분류 기준을 인체 그림으로 안내할 계획이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-17",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34517"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-17"
+  },
+  {
+    "id": "c:insnews:94493:ai",
+    "category": "life",
+    "title": "건강보험 상품설명서 암 분류 기준 인체 그림 안내",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월부터",
+    "quote": "이에 한화생명은 내년 1월부터 건강보험 상품설명서 앞부분에 암 분류 기준을 인체 그림으로 안내할 계획이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-17",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94493"
+      },
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111005"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-17"
   },
   {
     "id": "c:fins:110958:ai",
