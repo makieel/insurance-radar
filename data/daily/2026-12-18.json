@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:51:26.595Z",
+  "groups": [
+    {
+      "id": "g:insnews:94511",
+      "topic": "life",
+      "kind": "press",
+      "title": "보험중개사 시험 327명 합격… 합격률 40.1%",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94511",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94511"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218048500002"
+        }
+      ],
+      "itemIds": [
+        "insnews:94511",
+        "yna:AKR20261218048500002"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73437",
+      "topic": "general",
+      "kind": "press",
+      "title": "라이나생명, 보험서비스와 AI 에이전트 결합···‘피클’과 협력",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73437",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73437"
+        }
+      ],
+      "itemIds": [
+        "insweek:73437"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73434",
+      "topic": "industry",
+      "kind": "press",
+      "title": "교보생명, ‘2026년 퇴직연금사업자 평가’ 업계 1위 고용노동부장관상 수상",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73434",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73434"
+        }
+      ],
+      "itemIds": [
+        "insweek:73434"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34551",
+      "topic": "life",
+      "kind": "press",
+      "title": "해준금 개편에 희비 엇갈린 손보업계…배당 막혔던 곳 숨통, 대형사는 세 부담 우려",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34551",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34551"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34551"
+      ],
+      "summary": "금융당국이 계약 초기 음의 시가부채를 0원으로 간주해 준비금 적립 부담을 낮추는 해약환급금준비금 개편 방안을 연내 확정할 방침이에요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34544",
+      "topic": "general",
+      "kind": "press",
+      "title": "'보험도 AI 비서가 챙긴다'…라이나생명, 국내 보험사 첫 '피클'과 손잡았다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34544",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34544"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34544"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34536",
+      "topic": "life",
+      "kind": "press",
+      "title": "저축성보험 비과세 한도 낮았다면…월소득 500만원 미만 23% '가입 안 했다'",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34536",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34536"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34536"
+      ],
+      "summary": "가구 월소득 500만 원 미만 가입자의 23%는 저축성보험 비과세 한도가 지금보다 낮았다면 가입하지 않았을 것이라고 답했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111026",
+      "topic": "general",
+      "kind": "press",
+      "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111026",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111026"
+        }
+      ],
+      "itemIds": [
+        "fins:111026"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111025",
+      "topic": "general",
+      "kind": "press",
+      "title": "라이나생명, AI 비서 ‘피클’과 협력…고객 접점 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111025",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111025"
+        }
+      ],
+      "itemIds": [
+        "fins:111025"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:MU3TENLCMFTGMMRWG44TIYRZGM",
+      "topic": "general",
+      "kind": "press",
+      "title": "돈 벌어도 배당 못하는 보험사… 당국, 해약환급금준비금 개선",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/18/MU3TENLCMFTGMMRWG44TIYRZGM/",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/18/MU3TENLCMFTGMMRWG44TIYRZGM/"
+        }
+      ],
+      "itemIds": [
+        "chosun:MU3TENLCMFTGMMRWG44TIYRZGM"
+      ],
+      "summary": "금융위원회는 이달 안에 해약환급금 준비금 적립 기준을 완화하는 방안을 발표할 예정이다.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:yna:AKR20261218062200002",
+      "topic": "general",
+      "kind": "press",
+      "title": "[경제스냅] 라이나생명, AI비서 '피클'과 협력…\"국내 보험사 최초\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218062200002",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218062200002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261218062200002"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111023",
+      "topic": "life",
+      "kind": "press",
+      "title": "삼성생명·화재 연금상품, 모니모서 한눈에",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111023",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111023"
+        }
+      ],
+      "itemIds": [
+        "fins:111023"
+      ],
+      "summary": "삼성금융네트웍스가 통합 금융 플랫폼 모니모에 저축성 금융상품을 안내하는 '모니모 저축 라인업' 페이지를 개설했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111022",
+      "topic": "general",
+      "kind": "press",
+      "title": "금융권 해킹 전방위 확산…보험사도 안심 못한다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111022",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111022"
+        }
+      ],
+      "itemIds": [
+        "fins:111022"
+      ],
+      "summary": "삼성화재의 업무 위탁업체인 메타엠이 해킹 공격을 받아 고객 휴대전화번호 18건이 유출됐어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(404) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}
