@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T03:51:26.595Z",
+  "generatedAt": "2026-12-18T11:56:58.831Z",
   "groups": [
     {
       "id": "g:insnews:94511",
@@ -294,6 +294,256 @@
       "relevanceBy": "ai",
       "importance": 1,
       "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94525",
+      "topic": "general",
+      "kind": "press",
+      "title": "하나은행, 현대차·기아 해외 협력사에 4000억원 금융지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94525",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94525"
+        }
+      ],
+      "itemIds": [
+        "insnews:94525"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94522",
+      "topic": "general",
+      "kind": "press",
+      "title": "iFA, 보험산업 ‘디지털 전환’ 공로로 재정경제부 장관 표창",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94522",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94522"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34552"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111029"
+        }
+      ],
+      "itemIds": [
+        "insnews:94522",
+        "insjournal:34552",
+        "fins:111029"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94517",
+      "topic": "life",
+      "kind": "press",
+      "title": "KB국민은행, 연금 수령·유언대용신탁 고객에 ‘헬스케어 서비스’ 제공",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94517",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94517"
+        }
+      ],
+      "itemIds": [
+        "insnews:94517"
+      ],
+      "summary": "KB국민은행이 지난 18일 만 50세 이상 고객을 대상으로 건강관리 서비스를 제공하는 ‘KB헬스케어 서비스’를 출시했어요. 공적연금 수령 고객과 유언대용신탁 가입 고객, 개인형퇴직연금(IRP) 연금 최초 개시 고객 등 일정 요건을 충족하면 무료로 이용할 수 있어요. 서비스 이용조건과 신청방법은 KB스타뱅킹에서 확인할 수 있어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94516",
+      "topic": "general",
+      "kind": "press",
+      "title": "수익률·맞춤관리 통했다… 교보생명, 퇴직연금사업자 평가 보험업계 1위",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94516",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94516"
+        }
+      ],
+      "itemIds": [
+        "insnews:94516"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94513",
+      "topic": "general",
+      "kind": "press",
+      "title": "라이나생명, AI 비서 ‘피클’과 협력… 보험서비스 접점 넓힌다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94513",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94513"
+        }
+      ],
+      "itemIds": [
+        "insnews:94513"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34559",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험저널 뉴스레터 [2026년 12월 18일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34559",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34559"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34559"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34557",
+      "topic": "life",
+      "kind": "press",
+      "title": "'빅3' 옛말 되나…신한라이프에마저 추월당한 교보생명, 짙어지는 신계약·영업 위기감",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34557",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34557"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34557"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111032",
+      "topic": "general",
+      "kind": "press",
+      "title": "저축성보험 비과세 축소…노후자금 이탈 우려",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111032",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111032"
+        }
+      ],
+      "itemIds": [
+        "fins:111032"
+      ],
+      "summary": "저축성보험의 비과세 한도를 축소할 경우 중·저소득층의 노후자산 형성이 위축되고 장기저축 자금이 이동할 수 있다는 분석이 나왔어요. 우리나라 국민연금의 소득대체율은 33.4%로 경제협력개발기구(OECD) 평균 43.0%를 밑돌고, 66세 이상 노인빈곤율은 39.7%에 달해요. 가계 금융자산 중 보험·연금 비중은 2018년 32.9%에서 지난해 26.6%로 6.3%포인트 하락했어요.",
+      "relevance": "high",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111030",
+      "topic": "industry",
+      "kind": "press",
+      "title": "한화생명, 내년 브랜드 사용료 472억원",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111030",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111030"
+        }
+      ],
+      "itemIds": [
+        "fins:111030"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:MFRDMNZYMVSTQODFGZRGKYRYMI",
+      "topic": "general",
+      "kind": "press",
+      "title": "외국인, 변동성 피해 보험·금융株로… 개인은 여전히 대형주 베팅",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/18/MFRDMNZYMVSTQODFGZRGKYRYMI/",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/18/MFRDMNZYMVSTQODFGZRGKYRYMI/"
+        }
+      ],
+      "itemIds": [
+        "chosun:MFRDMNZYMVSTQODFGZRGKYRYMI"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
     }
   ],
   "status": [
@@ -396,7 +646,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -404,7 +654,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
@@ -412,7 +662,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 57,
       "error": null,
       "note": null,
       "disabled": false
@@ -420,7 +670,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
@@ -438,13 +688,13 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "note": null,
       "disabled": false

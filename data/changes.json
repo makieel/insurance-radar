@@ -391,6 +391,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:insjournal:34557:ai",
+    "category": "life",
+    "title": "내년 1월 판매수수료 분급제 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월",
+    "quote": "내년 1월 판매수수료 분급제 시행으로 GA의 단기 영입 공세가 다소 잦아들 수 있다는 점은 긍정적 요인이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-18",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34557"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "c:chosun:GQ3GGNLBMUZWENJTHAYDMM3BMM:ai",
     "category": "general",
     "title": "보험 상품 설명서 간소화 및 주요 정보 요약 신설",

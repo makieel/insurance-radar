@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T03:51:26.595Z",
+  "generatedAt": "2026-12-18T11:56:58.831Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -5323,6 +5323,271 @@
       "published": "2026-12-18",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "insnews:94526",
+      "source": "insnews",
+      "title": "우리금융, 지주·은행 조직개편… 포용금융·정보보호 역량 강화한다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94526",
+      "published": "2026-12-18",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94525",
+      "source": "insnews",
+      "title": "하나은행, 현대차·기아 해외 협력사에 4000억원 금융지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94525",
+      "published": "2026-12-18",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94524",
+      "source": "insnews",
+      "title": "신협, 14년째 이어온 생명 나눔… ‘헌혈 캠페인’으로 백혈병·소아암 환우 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94524",
+      "published": "2026-12-18",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94522",
+      "source": "insnews",
+      "title": "iFA, 보험산업 ‘디지털 전환’ 공로로 재정경제부 장관 표창",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94522",
+      "published": "2026-12-18",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94520",
+      "source": "insnews",
+      "title": "서민금융진흥원, ‘금융사기 예방 숏폼 공모전’ 수상작 9편 공개",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94520",
+      "published": "2026-12-18",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94518",
+      "source": "insnews",
+      "title": "금감원, 포용금융 우수기관 포상… 국민·부산은행 2관왕",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94518",
+      "published": "2026-12-18",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94517",
+      "source": "insnews",
+      "title": "KB국민은행, 연금 수령·유언대용신탁 고객에 ‘헬스케어 서비스’ 제공",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94517",
+      "published": "2026-12-18",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94516",
+      "source": "insnews",
+      "title": "수익률·맞춤관리 통했다… 교보생명, 퇴직연금사업자 평가 보험업계 1위",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94516",
+      "published": "2026-12-18",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94515",
+      "source": "insnews",
+      "title": "현대해상, 한국선급·비즐리와 선박 사이버보험 국내 도입 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94515",
+      "published": "2026-12-18",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94514",
+      "source": "insnews",
+      "title": "NH농협생명, ‘2026 서울사회공헌대전’ 사회공헌 부문 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94514",
+      "published": "2026-12-18",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94513",
+      "source": "insnews",
+      "title": "라이나생명, AI 비서 ‘피클’과 협력… 보험서비스 접점 넓힌다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94513",
+      "published": "2026-12-18",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73460",
+      "source": "insweek",
+      "title": "보험중개사 최종 합격자 327명···합격률 40.1%",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73460",
+      "published": "2026-12-18",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73459",
+      "source": "insweek",
+      "title": "화재보험협회, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73459",
+      "published": "2026-12-18",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34559",
+      "source": "insjournal",
+      "title": "보험저널 뉴스레터 [2026년 12월 18일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34559",
+      "published": "2026-12-18",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34558",
+      "source": "insjournal",
+      "title": "[18일 보험주 마감시황] 미래에셋생명 8.08% 급락…상장 GA 인카 2.09%·에이플러스 0.43% 반등",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34558",
+      "published": "2026-12-18",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34557",
+      "source": "insjournal",
+      "title": "'빅3' 옛말 되나…신한라이프에마저 추월당한 교보생명, 짙어지는 신계약·영업 위기감",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34557",
+      "published": "2026-12-18",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34556",
+      "source": "insjournal",
+      "title": "[발행인 칼럼] ‘GA 산업, 법인영업의 개척자’ 현학진 회장을 추모하며",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34556",
+      "published": "2026-12-18",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34554",
+      "source": "insjournal",
+      "title": "AI 위협, 금융권 ‘약한 고리’로 확산…금감원, 경영진에 보안 투자 확대 주문",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34554",
+      "published": "2026-12-18",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34553",
+      "source": "insjournal",
+      "title": "흥국화재, 후순위채 감액 발행 이어 흥국생명에 600억원 영구채 발행 추진",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34553",
+      "published": "2026-12-18",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34552",
+      "source": "insjournal",
+      "title": "'AI·데이터로 보험산업 디지털 전환'…iFA, 재정경제부 장관 표창",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34552",
+      "published": "2026-12-18",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111032",
+      "source": "fins",
+      "title": "저축성보험 비과세 축소…노후자금 이탈 우려",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111032",
+      "published": "2026-12-18",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111031",
+      "source": "fins",
+      "title": "AI발 사이버 공격 급증…보험·재보험시장 비상",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111031",
+      "published": "2026-12-18",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111030",
+      "source": "fins",
+      "title": "한화생명, 내년 브랜드 사용료 472억원",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111030",
+      "published": "2026-12-18",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111029",
+      "source": "fins",
+      "title": "iFA, 보험산업 디지털 전환 공로 장관 표창",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111029",
+      "published": "2026-12-18",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:MFRDMNZYMVSTQODFGZRGKYRYMI",
+      "source": "chosun",
+      "title": "외국인, 변동성 피해 보험·금융株로… 개인은 여전히 대형주 베팅",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/18/MFRDMNZYMVSTQODFGZRGKYRYMI/",
+      "published": "2026-12-18",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5426,7 +5691,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -5434,7 +5699,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
@@ -5442,7 +5707,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 57,
       "error": null,
       "note": null,
       "disabled": false
@@ -5450,7 +5715,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
@@ -5468,13 +5733,13 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "note": null,
       "disabled": false
