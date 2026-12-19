@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T03:46:45.656Z",
+  "generatedAt": "2026-12-19T11:27:37.679Z",
   "groups": [
     {
       "id": "g:insjournal:34560",
@@ -49,6 +49,54 @@
       "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111037",
+      "topic": "industry",
+      "kind": "press",
+      "title": "KB손보, 英 로이즈 진출 구체화…위험 인수 자본 투입",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111037",
+      "published": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111037"
+        }
+      ],
+      "itemIds": [
+        "fins:111037"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111035",
+      "topic": "auto",
+      "kind": "press",
+      "title": "보험사가 위험에 빠진다면... 고객은 누가 보호하나",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111035",
+      "published": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111035"
+        }
+      ],
+      "itemIds": [
+        "fins:111035"
+      ],
+      "summary": "미국 대형 보험사 올스테이트는 지난 15일 AI를 활용한 사이버 공격을 지속적으로 받아 고객서비스와 관련된 일부 시스템의 운영을 순차적으로 중단했다고 밝혔어요. 올스테이트는 연체료를 취소하고 실효된 보험계약을 복원하는 조치를 취해 고객이 경제적 피해를 입거나 보험 보장을 받지 못하는 상황을 방지했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
     }
   ],
   "status": [
@@ -175,7 +223,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 51,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false

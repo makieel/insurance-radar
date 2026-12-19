@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T03:46:45.656Z",
+  "generatedAt": "2026-12-19T11:27:37.679Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -5323,6 +5323,33 @@
       "published": "2026-12-19",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "fins:111037",
+      "source": "fins",
+      "title": "KB손보, 英 로이즈 진출 구체화…위험 인수 자본 투입",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111037",
+      "published": "2026-12-19",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111036",
+      "source": "fins",
+      "title": "ABL생명, 후순위채 1000억 발행 완료…기관이 전액 인수",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111036",
+      "published": "2026-12-19",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111035",
+      "source": "fins",
+      "title": "보험사가 위험에 빠진다면... 고객은 누가 보호하나",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111035",
+      "published": "2026-12-19",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5450,7 +5477,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 51,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
