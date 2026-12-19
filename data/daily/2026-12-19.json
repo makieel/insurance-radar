@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T17:28:29.434Z",
+  "generatedAt": "2026-12-19T03:46:45.656Z",
   "groups": [
     {
       "id": "g:insjournal:34560",
@@ -18,6 +18,30 @@
       ],
       "itemIds": [
         "insjournal:34560"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261219029700530",
+      "topic": "general",
+      "kind": "press",
+      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+      "url": "https://www.yna.co.kr/view/AKR20261219029700530",
+      "published": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219029700530"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261219029700530"
       ],
       "summary": null,
       "relevance": "low",
@@ -94,9 +118,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://company.hanwhalife.com/api/comp/v1/get/press-releases",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -151,7 +175,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
       "note": null,
       "disabled": false
@@ -177,13 +201,13 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
       "disabled": false
     },
     {
       "source": "yna",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "note": null,
       "disabled": false

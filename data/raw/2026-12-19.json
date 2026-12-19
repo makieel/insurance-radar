@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T17:28:29.434Z",
+  "generatedAt": "2026-12-19T03:46:45.656Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -5224,6 +5224,105 @@
       "published": "2026-12-18",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "hanwha:3592",
+      "source": "hanwha",
+      "title": "한화생명, 고객패널 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3592",
+      "published": "2026-12-17",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3591",
+      "source": "hanwha",
+      "title": "한화생명, 퐁피두센터 한화에 지역 아동 초청",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3591",
+      "published": "2026-12-16",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3589",
+      "source": "hanwha",
+      "title": "한화생명, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3589",
+      "published": "2026-12-15",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3588",
+      "source": "hanwha",
+      "title": "한화생명, 국내외 ESG 평가서 잇단 성과",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3588",
+      "published": "2026-12-10",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3587",
+      "source": "hanwha",
+      "title": "한화생명, 보험설계사 위한 ‘FP AI 비서’ 오픈",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3587",
+      "published": "2026-12-08",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3586",
+      "source": "hanwha",
+      "title": "한화금융, ‘중동 최대 금융 무대’ 선다… 2년 연속 아부다비금융주간(ADFW) 참여",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3586",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3585",
+      "source": "hanwha",
+      "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 상품 수익률 ‘전체 사업자 1위’",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3585",
+      "published": "2026-12-03",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3584",
+      "source": "hanwha",
+      "title": "한화금융 PLUS, 63빌딩 경험을 한곳에 담은 ‘PLUS 63 멤버십’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3584",
+      "published": "2026-12-01",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3582",
+      "source": "hanwha",
+      "title": "한화생명, ‘위케어리셋’ 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3582",
+      "published": "2026-11-27",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111033",
+      "source": "fins",
+      "title": "은행권 부실채권 부담 확대…지방은행 건전성 ‘빨간불’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111033",
+      "published": "2026-12-19",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261219029700530",
+      "source": "yna",
+      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+      "url": "https://www.yna.co.kr/view/AKR20261219029700530",
+      "published": "2026-12-19",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5294,9 +5393,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://company.hanwhalife.com/api/comp/v1/get/press-releases",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -5351,7 +5450,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
       "note": null,
       "disabled": false
@@ -5377,13 +5476,13 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
       "disabled": false
     },
     {
       "source": "yna",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "note": null,
       "disabled": false
