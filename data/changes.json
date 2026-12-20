@@ -391,6 +391,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:yna:AKR20261219040300030:ai",
+    "category": "general",
+    "title": "동물병원 진료비 표준영수증 도입 시범 사업",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "오는 22일부터",
+    "quote": "농림축산식품부는 대한수의사회·한국동물병원협회·손해보험협회와 오는 22일부터 내년 2월 21일까지 동물병원 진료비 표준 영수증 시범 사업을 한다고 20일 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-19",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261219040300030"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-20"
+  },
+  {
     "id": "c:insjournal:34557:ai",
     "category": "life",
     "title": "내년 1월 판매수수료 분급제 시행",
