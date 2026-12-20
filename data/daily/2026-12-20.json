@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T03:34:05.157Z",
+  "generatedAt": "2026-12-20T11:36:13.792Z",
   "groups": [
     {
       "id": "g:insnews:94533",
@@ -270,31 +270,127 @@
       "relevanceBy": "ai",
       "importance": 5,
       "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94531",
+      "topic": "general",
+      "kind": "press",
+      "title": "상속권 잃어도 사망보험금 받을 수 있나… 수익자 지정 따라 법 해석 엇갈려",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94531",
+      "published": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94531"
+        }
+      ],
+      "itemIds": [
+        "insnews:94531"
+      ],
+      "summary": "부양의무를 위반한 상속인의 상속권을 박탈하는 개정 민법이 올해 1월 1일부터 시행 중이지만, 상속권을 잃은 사람이 사망보험금을 받을 수 있는지를 두고는 보험수익자 지정 방식에 따라 법적 해석이 엇갈리고 있어요. 특정인이 수익자로 지정된 경우와 달리, '법정상속인'으로 지정된 계약에서는 보험금 지급 대상과 범위를 두고 해석이 나뉘고 있어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:donga:135231839",
+      "topic": "medical",
+      "kind": "press",
+      "title": "내년 실손보험료 뛴다…‘1조 적자’ 보험사들 8~9% 인상 수순",
+      "url": "https://www.donga.com/news/Economy/article/all/20261220/135231839/1",
+      "published": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "sources": [
+        {
+          "name": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261220/135231839/1"
+        }
+      ],
+      "itemIds": [
+        "donga:135231839"
+      ],
+      "summary": "보험회사들이 내년도 실손보험료를 전 세대에서 평균 8~9% 인상을 추진하고 있어요. 자동차보험료도 추가 인상을 꾀하고 있어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:donga:135231657",
+      "topic": "medical",
+      "kind": "press",
+      "title": "실손보험료 인상폭 3년 연속 커지나…내년 8~9% 전망",
+      "url": "https://www.donga.com/news/Economy/article/all/20261220/135231657/1",
+      "published": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "sources": [
+        {
+          "name": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261220/135231657/1"
+        }
+      ],
+      "itemIds": [
+        "donga:135231657"
+      ],
+      "summary": "내년 실손의료보험 보험료가 전 세대 평균 8~9%가량 오를 것으로 전망돼요. 생명보험협회와 손해보험협회는 요율 검증과 협의 절차가 마무리되는 대로 최종 인상률을 발표할 예정이에요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:chosun:MQ4DIY3DHFRGEMJSMJRWMMLFGQ",
+      "topic": "general",
+      "kind": "press",
+      "title": "내일부터 고인 명의 통신비·보험료 자동 납부 한 번에 조회 가능",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/20/MQ4DIY3DHFRGEMJSMJRWMMLFGQ/",
+      "published": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/20/MQ4DIY3DHFRGEMJSMJRWMMLFGQ/"
+        }
+      ],
+      "itemIds": [
+        "chosun:MQ4DIY3DHFRGEMJSMJRWMMLFGQ"
+      ],
+      "summary": "오는 21일부터 유족이 금융회사 영업점 한 곳만 방문하면 고인 명의의 계좌에 등록된 통신비와 보험료 등의 자동 납부 내역을 한 번에 조회할 수 있어요. 은행·저축은행·상호금융·우체국 등이 참여하는 '고인 명의의 자동 납부 내역 일괄 조회 서비스'가 시행돼요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
     }
   ],
   "status": [
     {
       "source": "fsc-press",
-      "ok": true,
+      "ok": false,
       "count": 61,
-      "error": null,
-      "note": "RSS 점검 중(404) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
       "source": "fsc-rule",
-      "ok": true,
+      "ok": false,
       "count": 10,
-      "error": null,
-      "note": null,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
       "source": "fss-press",
       "ok": true,
-      "count": 10,
+      "count": 90,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -302,7 +398,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -310,7 +406,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": null,
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
@@ -324,9 +420,9 @@
     {
       "source": "klia-press",
       "ok": true,
-      "count": 10,
+      "count": 12,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -372,7 +468,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 53,
+      "count": 55,
       "error": null,
       "note": null,
       "disabled": false
@@ -396,7 +492,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 54,
+      "count": 55,
       "error": null,
       "note": null,
       "disabled": false
@@ -412,7 +508,7 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -420,7 +516,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false
