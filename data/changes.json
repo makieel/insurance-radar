@@ -391,6 +391,94 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:insnews:94441:ai",
+    "category": "general",
+    "title": "태국, 개정된 보험 판매 규정 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "태국 보험감독위원회(OIC)가 디지털 환경 변화에 대응하고 금융소비자 보호를 강화하기 위해 내년 1월 1일부터 개정된 보험 판매 규정을 시행한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-21",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94441"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "c:insnews:94479:ai",
+    "category": "general",
+    "title": "국세청 연말정산 간소화 서비스 내년 1월 15일 개통",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "연말",
+    "quote": "국세청 연말정산 간소화 서비스가 내년 1월 15일 개통될 예정인 가운데, 매달 납부하는 보험료와 의료비, 연금계좌 등 항목별 공제 요건을 미리 확인해 누락 없이 챙기는 것이 중요하다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-21",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94479"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "c:insweek:73430:ai",
+    "category": "medical",
+    "title": "내년부터 보험사 의료자문 소비자 참여 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년부터",
+    "quote": "이 상황에서 내년부터는 보험사 의료자문의 착수와 선정 등 모든 단계에서 소비자 참여가 확대된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-21",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73430"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "c:insweek:73466:ai",
+    "category": "general",
+    "title": "의료자문 표준내부통제기준 개정",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월부터",
+    "quote": "생명·손해보험협회는 이와 관련 개선안을 마련한 뒤 후속절차를 거쳐 내년 1월부터 시행한다고 최근 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-21",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73466"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-21"
+  },
+  {
     "id": "c:yna:AKR20261219040300030:ai",
     "category": "general",
     "title": "동물병원 진료비 표준영수증 도입 시범 사업",
