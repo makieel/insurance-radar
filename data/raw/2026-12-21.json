@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T03:52:35.004Z",
+  "generatedAt": "2026-12-21T14:10:10.619Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -5638,32 +5638,2199 @@
       "published": "2026-12-21",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "insnews:94562",
+      "source": "insnews",
+      "title": "현대해상, 지역사회 봉사활동 공로로 ‘대통령표창’ 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94562",
+      "published": "2026-12-21",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94555",
+      "source": "insnews",
+      "title": "우리은행, 3년 내 ‘AI 네이티브 뱅크’ 구현 본격화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94555",
+      "published": "2026-12-21",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94560",
+      "source": "insnews",
+      "title": "이찬진 금감원장 “보안통제 소홀해 해킹 반복시 제재 검토”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94560",
+      "published": "2026-12-21",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94558",
+      "source": "insnews",
+      "title": "이억원 금융위원장, ‘사람 살리는 금융’ 캠페인 참여… 포용금융 확산 강조",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94558",
+      "published": "2026-12-21",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94556",
+      "source": "insnews",
+      "title": "[인사] 신용회복위원회",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94556",
+      "published": "2026-12-21",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94554",
+      "source": "insnews",
+      "title": "변광식 지에이코리아 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94554",
+      "published": "2026-12-21",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94550",
+      "source": "insnews",
+      "title": "은행권, 소상공인 경영 개선 지원 성과 공유… 우수사례 48건 발표",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94550",
+      "published": "2026-12-21",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94548",
+      "source": "insnews",
+      "title": "서민금융, 주거·보험·카드까지 지원 확대… 복합지원 고도화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94548",
+      "published": "2026-12-21",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73483",
+      "source": "insweek",
+      "title": "현대해상, ‘2026년 대한민국 자원봉사대상’ 대통령표창 수상",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73483",
+      "published": "2026-12-21",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73480",
+      "source": "insweek",
+      "title": "변광식 지에이코리아 사장, ‘사람 살리는 금융’ 캠페인 동참",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73480",
+      "published": "2026-12-21",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73479",
+      "source": "insweek",
+      "title": "신한라이프, 우수 고객 초청 문화행사 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73479",
+      "published": "2026-12-21",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34585",
+      "source": "insjournal",
+      "title": "[신간] 엑셀 하나로 보고서·이메일까지… AI를 ‘내 직원’처럼 쓰는 법 담은 ‘바로바로 클로드 코드’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34585",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34584",
+      "source": "insjournal",
+      "title": "보험저널 뉴스레터 [2026년 12월 21일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34584",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34582",
+      "source": "insjournal",
+      "title": "'20여 년 나눔' 결실…현대해상, 대한민국 자원봉사대상 대통령표창",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34582",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34581",
+      "source": "insjournal",
+      "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34581",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34580",
+      "source": "insjournal",
+      "title": "[21일 보험주 마감시황] 삼성생명 7.37% 급등…인카 4.39%·에이플러스 4.26% 상승세 확대",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34580",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34579",
+      "source": "insjournal",
+      "title": "지에이코리아 변광식 사장, '사람 살리는 금융' 캠페인 동참",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34579",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34577",
+      "source": "insjournal",
+      "title": "[기고] AI 시대가 보험회사 관리자에게 던지는 본질적 질문",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34577",
+      "published": "2026-12-21",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34576",
+      "source": "insjournal",
+      "title": "‘AI가 일하고 사람은 판단’…KGA에셋, 전사 AX 전환 가속",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34576",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34575",
+      "source": "insjournal",
+      "title": "글로벌 AI 에이전트 개방형 표준 '포피(PAP)'가 여는 보험 혁신 시대…장기 파급력과 보험사의 4대 과제",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34575",
+      "published": "2026-12-21",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34574",
+      "source": "insjournal",
+      "title": "장기 일관성 흔드는 해약환급금준비금 개편…'건전성 통제·감독 원칙' 시험대",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34574",
+      "published": "2026-12-21",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34573",
+      "source": "insjournal",
+      "title": "상속금으로 갚겠다더니…보험설계사, 97차례에 걸쳐 8억2280만원 가로채",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34573",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111058",
+      "source": "fins",
+      "title": "GA 수수료 개편 ‘초읽기’…실무기준 구체화",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111058",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111057",
+      "source": "fins",
+      "title": "건강보험 재정 누수 방지…요양기관 방문확인 절차 개선",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111057",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111056",
+      "source": "fins",
+      "title": "한화생명·현대해상, 올해 결산배당 재개 가능성 ‘솔솔’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111056",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111054",
+      "source": "fins",
+      "title": "잇따른 보험사 상품·영업 규제…시장 자율경쟁 위축 우려",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111054",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111052",
+      "source": "fins",
+      "title": "지에이코리아, 금융취약계층 보호 캠페인 동참",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111052",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111050",
+      "source": "fins",
+      "title": "통합 부채증명서 발급 개시…보험사 19곳 참여",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111050",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111049",
+      "source": "fins",
+      "title": "KGA에셋, 자체 LLM 구축…전사 AX 전환 추진",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111049",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:PTPYRIYEJ5EOPMG45HJZROEIIY",
+      "source": "chosun",
+      "title": "[단독]내년 車 보험료 평균 1% 인하…실손보험은 평균 9% 인상",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/21/PTPYRIYEJ5EOPMG45HJZROEIIY/",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fss-press:250091",
+      "source": "fss-press",
+      "title": "우체국 소포상자로 민생금융범죄 피해 예방 알린다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250091&menuNo=200218",
+      "published": "2026-11-30",
+      "hints": [
+        "민생침해대응총괄국/금융사기대응단/보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "261130_(보도자료) 우체국 소포상자로 민생금융범죄 피해 예방 알린다.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=874a9cb224c942b69ab2a0c1ce65730f&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261130_(보도자료) 우체국 소포상자로 민생금융범죄 피해 예방 알린다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=874a9cb224c942b69ab2a0c1ce65730f&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:250089",
+      "source": "fss-press",
+      "title": "전세 계약이 조기 종료되었다면 보험료도 환급받으세요",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250089&menuNo=200218",
+      "published": "2026-11-30",
+      "hints": [
+        "보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "261130_(보도자료) 전세 계약이 조기 종료되었다면 보험료도 환급받으세요.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=302d3f473b8d41c98549486a32d060a9&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261130_(보도자료) 전세 계약이 조기 종료되었다면 보험료도 환급받으세요.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=302d3f473b8d41c98549486a32d060a9&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:250054",
+      "source": "fss-press",
+      "title": "26.9월말 보험회사 대출채권 현황",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250054&menuNo=200218",
+      "published": "2026-11-27",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "261126_(보도자료) 26.9월말 보험회사 대출채권 현황.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=e7192e6e2e3e4e3299b1d3b5adeaa1af&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261126_(보도자료) 26.9월말 보험회사 대출채권 현황.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=e7192e6e2e3e4e3299b1d3b5adeaa1af&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:250030",
+      "source": "fss-press",
+      "title": "보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250030&menuNo=200218",
+      "published": "2026-11-26",
+      "hints": [
+        "보험상품분쟁1국/보험감독국/보험검사1국/보험검사2국/보험검사3국"
+      ],
+      "attachments": [
+        {
+          "name": "261126_(보도자료) 보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다..hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2c1c35428aee40349f36ec7fb91a85a6&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261126_(보도자료) 보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2c1c35428aee40349f36ec7fb91a85a6&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:250011",
+      "source": "fss-press",
+      "title": "2026년 1~9월 보험회사 경영실적(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250011&menuNo=200218",
+      "published": "2026-11-25",
+      "hints": [
+        "보험검사2국/보험검사1국"
+      ],
+      "attachments": [
+        {
+          "name": "261124_(보도자료) 2026년 1~9월 보험회사 경영실적(잠정).hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=95ea11bd336746bca88295f4274d9c36&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261124_(보도자료) 2026년 1~9월 보험회사 경영실적(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=95ea11bd336746bca88295f4274d9c36&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249964",
+      "source": "fss-press",
+      "title": "보험업법 시행령, 금융기관검사및제재에관한규정 개정안 입법예고('26.11.25.~'27.1.4.) 실시",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249964&menuNo=200218",
+      "published": "2026-11-24",
+      "hints": [
+        "보험감독국/보험검사3국"
+      ],
+      "attachments": [
+        {
+          "name": "261124_(보도자료) 보험업법 시행령, 금융기관검사및제재에관한규정 개정안 입법예고('26.11.25.~'27.1.4.) 실시.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=dd9677fc7c5b465eaf790d8022d9aa7b&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261124_(보도자료) 보험업법 시행령, 금융기관검사및제재에관한규정 개정안 입법예고('26.11.25.~'27.1.4.) 실시.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=dd9677fc7c5b465eaf790d8022d9aa7b&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249919",
+      "source": "fss-press",
+      "title": "깜빡 잊고 지나가버린 지난 3년간 실손보험금, '실손24'를 통해 한방에 청구하고 받을 수 있습니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249919&menuNo=200218",
+      "published": "2026-11-19",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "261119_(보도자료) 깜빡 잊고 지나가버린 지난 3년간 실손보험금, '실손24'를 통해 한방에 청구하고 받을 수 있습니다.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1f34471b7144b509f4af4c0febfa82f&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261119_(보도자료) 깜빡 잊고 지나가버린 지난 3년간 실손보험금, '실손24'를 통해 한방에 청구하고 받을 수 있습니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1f34471b7144b509f4af4c0febfa82f&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "261119_(별첨1) 금융위원회 부위원장 모두발언.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1f34471b7144b509f4af4c0febfa82f&fileSn=3&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261119_(별첨2-1) 실손24 미청구 보험금 찾아주기 서비스.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1f34471b7144b509f4af4c0febfa82f&fileSn=4&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "261119_(별첨2-2) 실손24 연계 추진 현황.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1f34471b7144b509f4af4c0febfa82f&fileSn=5&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "261119_(별첨2-3) 실손 계약전환할인 및 선택형 할인특약 제도 관련 발표안건.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1f34471b7144b509f4af4c0febfa82f&fileSn=6&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "261119_(별첨3) 실손 계약전환 할인 및 선택형 할인특약 제도 관련 Q&A.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1f34471b7144b509f4af4c0febfa82f&fileSn=7&bbsId=",
+          "type": "hwp"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249916",
+      "source": "fss-press",
+      "title": "저축성보험, 만기 후에도 최대 3년까지 연금으로 전환할 수 있습니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249916&menuNo=200218",
+      "published": "2026-11-19",
+      "hints": [
+        "보험상품분쟁1국"
+      ],
+      "attachments": [
+        {
+          "name": "261119_(보도자료) 저축성보험, 만기 후에도 최대 3년까지 연금으로 전환할 수 있습니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=c6b13dca46254391b04930e35d325f9e&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261119_(보도자료) 저축성보험, 만기 후에도 최대 3년까지 연금으로 전환할 수 있습니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=c6b13dca46254391b04930e35d325f9e&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249905",
+      "source": "fss-press",
+      "title": "전동킥보드로 사고 내고 음주운전 차량 표적 사고 유발까지... 자동차 보험사기, 이렇게 예방하세요",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249905&menuNo=200218",
+      "published": "2026-11-18",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "261118_(보도자료) 전동킥보드로 사고 내고 음주운전 차량 표적 사고 유발까지... 자동차 보험사기, 이렇게 예방하세요.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=769d2ca0324546dabc441b64df5e4f9a&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261118_(보도자료) 전동킥보드로 사고 내고 음주운전 차량 표적 사고 유발까지... 자동차 보험사기, 이렇게 예방하세요.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=769d2ca0324546dabc441b64df5e4f9a&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249804",
+      "source": "fss-press",
+      "title": "2026년 10월 가계대출 동향(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249804&menuNo=200218",
+      "published": "2026-11-11",
+      "hints": [
+        "은행리스크감독국/보험감독국/중소금융감독국/여신금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "261111_(보도자료) 2026년 10월 가계대출 동향(잠정).hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=cf42a7c8472c4a3abd6e3dad748fa2bf&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261111_(보도자료) 2026년 10월 가계대출 동향(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=cf42a7c8472c4a3abd6e3dad748fa2bf&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249734",
+      "source": "fss-press",
+      "title": "계리가정보고서 도입 등 보험업감독규정 개정안 금융위원회 의결",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249734&menuNo=200218",
+      "published": "2026-11-04",
+      "hints": [
+        "계리리스크감독국/보험감독국/보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "261104_(보도자료) 계리가정보고서 도입 등 보험업감독규정 개정안 금융위원회 의결.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2bca6e2f3a04499ea5c4d582e3c604e6&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261104_(보도자료) 계리가정보고서 도입 등 보험업감독규정 개정안 금융위원회 의결.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2bca6e2f3a04499ea5c4d582e3c604e6&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249670",
+      "source": "fss-press",
+      "title": "사회초년생 청년 운전자가 자동차보험 할인혜택을 쉽게 받을 수 있도록 가입 절차를 개선합니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249670&menuNo=200218",
+      "published": "2026-11-02",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "261102_(보도자료) 사회초년생 청년 운전자가 자동차보험 할인혜택을 쉽게 받을 수 있도록 가입 절차를 개선합니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=1e899a41a8264ec48f60c84f4b2a9a01&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261102_(보도자료) 사회초년생 청년 운전자가 자동차보험 할인혜택을 쉽게 받을 수 있도록 가입 절차를 개선합니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=1e899a41a8264ec48f60c84f4b2a9a01&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:249656",
+      "source": "fss-press",
+      "title": "자동 가입되는 시민안전보험, 보험금 청구까지 꼭 챙기세요",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249656&menuNo=200218",
+      "published": "2026-11-01",
+      "hints": [
+        "보험상품분쟁1국"
+      ],
+      "attachments": [
+        {
+          "name": "261030_(보도자료) 자동 가입되는 시민안전보험, 보험금 청구까지 꼭 챙기세요.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b3c8fb67a2f44e91a6263abcc216155e&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261030_(보도자료) 자동 가입되는 시민안전보험, 보험금 청구까지 꼭 챙기세요.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b3c8fb67a2f44e91a6263abcc216155e&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:247619",
+      "source": "fss-press",
+      "title": "보험사기 연루 보험업종사자에 대한 등록취소, 업무정지 등 제재",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=247619&menuNo=200218",
+      "published": "2026-10-29",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "261029_(보도참고) 보험사기 연루 보험업종사자에 대한 등록취소, 업무정지 등 제재.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7c60a9d19cae4d22872233002b3dbb7f&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261029_(보도참고) 보험사기 연루 보험업종사자에 대한 등록취소, 업무정지 등 제재.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7c60a9d19cae4d22872233002b3dbb7f&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:243965",
+      "source": "fss-press",
+      "title": "간호조무사 대상 보험사기 예방교육 실시",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=243965&menuNo=200218",
+      "published": "2026-10-26",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "261026_(보도자료) 간호조무사 대상 보험사기 예방교육 실시.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=76db047a34154910bd7a4e4e67fd61db&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261026_(보도자료) 간호조무사 대상 보험사기 예방교육 실시.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=76db047a34154910bd7a4e4e67fd61db&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:239722",
+      "source": "fss-press",
+      "title": "금융권의 소멸시효 연장 관행을 개선하기 위해 조건부 대손인정제도가 시행됩니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=239722&menuNo=200218",
+      "published": "2026-10-12",
+      "hints": [
+        "은행감독국/중소금융감독국/소비자보호감독총괄국/여신금융감독국/자본시장감독국/자산운용감독국/보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "261008_(보도자료) 금융권의 소멸시효 연장 관행을 개선하기 위해 조건부 대손인정제도가 시행됩니다.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=4af1c020b1154b139a2a7fd3933403a1&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261008_(보도자료) 금융권의 소멸시효 연장 관행을 개선하기 위해 조건부 대손인정제도가 시행됩니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=4af1c020b1154b139a2a7fd3933403a1&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:237413",
+      "source": "fss-press",
+      "title": "전환하고 싶어요 한 마디면 보험료가 할인됩니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=237413&menuNo=200218",
+      "published": "2026-10-05",
+      "hints": [
+        "보험검사2국/보험검사1국"
+      ],
+      "attachments": [
+        {
+          "name": "261002_(보도자료) 전환하고 싶어요 한 마디면 보험료가 할인됩니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8be5dbd183024541bfdab78f2223d54a&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "261002_(보도자료) 전환하고 싶어요 한 마디면 보험료가 할인됩니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8be5dbd183024541bfdab78f2223d54a&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:232597",
+      "source": "fss-press",
+      "title": "의료계,플랫폼 협력으로 “실손24” 연계율 제고 나선다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=232597&menuNo=200218",
+      "published": "2026-09-30",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "(금감원)260930(보도자료) 의료계·플랫폼 협력으로 “실손24” 연계율 제고 나선다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=31992b2a222d4f31bc0a5bbd760a605d&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "(금감원)260930(보도자료) 의료계·플랫폼 협력으로 “실손24” 연계율 제고 나선다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=31992b2a222d4f31bc0a5bbd760a605d&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:231823",
+      "source": "fss-press",
+      "title": "2026년 상반기 보험사기 적발현황 및 대응방안",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=231823&menuNo=200218",
+      "published": "2026-09-28",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260928_(보도자료) 2026년 상반기 보험사기 적발현황 및 대응방안.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6c849d9f3e424285a4f5f6ec9ba53849&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260928_(보도자료) 2026년 상반기 보험사기 적발현황 및 대응방안.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6c849d9f3e424285a4f5f6ec9ba53849&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:229239",
+      "source": "fss-press",
+      "title": "2026년 제49회 보험계리사 및 손해사정사 최종 합격자 발표",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=229239&menuNo=200218",
+      "published": "2026-09-18",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260918_(보도자료) 2026년 제49회 보험계리사 및 손해사정사 최종 합격자 발표.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8590483df7644650bafd0b1be4ed33a6&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260918_(보도자료) 2026년 제49회 보험계리사 및 손해사정사 최종 합격자 발표.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8590483df7644650bafd0b1be4ed33a6&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:228837",
+      "source": "fss-press",
+      "title": "금융권 취업, 어떻게 준비할까 기업이 장애 청년에게 직접 들려준다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228837&menuNo=200218",
+      "published": "2026-09-16",
+      "hints": [
+        "은행감독국/자본시장감독국/보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260916_(보도자료) 금융권 취업, 어떻게 준비할까 기업이 장애 청년에게 직접 들려준다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=420cd77bc50842d49d709217c2afd8d3&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260916_(보도자료) 금융권 취업, 어떻게 준비할까 기업이 장애 청년에게 직접 들려준다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=420cd77bc50842d49d709217c2afd8d3&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:228833",
+      "source": "fss-press",
+      "title": "의료기관 부당청구 방지 및 보험사기 근절을 위한금융감독원-건강보험심사평가원 간 업무협약 체결",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228833&menuNo=200218",
+      "published": "2026-09-16",
+      "hints": [
+        "보험사기대응단/보험감독국/보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260915_(보도자료) 의료기관 부당청구 및 보험사기 근절을 위한 금융감독원-건강보험심사평가원 간 업무협약 체결.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=df2922a95553459f946e07bf584a2d33&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260915_(보도자료) 의료기관 부당청구 및 보험사기 근절을 위한 금융감독원-건강보험심사평가원 간 업무협약 체결.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=df2922a95553459f946e07bf584a2d33&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:228597",
+      "source": "fss-press",
+      "title": "2026년 상반기 자동차보험 사업실적(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228597&menuNo=200218",
+      "published": "2026-09-15",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260914_(보도자료) 2026년 상반기 자동차보험 사업실적(잠정).hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=67680d2b66454c80a11ac2554c7b85fa&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260914_(보도자료) 2026년 상반기 자동차보험 사업실적(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=67680d2b66454c80a11ac2554c7b85fa&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:228414",
+      "source": "fss-press",
+      "title": "보험권 소비자보호,보상담당 부서장 확대 간담회 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=228414&menuNo=200218",
+      "published": "2026-09-14",
+      "hints": [
+        "보험상품분쟁2국/보험상품분쟁1국/보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260914_(보도자료) 보험권 소비자보호, 보상담당 부서장 확대 간담회 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7e2f0ab8b64247fba81a2377a7a26af8&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260914_(보도자료) 보험권 소비자보호, 보상담당 부서장 확대 간담회 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7e2f0ab8b64247fba81a2377a7a26af8&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:227769",
+      "source": "fss-press",
+      "title": "IFRS17 체계下 계리가정 보고서 도입으로 보험부채 평가의 합리성과 신뢰성을 제고하겠습니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=227769&menuNo=200218",
+      "published": "2026-09-11",
+      "hints": [
+        "계리리스크감독국/보험감독국/보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260911_(보도참고) IFRS17 체계下 계리가정 보고서 도입으로 보험부채 평가의 합리성과 신뢰성을 제고하겠습니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2fac7c31fc2f4a0eba79608d099d5c1e&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260911_(보도참고) IFRS17 체계下 계리가정 보고서 도입으로 보험부채 평가의 합리성과 신뢰성을 제고하겠습니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2fac7c31fc2f4a0eba79608d099d5c1e&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:227573",
+      "source": "fss-press",
+      "title": "금감원, 보험회사 성과평가 관행 개선 워크숍 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=227573&menuNo=200218",
+      "published": "2026-09-09",
+      "hints": [
+        "보험검사1국/보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260909_(보도자료) 금감원, 보험회사 성과평가 관행 개선 워크숍 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=41e9c63ed7f3465ba7a6a997f189aae3&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260909_(보도자료) 금감원, 보험회사 성과평가 관행 개선 워크숍 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=41e9c63ed7f3465ba7a6a997f189aae3&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "260909_(별첨) 박지선 부원장 말씀자료.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=41e9c63ed7f3465ba7a6a997f189aae3&fileSn=3&bbsId=",
+          "type": "hwp"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:227555",
+      "source": "fss-press",
+      "title": "2026년 8월 가계대출 동향(잠정) 및 가계부채 점검회의 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=227555&menuNo=200218",
+      "published": "2026-09-09",
+      "hints": [
+        "은행리스크감독국/보험감독국/중소금융감독국/여신금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260909_(보도자료) 2026년 8월 가계대출 동향(잠정) 및 가계부채 점검회의 개최.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2150790ff21f4ffbad9504da889d625c&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260909_(보도자료) 2026년 8월 가계대출 동향(잠정) 및 가계부채 점검회의 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2150790ff21f4ffbad9504da889d625c&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:226952",
+      "source": "fss-press",
+      "title": "금융 인허가, 등록 사전협의 절차가 더욱 편리해집니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=226952&menuNo=200218",
+      "published": "2026-09-06",
+      "hints": [
+        "감독혁신국/디지털금융총괄국/정보화전략국/자본시장감독국/자산운용감독국/보험감독국/여신금융감독국/전자금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260904_(보도자료) 금융 인허가등록 신청 절차가 더욱 편리해집니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8638f65bb00b48048530c79dbe6835a4&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260904_(보도자료) 금융 인허가등록 신청 절차가 더욱 편리해집니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8638f65bb00b48048530c79dbe6835a4&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:226318",
+      "source": "fss-press",
+      "title": "26.9.10.부터 자동차보험 치료비 보상 절차가 개편됩니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=226318&menuNo=200218",
+      "published": "2026-09-02",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260902_(보도자료) 26.9.10.부터 자동차보험 치료비 보상 절차가 개편됩니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=11f04278d6df4526a8bfa9993bd48d06&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260902_(보도자료) 26.9.10.부터 자동차보험 치료비 보상 절차가 개편됩니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=11f04278d6df4526a8bfa9993bd48d06&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:225383",
+      "source": "fss-press",
+      "title": "26.6월말 보험회사 대출채권 현황",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=225383&menuNo=200218",
+      "published": "2026-08-28",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260827_(보도자료) 26.6월말 보험회사 대출채권 현황.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5ac714a51408472e927f808351e4fb11&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260827_(보도자료) 26.6월말 보험회사 대출채권 현황.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5ac714a51408472e927f808351e4fb11&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:225268",
+      "source": "fss-press",
+      "title": "2026년 상반기 보험회사 경영실적(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=225268&menuNo=200218",
+      "published": "2026-08-27",
+      "hints": [
+        "보험검사1국/보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260826_(보도자료) 2026년 상반기 보험회사 경영실적(잠정).hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=cacda8cee9aa48deb9737875d9581eaa&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260826_(보도자료) 2026년 상반기 보험회사 경영실적(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=cacda8cee9aa48deb9737875d9581eaa&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:223857",
+      "source": "fss-press",
+      "title": "수해 피해 가계, 중소기업을 위한 금융지원방안",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=223857&menuNo=200218",
+      "published": "2026-08-20",
+      "hints": [
+        "감독혁신국/은행감독국/보험감독국/여신금융감독국/중소금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260820_(보도참고) 수해 피해 가계, 중소기업을 위한 금융지원방안.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b22c1e10cfb440b98570669f4c869530&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260820_(보도참고) 수해 피해 가계, 중소기업을 위한 금융지원방안.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b22c1e10cfb440b98570669f4c869530&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:222754",
+      "source": "fss-press",
+      "title": "2026년 7월 가계대출 동향(잠정) 및 「확대 가계부채 점검회의」 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=222754&menuNo=200218",
+      "published": "2026-08-14",
+      "hints": [
+        "감독혁신국/은행리스크감독국/보험감독국/중소금융감독국/여신금융감독국/중소금융검사1국/신용감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260814_(보도자료) 2026년 7월 가계대출 동향(잠정) 및 「확대 가계부채 점검회의」 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=c61d704e9cbb4c01b39009430e5aa9dc&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260814_(보도자료) 2026년 7월 가계대출 동향(잠정) 및 「확대 가계부채 점검회의」 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=c61d704e9cbb4c01b39009430e5aa9dc&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "260814_(별첨) 확대 가계부채 점검회의 금융위원장 모두발언.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=c61d704e9cbb4c01b39009430e5aa9dc&fileSn=3&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260814_(별첨) 확대 가계부채 점검회의 금융위원장 모두발언.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=c61d704e9cbb4c01b39009430e5aa9dc&fileSn=4&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:222219",
+      "source": "fss-press",
+      "title": "'보험사기 잡아낸 노하우, 적극 공유합니다' 보험사기 조사를 통한 적발예방 우수사례 공모전 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=222219&menuNo=200218",
+      "published": "2026-08-11",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260811_(보도자료) '보험사기 잡아낸 노하우, 적극 공유합니다' 보험사기 조사를 통한 적발예방 우수사례 공모전 개최.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=ccb77e905a2f41cea36f2cd46b45e7b2&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260811_(보도자료) '보험사기 잡아낸 노하우, 적극 공유합니다' 보험사기 조사를 통한 적발예방 우수사례 공모전 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=ccb77e905a2f41cea36f2cd46b45e7b2&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:219361",
+      "source": "fss-press",
+      "title": "금융분쟁조정위원회, 금융소비자 권익보호를 위해 간편심사보험의 계약전 알릴의무 범위를 명확화",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219361&menuNo=200218",
+      "published": "2026-07-27",
+      "hints": [
+        "소비자권익보호국/보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260727_(보도자료) 금융분쟁조정위원회, 금융소비자 권익보호를 위해 간편심사보험의 계약전 알릴의무 범위를 명확화.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=e325d19fe80e46f6bb8dc451cc7c448a&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260727_(보도자료) 금융분쟁조정위원회, 금융소비자 권익보호를 위해 간편심사보험의 계약전 알릴의무 범위를 명확화.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=e325d19fe80e46f6bb8dc451cc7c448a&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:219178",
+      "source": "fss-press",
+      "title": "여행자보험 가입 시 알아야 할 유익정보 및 주요 분쟁조정사례를 알려드립니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219178&menuNo=200218",
+      "published": "2026-07-12",
+      "hints": [
+        "보험상품분쟁1국"
+      ],
+      "attachments": [
+        {
+          "name": "260710_(보도자료) 여행자보험 가입시 알아야 할 유익정보 및 주요 분쟁조정사례를 알려드립니다.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5df1e72aed924172b5802dc742838736&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260710_(보도자료) 여행자보험 가입시 알아야 할 유익정보 및 주요 분쟁조정사례를 알려드립니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5df1e72aed924172b5802dc742838736&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:219148",
+      "source": "fss-press",
+      "title": "2026년 6월 가계대출 동향(잠정) 및 가계부채 점검회의 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219148&menuNo=200218",
+      "published": "2026-07-09",
+      "hints": [
+        "은행리스크감독국/보험감독국/중소금융감독국/여신금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260709_(보도자료) 2026년 6월 가계대출 동향(잠정) 및 가계부채 점검회의 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f927a1c11bdf46a5b4a0460b64863c63&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260709_(보도자료) 2026년 6월 가계대출 동향(잠정) 및 가계부채 점검회의 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f927a1c11bdf46a5b4a0460b64863c63&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:219100",
+      "source": "fss-press",
+      "title": "고속도로 주행 중, 장마기간, 평상시보다 사고에 유의하여야 합니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219100&menuNo=200218",
+      "published": "2026-07-08",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260707_(보도자료) 고속도로 주행 중, 장마기간, 평상시보다 사고에 유의하여야 합니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=ca28d5e6938845eaaae142b325575ab0&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260707_(보도자료) 고속도로 주행 중, 장마기간, 평상시보다 사고에 유의하여야 합니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=ca28d5e6938845eaaae142b325575ab0&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:219062",
+      "source": "fss-press",
+      "title": "7월부터 자동차사고 과실비율 등 관련 민원을 보험협회에서 신속하게 처리할 예정입니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219062&menuNo=200218",
+      "published": "2026-07-05",
+      "hints": [
+        "소비자소통국/보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260703_(보도자료) 7월부터 자동차사고 과실비율 등 관련 민원을 보험협회에서 신속하게 처리할 예정입니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=991ba25217374caf92fdb849f6089699&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260703_(보도자료) 7월부터 자동차사고 과실비율 등 관련 민원을 보험협회에서 신속하게 처리할 예정입니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=991ba25217374caf92fdb849f6089699&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:219004",
+      "source": "fss-press",
+      "title": "금융기관보험대리점 판매비중 규제개선 등 혁신금융서비스 31건 신규 지정 의결",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=219004&menuNo=200218",
+      "published": "2026-07-01",
+      "hints": [
+        "디지털금융총괄국/전자금융감독국/은행감독국/보험감독국/외환감독국/소비자보호감독총괄국"
+      ],
+      "attachments": [
+        {
+          "name": "260701_(보도자료) 금융기관보험대리점 판매비중 규제개선 등 혁신금융서비스 31건 신규 지정 의결.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=77fed989cee1444db6ea1fc589a3447c&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260701_(보도자료) 금융기관보험대리점 판매비중 규제개선 등 혁신금융서비스 31건 신규 지정 의결.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=77fed989cee1444db6ea1fc589a3447c&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218989",
+      "source": "fss-press",
+      "title": "「보험점검센터」는 공공기관이 아닙니다 개인정보 제공 동의 요청에 유의하세요.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218989&menuNo=200218",
+      "published": "2026-07-01",
+      "hints": [
+        "보험검사3국"
+      ],
+      "attachments": [
+        {
+          "name": "260701_(보도자료) 보험점검센터는 공공기관이 아닙니다 개인정보 제공 동의 요청에 유의하세요.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=536f020f62ee433f8171737e123332ba&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260701_(보도자료) 보험점검센터는 공공기관이 아닙니다 개인정보 제공 동의 요청에 유의하세요.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=536f020f62ee433f8171737e123332ba&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218980",
+      "source": "fss-press",
+      "title": "규제지역 추가 지정 관련 「긴급 가계부채 점검회의」 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218980&menuNo=200218",
+      "published": "2026-06-30",
+      "hints": [
+        "은행리스크감독국/보험감독국/중소금융감독국/여신금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260630_(보도참고) 규제지역 추가 지정 관련 「긴급 가계부채 점검회의」 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=764d604e10304264817fc282b7a640dc&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260630_(보도참고) 규제지역 추가 지정 관련 「긴급 가계부채 점검회의」 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=764d604e10304264817fc282b7a640dc&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "260630_(별첨) 규제지역 추가 지정 관련 FAQ.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=764d604e10304264817fc282b7a640dc&fileSn=3&bbsId=",
+          "type": "hwp"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218959",
+      "source": "fss-press",
+      "title": "보험업권의 과도한 판매수수료 경쟁을 방지하고, 수수료에 대한 소비자의 알권리를 제고하기 위한 보험 판매수수료 제도개선 사항이 7.1일부터 시행됩니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218959&menuNo=200218",
+      "published": "2026-06-30",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260630_(보도자료) 보험업권의 과도한 판매수수료 경쟁을 방지하고, 수수료에 대한 소비자의 알권리를 제고하기 위한 보험 판매수수료 제도개선 사항이 7.1일부터 시행됩니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=acf015d417194014bd78f5b8d477a572&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260630_(보도자료) 보험업권의 과도한 판매수수료 경쟁을 방지하고, 수수료에 대한 소비자의 알권리를 제고하기 위한 보험 판매수수료 제도개선 사항이 7.1일부터 시행됩니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=acf015d417194014bd78f5b8d477a572&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218951",
+      "source": "fss-press",
+      "title": "국민건강보험공단-금융감독원, 비급여 적정 관리 등을 위한 업무협약(MOU) 체결",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218951&menuNo=200218",
+      "published": "2026-06-30",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260630_(보도참고) 국민건강보험공단-금융감독원, 비급여 적정 관리 등을 위한 업무협약(MOU) 체결.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=79b1558d8ba043529d6a2d220bebb125&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260630_(보도참고) 국민건강보험공단-금융감독원, 비급여 적정 관리 등을 위한 업무협약(MOU) 체결.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=79b1558d8ba043529d6a2d220bebb125&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218925",
+      "source": "fss-press",
+      "title": "보험상품 대리청구인 지정 제도를 개선하여 소비자의 보험금 청구권을 지켜드리겠습니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218925&menuNo=200218",
+      "published": "2026-06-29",
+      "hints": [
+        "보험상품분쟁1국"
+      ],
+      "attachments": [
+        {
+          "name": "260629_(보도자료) 보험상품 대리청구인 지정 제도를 개선하여 소비자의 보험금 청구권을 지켜드리겠습니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d0b9f472c1454e55aacbc7838f995382&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260629_(보도자료) 보험상품 대리청구인 지정 제도를 개선하여 소비자의 보험금 청구권을 지켜드리겠습니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d0b9f472c1454e55aacbc7838f995382&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218809",
+      "source": "fss-press",
+      "title": "금융소비자 보호 및 실손보험금 누수 방지를 위해 체외충격파 치료 분쟁조정기준을 마련하였습니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218809&menuNo=200218",
+      "published": "2026-06-24",
+      "hints": [
+        "보험상품분쟁2국/소비자권익보호국"
+      ],
+      "attachments": [
+        {
+          "name": "260624_(보도자료) 금융소비자 보호 및 실손보험금 누수 방지를 위해 체외충격파 치료 분쟁조정기준을 마련하였습니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=678c3658fe56431f800034b35c47a604&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260624_(보도자료) 금융소비자 보호 및 실손보험금 누수 방지를 위해 체외충격파 치료 분쟁조정기준을 마련하였습니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=678c3658fe56431f800034b35c47a604&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218757",
+      "source": "fss-press",
+      "title": "26년 상반기 보험회사 내부통제 워크숍 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218757&menuNo=200218",
+      "published": "2026-06-23",
+      "hints": [
+        "보험검사1국/보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260623_(보도자료) 26년 상반기 보험회사 내부통제 워크숍 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6c4b2685abee461c8e57305af5343b6e&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260623_(보도자료) 26년 상반기 보험회사 내부통제 워크숍 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6c4b2685abee461c8e57305af5343b6e&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218752",
+      "source": "fss-press",
+      "title": "고의 교통사고 보험사기 근절을 위한 대국민 교육 및 집중 홍보를 실시합니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218752&menuNo=200218",
+      "published": "2026-06-23",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260623_(보도자료) 고의 교통사고 보험사기 근절을 위한 대국민 교육 및 집중 홍보를 실시합니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=51347c90dec14c019dcb70c585391a9d&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260623_(보도자료) 고의 교통사고 보험사기 근절을 위한 대국민 교육 및 집중 홍보를 실시합니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=51347c90dec14c019dcb70c585391a9d&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218711",
+      "source": "fss-press",
+      "title": "보험금 심사기준 변경 사실을 사전에 안내하여 소비자 피해와 분쟁을 예방하겠습니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218711&menuNo=200218",
+      "published": "2026-06-21",
+      "hints": [
+        "보험감독국/보험상품분쟁1국/보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260619_(보도자료) 보험금 심사기준 변경 사실을 사전에 안내하여 소비자 피해와 분쟁을 예방하겠습니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b63ec8e5a23a41ea93a501dc0fa82c1b&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260619_(보도자료) 보험금 심사기준 변경 사실을 사전에 안내하여 소비자 피해와 분쟁을 예방하겠습니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b63ec8e5a23a41ea93a501dc0fa82c1b&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218660",
+      "source": "fss-press",
+      "title": "체외충격파 의료기관 자율 가이드라인 7월부터 시행",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218660&menuNo=200218",
+      "published": "2026-06-17",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260617_(보도참고) 체외충격파 의료기관 자율 가이드라인 7월부터 시행.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=1abf7473af3542118eaa8d4efb3472aa&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260617_(보도참고) 체외충격파 의료기관 자율 가이드라인 7월부터 시행.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=1abf7473af3542118eaa8d4efb3472aa&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218308",
+      "source": "fss-press",
+      "title": "2026년 5월 가계대출 동향(잠정) 및 가계부채 점검회의 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218308&menuNo=200218",
+      "published": "2026-06-11",
+      "hints": [
+        "은행리스크감독국/보험감독국/중소금융감독국/여신금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260611_(보도자료) 2026년 5월 가계대출 동향(잠정) 및 가계부채 점검회의 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=dd97b32cce2649bea095205f4f3d9d3c&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260611_(보도자료) 2026년 5월 가계대출 동향(잠정) 및 가계부채 점검회의 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=dd97b32cce2649bea095205f4f3d9d3c&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218291",
+      "source": "fss-press",
+      "title": "외환시장 관련 보험권 간담회 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218291&menuNo=200218",
+      "published": "2026-06-10",
+      "hints": [
+        "보험감독국/계리리스크감독국/보험검사1국/보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260610_(보도참고) 외환시장 관련 보험권 간담회 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=0ee5b767fcc74ac7bcf464dbd5710214&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260610_(보도참고) 외환시장 관련 보험권 간담회 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=0ee5b767fcc74ac7bcf464dbd5710214&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218287",
+      "source": "fss-press",
+      "title": "세제혜택은 받고 빚 독촉은 계속하는 금융권의 기존 관행을 바로 잡겠습니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218287&menuNo=200218",
+      "published": "2026-06-10",
+      "hints": [
+        "은행감독국/소비자보호감독총괄국/중소금융감독국/여신금융감독국/자본시장감독국/자산운용감독국/보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260610_(보도자료) 세제혜택은 받고 빚 독촉은 계속하는 금융권의 기존 관행을 바로 잡겠습니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6f9d5415f758452690541f0b960e5fae&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260610_(보도자료) 세제혜택은 받고 빚 독촉은 계속하는 금융권의 기존 관행을 바로 잡겠습니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6f9d5415f758452690541f0b960e5fae&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "260610_(별첨1) 금융기관채권대손인정업무세칙 개정안.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6f9d5415f758452690541f0b960e5fae&fileSn=3&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260610_(별첨2) 연체 채무자 보호 정책 추진현황 및 향후 추진계획.png",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6f9d5415f758452690541f0b960e5fae&fileSn=4&bbsId=",
+          "type": "other"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218180",
+      "source": "fss-press",
+      "title": "AI 시대 진화하는 보험사기, 범정부 공조로 국민들의 보험금 누수 막아낸다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218180&menuNo=200218",
+      "published": "2026-06-04",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260604_(보도자료) AI 시대 진화하는 보험사기, 범정부 공조로 국민들의 보험금 누수 막아낸다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f760c2b4216642c7b620fe2e82cabe30&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260604_(보도자료) AI 시대 진화하는 보험사기, 범정부 공조로 국민들의 보험금 누수 막아낸다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f760c2b4216642c7b620fe2e82cabe30&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218168",
+      "source": "fss-press",
+      "title": "2025년 실손의료보험 사업실적(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218168&menuNo=200218",
+      "published": "2026-06-03",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260602_(보도자료) 2025년 실손의료보험 사업실적(잠정).hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=cbd3c2989cfa4a71a8b2eeba98817866&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260602_(보도자료) 2025년 실손의료보험 사업실적(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=cbd3c2989cfa4a71a8b2eeba98817866&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218060",
+      "source": "fss-press",
+      "title": "경영개선요구에 따른 롯데손해보험의 경영개선계획에 대해 조건부 승인 결정",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218060&menuNo=200218",
+      "published": "2026-05-27",
+      "hints": [
+        "보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260527_(보도참고) 경영개선요구에 따른 롯데손해보험의 경영개선계획에 대해 조건부 승인 결정.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=9d310aa1b47c4bbf8077e1c1dca9bcaa&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260527_(보도참고) 경영개선요구에 따른 롯데손해보험의 경영개선계획에 대해 조건부 승인 결정.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=9d310aa1b47c4bbf8077e1c1dca9bcaa&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218048",
+      "source": "fss-press",
+      "title": "2026년 1분기 보험회사 경영실적(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218048&menuNo=200218",
+      "published": "2026-05-27",
+      "hints": [
+        "보험검사1국/보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260527_(보도자료) 2026년 1분기 보험회사 경영실적(잠정).hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5ba30ebac9e945faa3cf95e389ddeb88&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260527_(보도자료) 2026년 1분기 보험회사 경영실적(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5ba30ebac9e945faa3cf95e389ddeb88&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:218038",
+      "source": "fss-press",
+      "title": "26.3월말 보험회사 대출채권 현황",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218038&menuNo=200218",
+      "published": "2026-05-27",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260526_(보도자료) 26.3월말 보험회사 대출채권 현황.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b8897c12b85e44e897269a24a95abfda&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260526_(보도자료) 26.3월말 보험회사 대출채권 현황.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=b8897c12b85e44e897269a24a95abfda&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217863",
+      "source": "fss-press",
+      "title": "2026년 4월 가계대출 동향(잠정) 및 「가계부채 점검회의」 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217863&menuNo=200218",
+      "published": "2026-05-17",
+      "hints": [
+        "은행리스크감독국/보험감독국/중소금융감독국/여신금융감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260515_(보도자료) 2026년 4월 가계대출 동향(잠정) 및 「가계부채 점검회의」 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=0b0c2c683f9b4af69342d2cb8e16bfbd&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260515_(보도자료) 2026년 4월 가계대출 동향(잠정) 및 「가계부채 점검회의」 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=0b0c2c683f9b4af69342d2cb8e16bfbd&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217793",
+      "source": "fss-press",
+      "title": "금융분쟁조정위원회, 일반교통사고로 자동차손해배상보장법에서정한 상해(1~3등급)를 입힌 경우 형사합의금 지급 결정",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217793&menuNo=200218",
+      "published": "2026-05-14",
+      "hints": [
+        "소비자권익보호국/보험상품분쟁1국"
+      ],
+      "attachments": [
+        {
+          "name": "260514_(보도자료) 일반교통사고로 자동차손해배상보장법에서 정한 상해(1~3등급)를 입힌 경우 형사합의금 지급 결정.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=92d481e7662045818fa3b7f3852e69f3&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260514_(보도자료) 일반교통사고로 자동차손해배상보장법에서 정한 상해(1~3등급)를 입힌 경우 형사합의금 지급 결정.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=92d481e7662045818fa3b7f3852e69f3&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217762",
+      "source": "fss-press",
+      "title": "보험권 장애인 고용 활성화를 위한 간담회 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217762&menuNo=200218",
+      "published": "2026-05-14",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260514_(보도자료) 보험권 장애인 고용 활성화를 위한 간담회 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=704abb71f3ec4080abfc652e87dfab06&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260514_(보도자료) 보험권 장애인 고용 활성화를 위한 간담회 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=704abb71f3ec4080abfc652e87dfab06&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217705",
+      "source": "fss-press",
+      "title": "정착지원금 과다 지급 경쟁 등으로 인한 보험계약 부당승환 우려",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217705&menuNo=200218",
+      "published": "2026-05-12",
+      "hints": [
+        "보험감독국/보험검사1국/보험검사2국/보험검사3국"
+      ],
+      "attachments": [
+        {
+          "name": "260512_(보도자료) 정착지원금 과다 지급 경쟁 등으로 인한 보험계약 부당승환 우려.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=94d861638f714f21859fe40851ad51f1&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260512_(보도자료) 정착지원금 과다 지급 경쟁 등으로 인한 보험계약 부당승환 우려.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=94d861638f714f21859fe40851ad51f1&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217686",
+      "source": "fss-press",
+      "title": "치료 후 실손보험금 청구는 일일이 서류 챙겨 보낼 필요 없이 앱(실손 24) 하나면 끝",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217686&menuNo=200218",
+      "published": "2026-05-11",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260511_(보도자료) 치료 후 실손보험금 청구는 일일이 서류 챙겨 보낼 필요 없이 앱(실손 24) 하나면 끝.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=575f406882884549bf449a7f7a3f200b&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260511_(보도자료) 치료 후 실손보험금 청구는 일일이 서류 챙겨 보낼 필요 없이 앱(실손 24) 하나면 끝.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=575f406882884549bf449a7f7a3f200b&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "260511_(별첨) 금융위원회 부위원장 모두발언.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=575f406882884549bf449a7f7a3f200b&fileSn=3&bbsId=",
+          "type": "hwp"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217618",
+      "source": "fss-press",
+      "title": "불법사금융으로 고통받는 취약계층 위해, 복지부, 금감원 함께 나선다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217618&menuNo=200218",
+      "published": "2026-05-07",
+      "hints": [
+        "민생침해대응총괄국/보험사기대응단/금융교육국/보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260507_(보도자료) 불법사금융으로 고통받는 취약계층 위해, 복지부, 금감원 함께 나선다..hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=a760d5872a8c4b9087ad1ab122394bcd&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260507_(보도자료) 불법사금융으로 고통받는 취약계층 위해, 복지부, 금감원 함께 나선다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=a760d5872a8c4b9087ad1ab122394bcd&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217593",
+      "source": "fss-press",
+      "title": "2025년 보험회사 해외점포 영업실적[잠정]",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217593&menuNo=200218",
+      "published": "2026-05-07",
+      "hints": [
+        "보험검사1국/보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260506_(보도자료) 2025년 보험회사 해외점포 영업실적[잠정].hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5c4da7fc33cc48c3ac541dd230356630&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260506_(보도자료) 2025년 보험회사 해외점포 영업실적[잠정].pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=5c4da7fc33cc48c3ac541dd230356630&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217561",
+      "source": "fss-press",
+      "title": "5월 6일부터 치료비 부담이 큰 중증질환의 보장을 강화하고, 보험료는 낮춘 5세대 실손의료보험이 새롭게 출시, 판매됩니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217561&menuNo=200218",
+      "published": "2026-05-06",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260504_(보도자료) 5월 6일부터 치료비 부담이 큰 중증질환의 보장을 강화하고, 보험료는 낮춘 5세대 실손의료보험이 새롭게 출시, 판매됩니다.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=fa16ababffbc45d1be8ed764aa9cec3b&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260504_(보도자료) 5월 6일부터 치료비 부담이 큰 중증질환의 보장을 강화하고, 보험료는 낮춘 5세대 실손의료보험이 새롭게 출시, 판매됩니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=fa16ababffbc45d1be8ed764aa9cec3b&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "260504_(별첨1) 5세대 실손보험 출시 관련 Q&A.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=fa16ababffbc45d1be8ed764aa9cec3b&fileSn=3&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260504_(별첨2) 5세대 실손 인포그래픽.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=fa16ababffbc45d1be8ed764aa9cec3b&fileSn=4&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217483",
+      "source": "fss-press",
+      "title": "''MMW-CMA 간편 가입서비스'' 등 혁신금융서비스 13건 신규 지정 의결",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217483&menuNo=200218",
+      "published": "2026-04-29",
+      "hints": [
+        "디지털금융총괄국/자산운용감독국/여신금융감독국/은행감독국/소비자보호감독총괄국/보험감독국/은행리스크감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260429_(보도자료) MMW-CMA 간편 가입서비스 등 혁신금융서비스 13건 신규 지정 의결.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=bc67d126000644f3a7c2f0ea65b276d8&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260429_(보도자료) MMW-CMA 간편 가입서비스 등 혁신금융서비스 13건 신규 지정 의결.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=bc67d126000644f3a7c2f0ea65b276d8&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217477",
+      "source": "fss-press",
+      "title": "2025년 보험회사 판매채널 영업효율 및 감독방향",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217477&menuNo=200218",
+      "published": "2026-04-29",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260429_(보도자료) 2025년 보험회사 판매채널 영업효율 및 감독방향.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=e575aa71ddc34c5793904f0931d35a78&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260429_(보도자료) 2025년 보험회사 판매채널 영업효율 및 감독방향.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=e575aa71ddc34c5793904f0931d35a78&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217427",
+      "source": "fss-press",
+      "title": "자동차 고의사고 보험사기 다발지역 음성안내 서비스, 4월 전국 100개 지역, 3개 내비게이션 앱으로 확대합니다",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217427&menuNo=200218",
+      "published": "2026-04-27",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260427_(보도자료) 자동차 고의사고 보험사기 다발지역 음성안내 서비스, 4월 전국 100개 지역, 3개 내비게이션 앱으로 확대합니다.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8ea65aefb8b248c6b492da38a3a33afe&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260427_(보도자료) 자동차 고의사고 보험사기 다발지역 음성안내 서비스, 4월 전국 100개 지역, 3개 내비게이션 앱으로 확대합니다.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=8ea65aefb8b248c6b492da38a3a33afe&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217414",
+      "source": "fss-press",
+      "title": "에너지 절약에 동참하는 국민들께 혜택을 제공할 수 있도록 「차량 5부제 할인 특약」을 신설하여 자동차보험료 부담을 조금이나마 덜어드리겠습니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217414&menuNo=200218",
+      "published": "2026-04-27",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260427_(보도자료) 에너지 절약에 동참하는 국민들께 혜택을 제공할 수 있도록 「차량 5부제 할인 특약」을 신설하여 자동차 보험료 부담을조금이나마 덜어드리겠습니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7e135eea0002471f9e0e1a0c755b074f&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260427_(보도자료) 에너지 절약에 동참하는 국민들께 혜택을 제공할 수 있도록 「차량 5부제 할인 특약」을 신설하여 자동차 보험료 부담을조금이나마 덜어드리겠습니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7e135eea0002471f9e0e1a0c755b074f&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217333",
+      "source": "fss-press",
+      "title": "2025년 자동차 보험사기 할증보험료 환급실적 및 서민금융진흥원 출연 계획",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217333&menuNo=200218",
+      "published": "2026-04-20",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260420_(보도자료) 2025년 자동차 보험사기 할증보험료 환급실적 및 서민금융진흥원 출연 계획.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f8a25d5ff56546ab8e62364893d68073&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260420_(보도자료) 2025년 자동차 보험사기 할증보험료 환급실적 및 서민금융진흥원 출연 계획.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f8a25d5ff56546ab8e62364893d68073&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217290",
+      "source": "fss-press",
+      "title": "정부, 전국 요양시설 종신보험 가입실태 전수조사 실시 및 관리 강화",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217290&menuNo=200218",
+      "published": "2026-04-16",
+      "hints": [
+        "보험검사3국"
+      ],
+      "attachments": [
+        {
+          "name": "260416_(보도참고) 정부, 전국 요양시설 종신보험 가입실태 전수조사 실시 및 관리 강화.hwpx",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=4bbaf4c7e3554e83ab1d1f4080a26a0f&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260416_(보도참고) 정부, 전국 요양시설 종신보험 가입실태 전수조사 실시 및 관리 강화.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=4bbaf4c7e3554e83ab1d1f4080a26a0f&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217247",
+      "source": "fss-press",
+      "title": "아직 미흡한 동네 병, 의원에서의 스마트폰 실손보험금 청구(실손24)도 빨리 확대되도록, 다양한 개선책을 적극 추진하겠습니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217247&menuNo=200218",
+      "published": "2026-04-15",
+      "hints": [
+        "보험상품분쟁2국"
+      ],
+      "attachments": [
+        {
+          "name": "260415_(보도자료) 아직 미흡한 동네 병, 의원에서의 스마트폰 실손보험금 청구(실손24)도 빨리 확대되도록, 다양한 개선책을 적극 추진하겠습니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=68c5773385ea4b92aa6a958cbc1c94ac&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260415_(보도자료) 아직 미흡한 동네 병, 의원에서의 스마트폰 실손보험금 청구(실손24)도 빨리 확대되도록, 다양한 개선책을 적극 추진하겠습니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=68c5773385ea4b92aa6a958cbc1c94ac&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:217047",
+      "source": "fss-press",
+      "title": "중동 상황 관련 금융산업반 점검회의 개최",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=217047&menuNo=200218",
+      "published": "2026-04-08",
+      "hints": [
+        "보험감독국/중소금융감독국/여신금융감독국/은행리스크감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260408_(보도참고) 중동 상황 관련 금융산업반 점검회의 개최.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7bddf8a248a940538bf0025e3c2ab748&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260408_(보도참고) 중동 상황 관련 금융산업반 점검회의 개최.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7bddf8a248a940538bf0025e3c2ab748&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:216775",
+      "source": "fss-press",
+      "title": "2025년 보험사기 적발현황 및 향후 대응방안",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216775&menuNo=200218",
+      "published": "2026-03-31",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260331_(보도자료) 2025년 보험사기 적발현황 및 향후 대응방안.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=69812c0908344c469ba52b803480a6c5&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260331_(보도자료) 2025년 보험사기 적발현황 및 향후 대응방안.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=69812c0908344c469ba52b803480a6c5&fileSn=2&bbsId=",
+          "type": "pdf"
+        },
+        {
+          "name": "260331_(별첨) 2025년 보험사기 적발통계.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=69812c0908344c469ba52b803480a6c5&fileSn=3&bbsId=",
+          "type": "hwp"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:216777",
+      "source": "fss-press",
+      "title": "보험업권이 출산,육아에 따른 보험료 부담을 덜어드립니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216777&menuNo=200218",
+      "published": "2026-03-31",
+      "hints": [
+        "보험상품분쟁1국"
+      ],
+      "attachments": [
+        {
+          "name": "260331_(보도자료) 보험업권이 출산 육아에 따른 보험료 부담을 덜어드립니다..hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6e2a8793026a4fbc85e267f6f55fe2d9&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260331_(보도자료) 보험업권이 출산 육아에 따른 보험료 부담을 덜어드립니다..pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=6e2a8793026a4fbc85e267f6f55fe2d9&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:216706",
+      "source": "fss-press",
+      "title": "2025년 보험회사 경영실적(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216706&menuNo=200218",
+      "published": "2026-03-30",
+      "hints": [
+        "보험검사1국/보험검사2국"
+      ],
+      "attachments": [
+        {
+          "name": "260327_(보도자료) 2025년 보험회사 경영실적(잠정).hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=fc6782487855478b8ab9dc1f11f805fc&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260327_(보도자료) 2025년 보험회사 경영실적(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=fc6782487855478b8ab9dc1f11f805fc&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:216580",
+      "source": "fss-press",
+      "title": "25.12월말 보험회사 대출채권 현황",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216580&menuNo=200218",
+      "published": "2026-03-27",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260326_(보도자료) 25.12월말 보험회사 대출채권 현황.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f12c64b820244cc58ff6ecdc47a6ce83&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260326_(보도자료) 25.12월말 보험회사 대출채권 현황.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f12c64b820244cc58ff6ecdc47a6ce83&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:216341",
+      "source": "fss-press",
+      "title": "2025년 자동차보험 사업실적(잠정)",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216341&menuNo=200218",
+      "published": "2026-03-25",
+      "hints": [
+        "보험감독국"
+      ],
+      "attachments": [
+        {
+          "name": "260325_(보도자료) 2025년 자동차보험 사업실적(잠정).hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=04d0038ea66841e59fe61af1a9051568&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260325_(보도자료) 2025년 자동차보험 사업실적(잠정).pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=04d0038ea66841e59fe61af1a9051568&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "fss-press:216136",
+      "source": "fss-press",
+      "title": "보험사기 특별신고,포상기간 확대 운영",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=216136&menuNo=200218",
+      "published": "2026-03-24",
+      "hints": [
+        "보험사기대응단"
+      ],
+      "attachments": [
+        {
+          "name": "260324_(보도자료) 보험사기 특별신고, 포상기간 확대 운영.hwp",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=284bfd4ba25945688f9a6f6498f8bf8e&fileSn=1&bbsId=",
+          "type": "hwp"
+        },
+        {
+          "name": "260324_(보도자료) 보험사기 특별신고, 포상기간 확대 운영.pdf",
+          "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=284bfd4ba25945688f9a6f6498f8bf8e&fileSn=2&bbsId=",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "klia-press:123712",
+      "source": "klia-press",
+      "title": "생명보험사회공헌위원회, 전세사기피해자 학자금대출 상환을 위해 1억원 지원",
+      "url": "https://www.klia.or.kr/board/2/view.do?boardNo=123712&boardMngNo=2&seq=1",
+      "published": "2026-05-08",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "klia-press:123689",
+      "source": "klia-press",
+      "title": "생명-손해보험업계 공동, 쪽방촌 주민에게 에너지 비용 1억원 지원",
+      "url": "https://www.klia.or.kr/board/2/view.do?boardNo=123689&boardMngNo=2&seq=1",
+      "published": "2026-04-29",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
   "status": [
     {
       "source": "fsc-press",
-      "ok": true,
+      "ok": false,
       "count": 61,
-      "error": null,
-      "note": "RSS 점검 중(404) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
       "source": "fsc-rule",
-      "ok": true,
+      "ok": false,
       "count": 10,
-      "error": null,
-      "note": null,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
       "source": "fss-press",
       "ok": true,
-      "count": 10,
+      "count": 90,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -5671,7 +7838,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -5679,7 +7846,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": null,
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
@@ -5693,9 +7860,9 @@
     {
       "source": "klia-press",
       "ok": true,
-      "count": 10,
+      "count": 12,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -5741,7 +7908,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 58,
+      "count": 66,
       "error": null,
       "note": null,
       "disabled": false
@@ -5749,7 +7916,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 52,
+      "count": 55,
       "error": null,
       "note": null,
       "disabled": false
@@ -5757,7 +7924,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 58,
+      "count": 69,
       "error": null,
       "note": null,
       "disabled": false
@@ -5765,7 +7932,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 56,
+      "count": 63,
       "error": null,
       "note": null,
       "disabled": false
@@ -5775,21 +7942,21 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "note": "과거 기사 채우기 완료: 중앙일보",
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
       "disabled": false
     },
     {
       "source": "donga",
-      "ok": true,
+      "ok": false,
       "count": 2,
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null,
       "note": null,
       "disabled": false
