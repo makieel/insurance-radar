@@ -391,6 +391,72 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:donga:135235004:ai",
+    "category": "medical",
+    "title": "내년 실손보험료 전 세대 평균 8~9% 인상 추진",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "보험회사들이 내년도 실손보험료를 전 세대에서 평균 8∼9% 인상하는 것을 추진하고 있다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-21",
+    "sources": [
+      {
+        "name": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261221/135235004/2"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "c:insjournal:34569:ai",
+    "category": "life",
+    "title": "동물병원 진료비 표준영수증 시범사업 실시",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "오는 22일부터",
+    "quote": "농림축산식품부는 대한수의사회, 한국동물병원협회, 손해보험협회와 함께 오는 22일부터 내년 2월 21일까지 두 달간 '동물병원 진료비 표준영수증 시범사업'을 실시한다고 20일 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-21",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34569"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "c:insjournal:34570:ai",
+    "category": "general",
+    "title": "고인 명의 자동납부 일괄 조회 서비스 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "21일부터",
+    "quote": "금융감독원은 금융결제원과 함께 21일부터 은행과 저축은행, 상호금융, 우체국 등 4789개 금융회사가 참여하는 '고인 명의의 자동납부 내역 일괄 조회 서비스'를 시행한다고 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-21",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34570"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-21"
+  },
+  {
     "id": "c:insnews:94441:ai",
     "category": "general",
     "title": "태국, 개정된 보험 판매 규정 시행",

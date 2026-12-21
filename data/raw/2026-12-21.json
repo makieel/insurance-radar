@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T16:46:44.161Z",
+  "generatedAt": "2026-12-21T03:52:35.004Z",
   "items": [
     {
       "id": "fsc-press:88236",
@@ -4093,7 +4093,7 @@
     {
       "id": "insweek:73419",
       "source": "insweek",
-      "title": "‘보험범죄 없는 안전한 사회’ 결의",
+      "title": "생명·손해보험협회, ‘보험범죄 없는 안전한 사회’ 결의",
       "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73419",
       "published": "2026-12-21",
       "hints": [
@@ -5260,6 +5260,384 @@
       "published": "2026-12-19",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "hanwha:3592",
+      "source": "hanwha",
+      "title": "한화생명, 고객패널 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3592",
+      "published": "2026-12-17",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3591",
+      "source": "hanwha",
+      "title": "한화생명, 퐁피두센터 한화에 지역 아동 초청",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3591",
+      "published": "2026-12-16",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3589",
+      "source": "hanwha",
+      "title": "한화생명, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3589",
+      "published": "2026-12-15",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3588",
+      "source": "hanwha",
+      "title": "한화생명, 국내외 ESG 평가서 잇단 성과",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3588",
+      "published": "2026-12-10",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3587",
+      "source": "hanwha",
+      "title": "한화생명, 보험설계사 위한 ‘FP AI 비서’ 오픈",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3587",
+      "published": "2026-12-08",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3586",
+      "source": "hanwha",
+      "title": "한화금융, ‘중동 최대 금융 무대’ 선다… 2년 연속 아부다비금융주간(ADFW) 참여",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3586",
+      "published": "2026-12-07",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3585",
+      "source": "hanwha",
+      "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 상품 수익률 ‘전체 사업자 1위’",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3585",
+      "published": "2026-12-03",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3584",
+      "source": "hanwha",
+      "title": "한화금융 PLUS, 63빌딩 경험을 한곳에 담은 ‘PLUS 63 멤버십’ 출시",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3584",
+      "published": "2026-12-01",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "hanwha:3582",
+      "source": "hanwha",
+      "title": "한화생명, ‘위케어리셋’ 성과공유회 개최",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3582",
+      "published": "2026-11-27",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "samsungfire:1429",
+      "source": "samsungfire",
+      "title": "삼성화재, 배타적사용권 획득 기념 「대고객 감사제」 진행",
+      "url": "https://www.samsungfire.com/vh/page/VH.HPMK0602.do?articleId=1429",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94547",
+      "source": "insnews",
+      "title": "대산농촌재단, 제2회 대산농촌포럼 성료… 농촌·사회의 지속 가능성 논의",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94547",
+      "published": "2026-12-21",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94543",
+      "source": "insnews",
+      "title": "우리금융, 금융 뮤지컬 공연 개최… 문화 소외 청소년에 무대 선물",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94543",
+      "published": "2026-12-21",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94541",
+      "source": "insnews",
+      "title": "신용회복위원회에 경찰관 상주… 불법사금융 피해 신고부터 수사 연계",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94541",
+      "published": "2026-12-21",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94540",
+      "source": "insnews",
+      "title": "서민금융진흥원, 금융소비자 보호 중심 조직개편… IT지원본부 신설",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94540",
+      "published": "2026-12-21",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94539",
+      "source": "insnews",
+      "title": "애자일소다, NH농협은행 여신·퇴직연금 서류 검증 AI로 자동화… “서류 대조는 AI가 먼저”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94539",
+      "published": "2026-12-21",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94538",
+      "source": "insnews",
+      "title": "신한라이프, 문화행사 ‘STAGE SHINHAN with LIFE’ 열어",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94538",
+      "published": "2026-12-21",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94537",
+      "source": "insnews",
+      "title": "삼성화재, 배타적사용권 획득 기념 ‘대고객 감사제’ 연다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94537",
+      "published": "2026-12-21",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94536",
+      "source": "insnews",
+      "title": "ABL생명, 내년 전속 설계사 4000명 목표… 영업채널 경쟁력 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94536",
+      "published": "2026-12-21",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73477",
+      "source": "insweek",
+      "title": "ABL생명, FC채널 ‘위대한 성장 2027’ 설명회 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73477",
+      "published": "2026-12-21",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73475",
+      "source": "insweek",
+      "title": "삼성화재, 간·폐·신장 담보 배타적사용권 획득 기념 '고객 감사제' 진행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73475",
+      "published": "2026-12-21",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34570",
+      "source": "insjournal",
+      "title": "\"돌아가신 부모님 보험료, 어디서 빠져나갔지\"…은행 한 곳서 자동납부 일괄 조회",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34570",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34569",
+      "source": "insjournal",
+      "title": "펫보험 청구 때마다 서류 떼는 불편 줄인다…22일부터 동물병원 표준영수증 도입",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34569",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34568",
+      "source": "insjournal",
+      "title": "실손은 5년간 10조원 적자, 자동차보험은 손해율 개선에도 ‘빨간불’…내년 보험료 인상 압박",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34568",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34567",
+      "source": "insjournal",
+      "title": "상품도, 설계사 효율도 밀리지 않는데…'태생적 자금력 한계'에 발목 잡힌 교보생명",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34567",
+      "published": "2026-12-21",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34566",
+      "source": "insjournal",
+      "title": "2027년 1월부터 닥칠 보험영업 대변화…수수료·보장한도·손익표시·GA평가까지 업셋",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34566",
+      "published": "2026-12-21",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34563",
+      "source": "insjournal",
+      "title": "ABL생명, '위대한 성장 2027' 설명회…내년 FC 4,000명 목표",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34563",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34565",
+      "source": "insjournal",
+      "title": "[강관우 칼럼] 마이크론 호실적에도 반도체주 불안…삼전·하이닉스, 내년 1월이 분수령",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34565",
+      "published": "2026-12-21",
+      "hints": [
+        "오피니언"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34561",
+      "source": "insjournal",
+      "title": "'간·폐·신장' 배타적사용권 기념…삼성화재, 21일부터 '대고객 감사제'",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34561",
+      "published": "2026-12-21",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111048",
+      "source": "fins",
+      "title": "고가 수입차로 16차례 고의 사고 '전손'... 보험사기 360명 적발",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111048",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111047",
+      "source": "fins",
+      "title": "ABL생명, 전속설계사 4,000명 목표…채널 경쟁력 강화",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111047",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111046",
+      "source": "fins",
+      "title": "미래에셋생명, 14년째 경로당 봉사…지역사회 나눔 이어가",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111046",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111045",
+      "source": "fins",
+      "title": "삼성화재, 연말 건강관리 경험 공유 행사 진행",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111045",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111034",
+      "source": "fins",
+      "title": "어센틱금융, 영업환경 악화 딛고 성장세 ‘눈길’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111034",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111016",
+      "source": "fins",
+      "title": "롤러코스터 증시에 AI 변액보험도 고전",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111016",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135235004",
+      "source": "donga",
+      "title": "고물가-고금리에 힘든데… 내년 실손보험료 8~9% 인상될 듯",
+      "url": "https://www.donga.com/news/Economy/article/all/20261221/135235004/2",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:SN73B7IEJ5EZPJEHMPRCIJIMTU",
+      "source": "chosun",
+      "title": "취약계층에 ‘월 50만원 신용카드’ 발급 추진...금융사기·질병 대비 무료 보험도",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/21/SN73B7IEJ5EZPJEHMPRCIJIMTU/",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:7CZQGEXWWRHRJFMCBQIHXN6C7Y",
+      "source": "chosun",
+      "title": "주가 띄우려 보험 해약 대비 준비금까지 푸나",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/21/7CZQGEXWWRHRJFMCBQIHXN6C7Y/",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:MMZTINRVMY3DAZRZHBQWEZBRGQ",
+      "source": "chosun",
+      "title": "[단독] 당국, 보험사 사업비 총량제 검토… 해약환급금준비금 완화 후 ‘출혈 경쟁’ 방지",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/21/MMZTINRVMY3DAZRZHBQWEZBRGQ/",
+      "published": "2026-12-21",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5330,9 +5708,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://company.hanwhalife.com/api/comp/v1/get/press-releases",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -5347,7 +5725,7 @@
     {
       "source": "samsungfire",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": null,
       "note": null,
       "disabled": false
@@ -5363,7 +5741,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 58,
       "error": null,
       "note": null,
       "disabled": false
@@ -5371,7 +5749,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
@@ -5379,7 +5757,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 58,
       "error": null,
       "note": null,
       "disabled": false
@@ -5387,7 +5765,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 56,
       "error": null,
       "note": null,
       "disabled": false
@@ -5403,7 +5781,7 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -5411,7 +5789,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 3,
+      "count": 6,
       "error": null,
       "note": null,
       "disabled": false
@@ -5421,7 +5799,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 145건)",
       "disabled": false
     },
     {
