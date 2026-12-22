@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T05:27:37.270Z",
+  "generatedAt": "2026-12-22T13:27:22.725Z",
   "groups": [
     {
       "id": "g:fss-press:250615",
@@ -163,7 +163,7 @@
       "itemIds": [
         "fins:111062"
       ],
-      "summary": null,
+      "summary": "2013년 3월 이전 가입한 1·2세대 실손보험 가입자가 내년 5월 22일까지 5세대 실손보험으로 전환을 신청하면 3년간 전환 후 보험료의 50%를 할인받아요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -187,7 +187,7 @@
       "itemIds": [
         "fins:111060"
       ],
-      "summary": null,
+      "summary": "정부는 오는 24일부터 개정 의료법에 근거해 비대면진료 제도를 본격 시행해요. 의약품 처방 기준 정비와 건강보험 수가체계 개편은 실손의료보험금 지급에 영향을 미칠 수 있어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -283,7 +283,7 @@
       "itemIds": [
         "chosun:TGOPFPEQBFCKLLP4S43CYWAZN4"
       ],
-      "summary": null,
+      "summary": "내년 1월부터는 해외 3개월 이상 체류 시 보험료 납부 중단 제도가 도입돼요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -361,6 +361,371 @@
       "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
+    },
+    {
+      "id": "g:hanwha:3593",
+      "topic": "general",
+      "kind": "insurer",
+      "title": "한화생명, 군 장병 금융교육 나선다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3593",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "한화생명",
+          "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3593"
+        }
+      ],
+      "itemIds": [
+        "hanwha:3593"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94597",
+      "topic": "general",
+      "kind": "press",
+      "title": "실손보험료 부담된다면… 5세대 전환 할인·선택형 특약 활용",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94597",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94597"
+        }
+      ],
+      "itemIds": [
+        "insnews:94597"
+      ],
+      "summary": "내년 1월부터 해외 장기체류자를 대상으로 실손보험 계약 사전 중지제도가 시행돼요. 2013년 3월 이전 1·2세대 실손보험 가입자가 내년 5월 22일까지 5세대 실손보험으로 전환을 신청하면 3년간 5세대 실손보험료의 50%를 할인받아요. 초기 실손보험 가입자는 특정 항목을 제외하는 선택형 할인특약을 이용해 보험료 부담을 낮출 수 있어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94595",
+      "topic": "general",
+      "kind": "press",
+      "title": "예금보험공사, ‘AI 윤리’ 준수 선포… 책임 있는 AI 활용 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94595",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94595"
+        }
+      ],
+      "itemIds": [
+        "insnews:94595"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94593",
+      "topic": "general",
+      "kind": "press",
+      "title": "농협손해보험, 홈페이지·모바일 앱 개편 기념 ‘고객 감사 이벤트’ 실시",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94593",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94593"
+        }
+      ],
+      "itemIds": [
+        "insnews:94593"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94576",
+      "topic": "general",
+      "kind": "press",
+      "title": "생산적 금융 332.9조원 공급… 내년엔 지역·중소·벤처 지원 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94576",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94576"
+        }
+      ],
+      "itemIds": [
+        "insnews:94576"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34610",
+      "topic": "medical",
+      "kind": "press",
+      "title": "'연말정산' 의료비 공제, 병원비 전액 신고했다간 낭패…'실손보험금' 차감이 핵심",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34610",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34610"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34610"
+      ],
+      "summary": "실손보험금으로 돌려받은 금액은 의료비 세액공제 대상에서 제외되며, 올해 치료받고 내년에 보험금을 수령하더라도 의료비를 지출한 해의 공제 대상에서 차감해야 해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34607",
+      "topic": "general",
+      "kind": "press",
+      "title": "'그룹 최고 효율' 신한라이프 위상이 흔들린다…보험 부문 ROC 15.57%→12.58% 추락의 내막",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34607",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34607"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34607"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34602",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 투자, 신재생에너지에서 데이터센터까지…내년 생산적 금융 확대",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34602",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34602"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34602"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34600",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험사 계리가정에 ‘위험등급’ 부여…금감원, 내년부터 12개 지표로 상시감시",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34600",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34600"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34600"
+      ],
+      "summary": "금융감독원이 보험사의 손해율, 해지율, 사업비율 등 주요 계리가정 관리의 적정성을 12개 계량지표로 평가하고 위험 수준에 따라 5단계 등급을 부여하는 상시감시체계를 내년부터 본격 가동해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34601",
+      "topic": "medical",
+      "kind": "press",
+      "title": "실손 갈아타면 연 186만원, 기존 계약 유지해도 79만원 절감…보험료 줄이는 3가지 방법",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34601",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34601"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34601"
+      ],
+      "summary": "2013년 3월 이전 가입한 1·2세대 실손보험 가입자가 내년 5월 22일까지 5세대 실손보험으로 계약전환을 신청하면 3년간 5세대 실손보험료의 50%를 할인받아요. 내년부터는 해외에 3개월 이상 체류하는 가입자가 출국 전 실손보험 계약을 중지해 보험료를 납부하지 않는 것도 가능해져요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34604",
+      "topic": "industry",
+      "kind": "press",
+      "title": "12월 단기납종신, 월말 GA 판매 50% 육박 예상…내년 환급률·수수료 하락 전망",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34604",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34604"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34604"
+      ],
+      "summary": "내년에는 단기납종신보험의 10년 시점 해약환급률과 기본수수료가 낮아질 전망이에요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111073",
+      "topic": "general",
+      "kind": "press",
+      "title": "이재유(롯데손해보험 커뮤니케이션팀 수석)씨 장인상",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111073",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111073"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222175800002"
+        }
+      ],
+      "itemIds": [
+        "fins:111073",
+        "yna:AKR20261222175800002"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111071",
+      "topic": "general",
+      "kind": "press",
+      "title": "분급제 앞둔 보험사, 같은 규제 다른 영업전략",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111071",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111071"
+        }
+      ],
+      "itemIds": [
+        "fins:111071"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111064",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 영업이익 셈법 바뀐다…IFRS18의 변수",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111064",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111064"
+        }
+      ],
+      "itemIds": [
+        "fins:111064"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111063",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험사 계리가정 관리 등급화…수시감리 선정에 반영",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111063",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111063"
+        }
+      ],
+      "itemIds": [
+        "fins:111063"
+      ],
+      "summary": "금융감독원이 보험사의 계리가정 관리 적정성을 평가하기 위한 상시감시 운영체계를 마련하고 내년부터 본격 가동해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
     }
   ],
   "status": [
@@ -431,7 +796,7 @@
     {
       "source": "hanwha",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null,
       "note": null,
       "disabled": false
@@ -463,7 +828,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
@@ -479,7 +844,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -487,25 +852,25 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 57,
       "error": null,
       "note": null,
       "disabled": false
     },
     {
       "source": "joongang",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "error": "fetch failed",
+      "note": "과거 기사 채우기 완료: 중앙일보",
       "disabled": false
     },
     {
       "source": "donga",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "error": "The operation was aborted due to timeout",
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
@@ -513,13 +878,13 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
       "disabled": false
     },
     {
       "source": "yna",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false

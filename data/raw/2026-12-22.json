@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T05:27:37.270Z",
+  "generatedAt": "2026-12-22T13:27:22.725Z",
   "items": [
     {
       "id": "fss-press:250615",
@@ -5005,6 +5005,318 @@
       "published": "2026-04-29",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "hanwha:3593",
+      "source": "hanwha",
+      "title": "한화생명, 군 장병 금융교육 나선다",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3593",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94596",
+      "source": "insnews",
+      "title": "하나금융그룹, 금융 특화 AI 통합 플랫폼 도입… 업무 자동화 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94596",
+      "published": "2026-12-22",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94597",
+      "source": "insnews",
+      "title": "실손보험료 부담된다면… 5세대 전환 할인·선택형 특약 활용",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94597",
+      "published": "2026-12-22",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94595",
+      "source": "insnews",
+      "title": "예금보험공사, ‘AI 윤리’ 준수 선포… 책임 있는 AI 활용 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94595",
+      "published": "2026-12-22",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94594",
+      "source": "insnews",
+      "title": "한화생명, 군 장병 금융사기 예방·자산형성 돕는다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94594",
+      "published": "2026-12-22",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94593",
+      "source": "insnews",
+      "title": "농협손해보험, 홈페이지·모바일 앱 개편 기념 ‘고객 감사 이벤트’ 실시",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94593",
+      "published": "2026-12-22",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94589",
+      "source": "insnews",
+      "title": "삼성화재·KB손보 등 금융사 8곳, 국민행복기금 초과회수금 462억원 기부",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94589",
+      "published": "2026-12-22",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94587",
+      "source": "insnews",
+      "title": "김일평 처브그룹 라이나손보 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94587",
+      "published": "2026-12-22",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94576",
+      "source": "insnews",
+      "title": "생산적 금융 332.9조원 공급… 내년엔 지역·중소·벤처 지원 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94576",
+      "published": "2026-12-22",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94574",
+      "source": "insnews",
+      "title": "KB금융, 오픈AI와 AI 전환 협력 논의… 그룹 업무 혁신 가속",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94574",
+      "published": "2026-12-22",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94573",
+      "source": "insnews",
+      "title": "[인사] 신협중앙회",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94573",
+      "published": "2026-12-22",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34610",
+      "source": "insjournal",
+      "title": "'연말정산' 의료비 공제, 병원비 전액 신고했다간 낭패…'실손보험금' 차감이 핵심",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34610",
+      "published": "2026-12-22",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34611",
+      "source": "insjournal",
+      "title": "[22일 보험주 마감시황] 삼성생명 2.99% 하락 전환…DB손보 1.43% 오르며 17만원선 돌파",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34611",
+      "published": "2026-12-22",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34609",
+      "source": "insjournal",
+      "title": "멈춰 선 GA 인수합병 시장…물밑에선 내년 노린 사전 정지(整地) 작업 본격화",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34609",
+      "published": "2026-12-22",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34607",
+      "source": "insjournal",
+      "title": "'그룹 최고 효율' 신한라이프 위상이 흔들린다…보험 부문 ROC 15.57%→12.58% 추락의 내막",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34607",
+      "published": "2026-12-22",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34605",
+      "source": "insjournal",
+      "title": "DB생명, '위드 산타'로 20가정에 크리스마스 선물",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34605",
+      "published": "2026-12-22",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34606",
+      "source": "insjournal",
+      "title": "내년 '영업손익' 표시 기준 변경…보험사도 1분기부터 신·구 기준 차이 '공시'",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34606",
+      "published": "2026-12-22",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34602",
+      "source": "insjournal",
+      "title": "보험사 투자, 신재생에너지에서 데이터센터까지…내년 생산적 금융 확대",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34602",
+      "published": "2026-12-22",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34600",
+      "source": "insjournal",
+      "title": "보험사 계리가정에 ‘위험등급’ 부여…금감원, 내년부터 12개 지표로 상시감시",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34600",
+      "published": "2026-12-22",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34601",
+      "source": "insjournal",
+      "title": "실손 갈아타면 연 186만원, 기존 계약 유지해도 79만원 절감…보험료 줄이는 3가지 방법",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34601",
+      "published": "2026-12-22",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34603",
+      "source": "insjournal",
+      "title": "'고객 AI'가 설계사 지운다…내부 AI 근간 흔들리고 '소수'만 살아남는다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34603",
+      "published": "2026-12-22",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34604",
+      "source": "insjournal",
+      "title": "12월 단기납종신, 월말 GA 판매 50% 육박 예상…내년 환급률·수수료 하락 전망",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34604",
+      "published": "2026-12-22",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111073",
+      "source": "fins",
+      "title": "이재유(롯데손해보험 커뮤니케이션팀 수석)씨 장인상",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111073",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111071",
+      "source": "fins",
+      "title": "분급제 앞둔 보험사, 같은 규제 다른 영업전략",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111071",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111070",
+      "source": "fins",
+      "title": "교보생명, 청각장애 아동 초청 크리스마스 행사",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111070",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111067",
+      "source": "fins",
+      "title": "한화생명, 군 장병 금융교육 나선다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111067",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111066",
+      "source": "fins",
+      "title": "집은 있지만 생활비 부족…주택연금으로 노후 대비",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111066",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111064",
+      "source": "fins",
+      "title": "보험사 영업이익 셈법 바뀐다…IFRS18의 변수",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111064",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111063",
+      "source": "fins",
+      "title": "보험사 계리가정 관리 등급화…수시감리 선정에 반영",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111063",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261222175800002",
+      "source": "yna",
+      "title": "[부고] 이재유(롯데손해보험 커뮤니케이션팀 수석)씨 장인상",
+      "url": "https://www.yna.co.kr/view/AKR20261222175800002",
+      "published": "2026-12-22",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5076,7 +5388,7 @@
     {
       "source": "hanwha",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null,
       "note": null,
       "disabled": false
@@ -5108,7 +5420,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
@@ -5124,7 +5436,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -5132,25 +5444,25 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 57,
       "error": null,
       "note": null,
       "disabled": false
     },
     {
       "source": "joongang",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "error": "fetch failed",
+      "note": "과거 기사 채우기 완료: 중앙일보",
       "disabled": false
     },
     {
       "source": "donga",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "error": "The operation was aborted due to timeout",
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
@@ -5158,13 +5470,13 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
       "disabled": false
     },
     {
       "source": "yna",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false
