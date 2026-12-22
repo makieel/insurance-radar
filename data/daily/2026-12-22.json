@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T05:27:37.270Z",
+  "groups": [
+    {
+      "id": "g:fss-press:250615",
+      "topic": "medical",
+      "kind": "gov",
+      "title": "높은 보험료가 부담되는 실손보험 가입자께서는 다양한 보험료 절감제도를 적극 활용하세요!",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250615&menuNo=200218",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "금융감독원",
+          "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250615&menuNo=200218"
+        }
+      ],
+      "itemIds": [
+        "fss-press:250615"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94572",
+      "topic": "general",
+      "kind": "press",
+      "title": "유재훈 보험개발원장, ‘사람 살리는 금융’에 뜻 모아",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94572",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94572"
+        }
+      ],
+      "itemIds": [
+        "insnews:94572"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73486",
+      "topic": "general",
+      "kind": "press",
+      "title": "NH농협손해보험, 홈페이지·모바일 앱 개편 기념 고객 감사 이벤트 진행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73486",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73486"
+        }
+      ],
+      "itemIds": [
+        "insweek:73486"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34596",
+      "topic": "life",
+      "kind": "press",
+      "title": "서민금융 복합지원, '보험·카드·주거'로 외연 확장… 생·손보 21억원 무료 보장 추진",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34596",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34596"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34596"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34595",
+      "topic": "auto",
+      "kind": "press",
+      "title": "뇌진탕은 5일째, 타박상은 7일째까지…'진단명' 대신 '진료기록'이 가른 자동차보험 입원 기준",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34595",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34595"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34595"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34587",
+      "topic": "general",
+      "kind": "press",
+      "title": "[기자의 눈] 해약환급금준비금 산식 변경…생·손보 유불리로 판단할 일 아니다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34587",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34587"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34587"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111062",
+      "topic": "general",
+      "kind": "press",
+      "title": "실손보험료 부담 줄인다…전환·특약·중지제도 활용",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111062",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111062"
+        }
+      ],
+      "itemIds": [
+        "fins:111062"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111060",
+      "topic": "medical",
+      "kind": "press",
+      "title": "비대면진료 제도화…보험업계에 미칠 영향은",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111060",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111060"
+        }
+      ],
+      "itemIds": [
+        "fins:111060"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111059",
+      "topic": "life",
+      "kind": "press",
+      "title": "취약계층 무료보험 추진…보험업계 사회안전망 역할 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111059",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111059"
+        }
+      ],
+      "itemIds": [
+        "fins:111059"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111055",
+      "topic": "industry",
+      "kind": "press",
+      "title": "분급제 시행 첫해…GA 경쟁 무게추 ‘판매→유지’",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111055",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111055"
+        }
+      ],
+      "itemIds": [
+        "fins:111055"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111053",
+      "topic": "life",
+      "kind": "press",
+      "title": "생보협회, 내년 예산 400억원 넘겼다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111053",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111053"
+        }
+      ],
+      "itemIds": [
+        "fins:111053"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:TGOPFPEQBFCKLLP4S43CYWAZN4",
+      "topic": "medical",
+      "kind": "press",
+      "title": "5세대 실손 전환 땐 3년간 보험료 반값…비급여 진료 잦다면 갈아타기 신중해야",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/22/TGOPFPEQBFCKLLP4S43CYWAZN4/",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/22/TGOPFPEQBFCKLLP4S43CYWAZN4/"
+        }
+      ],
+      "itemIds": [
+        "chosun:TGOPFPEQBFCKLLP4S43CYWAZN4"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:yna:AKR20261222091200002",
+      "topic": "medical",
+      "kind": "press",
+      "title": "실손보험료 부담 줄이려면…기존 계약 유지하고 할인받으세요",
+      "url": "https://www.yna.co.kr/view/AKR20261222091200002",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222091200002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261222091200002"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:yna:AKR20261222093200002",
+      "topic": "general",
+      "kind": "press",
+      "title": "내년부터 보험사 계리가정 적정성 상시 감시한다…운영체계 가동",
+      "url": "https://www.yna.co.kr/view/AKR20261222093200002",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222093200002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261222093200002"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261222054500054",
+      "topic": "general",
+      "kind": "press",
+      "title": "'이상기후' 전남광주 맥류 파종 지연…재해보험 가입기간 연장",
+      "url": "https://www.yna.co.kr/view/AKR20261222054500054",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222054500054"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261222054500054"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": true,
+      "count": 91,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 12,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": true,
+      "count": 9,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}

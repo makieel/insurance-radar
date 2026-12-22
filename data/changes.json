@@ -150,6 +150,28 @@
     "firstSeen": "2026-11-04"
   },
   {
+    "id": "c:fss-press:250615:2027-01-01",
+    "category": "medical",
+    "title": "높은 보험료가 부담되는 실손보험 가입자께서는 다양한 보험료 절감제도를 적극 활용하세요!",
+    "when": "exact",
+    "date": "2027-01-01",
+    "period": null,
+    "phrase": "'27.1.1.",
+    "quote": "(단, 해지 후 할인특약 재가입 불가) 3. 해외에 3개월 이상 머문다면 ☞ 사전 중지제도('27.1.1. 시행) - 이제 해외에서 3개월 이상 장기체류할때는 '사전 중지' 신청을 통해 보험료를 납부하지 않을 수 있습니다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-22",
+    "sources": [
+      {
+        "name": "금융감독원",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250615&menuNo=200218"
+      }
+    ],
+    "origin": "rule",
+    "rate": null,
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "c:insjournal:33692:ai",
     "category": "general",
     "title": "2027년 1월 보험 판매수수료 4년 분급제 시행",
@@ -389,6 +411,50 @@
     "origin": "ai",
     "rate": null,
     "firstSeen": "2026-10-25"
+  },
+  {
+    "id": "c:yna:AKR20261222091200002:ai",
+    "category": "medical",
+    "title": "해외 장기체류 시 실손보험료 사전 중지 제도 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월부터",
+    "quote": "내년 1월부터는 해외에 3개월 이상 장기 체류할 때 보험료 납입을 멈출 수 있는 '사전 중지 제도'도 시행된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-22",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261222091200002"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "c:yna:AKR20261222093200002:ai",
+    "category": "general",
+    "title": "보험사 계리가정 적정성 상시감시 운영체계 가동",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년부터",
+    "quote": "금융감독원이 내년부터 보험사 계리감리 상시감시 운영체계를 통해 매 분기 계리가정 관리의 적정성을 분석하고, 이를 감독 조치와 연계한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-22",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261222093200002"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "c:donga:135235004:ai",
