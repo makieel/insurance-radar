@@ -363,6 +363,31 @@
     "firstSeen": "2026-12-22"
   },
   {
+    "id": "c:insjournal:34627:ai",
+    "category": "life",
+    "title": "2027년 1월 보험 판매수수료 4년 분급제 시행",
+    "when": "period",
+    "date": null,
+    "period": {
+      "start": "2027-01-01",
+      "end": "2027-01-31"
+    },
+    "phrase": "2027년 1월",
+    "quote": "보험저널 2027년 1월 보험 판매수수료 4년 분급제 시행이 임박했지만 보험사들의 수수료 지급기준 통보가 늦어지면서 법인보험대리점 GA 업계의 불만이 커지고 있다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-23",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34627"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "c:insweek:73010:ai",
     "category": "life",
     "title": "한화손보, 신규·기존 계약 직업정보 다르면 청약 제한",
@@ -413,6 +438,31 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "c:insweek:73504:ai",
+    "category": "medical",
+    "title": "내년 1월부터 실손보험 해외 체류자 사전 중지제도 시행",
+    "when": "period",
+    "date": null,
+    "period": {
+      "start": "2027-01-01",
+      "end": "2027-01-31"
+    },
+    "phrase": "2027년 1월부터",
+    "quote": "오는 2027년 1월부터 해외 장기체류자의 보험료 부담을 덜어주는 ‘사전 중지제도’도 시행된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-22",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73504"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "c:joongang:25465476:ai",
     "category": "life",
     "title": "18세 청년 생애 첫 연금보험료 국가 지원",
@@ -450,6 +500,132 @@
       {
         "name": "보험매일",
         "url": "http://www.fins.co.kr/news/articleView.html?idxno=111083"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "c:fins:111096:ai",
+    "category": "medical",
+    "title": "내년 실손보험료 평균 인상률 9.2%로 산출",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "내년도 실손보험료 평균 인상률은 9.2%로 산출됐다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-23",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111096"
+      },
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111090"
+      },
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261223131400002"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "c:fins:111098:ai",
+    "category": "general",
+    "title": "내년 농작물재해준보험 첫 도입",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년부터",
+    "quote": "정부가 통계 부족 등으로 기존 농작물재해보험에 편입되지 못했던 작물의 피해를 보전하기 위해 내년부터 농작물재해준보험을 도입한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-23",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111098"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "c:insjournal:34644:ai",
+    "category": "general",
+    "title": "내년 2월 손해보험 광고심의수수료 부과 근거 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2월 1일부터",
+    "quote": "주요 개정 사항은 내년 2월 1일부터 시행된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-23",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34644"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "c:insnews:94621:ai",
+    "category": "medical",
+    "title": "2027년 실손의료보험료 평균 9.2% 인상",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2027년",
+    "quote": "23일 생명보험협회와 손해보험협회에 따르면 2027년도 실손의료보험료의 전체 인상률은 평균 약 9.2%로 산출됐다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-23",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94621"
+      },
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73507"
+      },
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34647"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "c:yna:AKR20261223147800030:ai",
+    "category": "life",
+    "title": "내년 농작물재해준보험 도입 및 농작물보험 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "계획에 따라 내년 4개 품목군(땅콩·딸기종묘·뿌리채소류·화훼류)을 대상으로 농작물재해준보험이 처음 도입된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-23",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261223147800030"
       }
     ],
     "origin": "ai",

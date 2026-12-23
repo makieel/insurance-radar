@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T04:42:39.174Z",
+  "generatedAt": "2026-12-23T13:03:27.420Z",
   "items": [
     {
       "id": "fsc-press:88450",
@@ -5345,6 +5345,465 @@
       "published": "2026-12-23",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "klia-press:123877",
+      "source": "klia-press",
+      "title": "[보도설명자료] 27년도 실손의료보험 보험료 조정 관련 안내",
+      "url": "https://www.klia.or.kr/board/2/view.do?boardNo=123877&boardMngNo=2&seq=1",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": [
+        {
+          "name": "(보도설명자료)_27년도_실손의료보험_보험료_조정_관련_안내.hwpx",
+          "url": "https://www.klia.or.kr/FileDown.do?fileNo=21790&seq=1",
+          "type": "hwp"
+        },
+        {
+          "name": "(보도설명자료)_27년도_실손의료보험_보험료_조정_관련_안내.pdf",
+          "url": "https://www.klia.or.kr/FileDown.do?fileNo=21790&seq=2",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "insnews:94634",
+      "source": "insnews",
+      "title": "무보, 두산에너빌리티 AI 팩토리 전환에 866억원 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94634",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94633",
+      "source": "insnews",
+      "title": "교보교육재단, 한국관광공사 무장애 관광 유공기관 표창 수상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94633",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94626",
+      "source": "insnews",
+      "title": "카카오페이손보, 임직원 유기동물 돌봄 봉사… “받은 사랑 나눔으로”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94626",
+      "published": "2026-12-23",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94631",
+      "source": "insnews",
+      "title": "신한금융, 자본시장·정보보호 전담 조직 신설",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94631",
+      "published": "2026-12-23",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94632",
+      "source": "insnews",
+      "title": "예금보험공사 부서장 일동, 세종 이전 결정 철회 촉구",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94632",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94630",
+      "source": "insnews",
+      "title": "보험연수원, 부원장 공개모집… 내년 1월 4일까지 접수",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94630",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94629",
+      "source": "insnews",
+      "title": "해빗팩토리, ‘예비유니콘’ 최종 선정… 해외 사업 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94629",
+      "published": "2026-12-23",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94627",
+      "source": "insnews",
+      "title": "‘청년미래적금’ 비수도권 중소기업 재직자, 정부기여금 25% 소급 적용",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94627",
+      "published": "2026-12-23",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94628",
+      "source": "insnews",
+      "title": "[인사] 신한금융지주·신한은행",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94628",
+      "published": "2026-12-23",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94625",
+      "source": "insnews",
+      "title": "KB국민은행, ‘KB 청년 새희망홀씨Ⅱ’ 출시… 청년층 경제적 자립 돕는다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94625",
+      "published": "2026-12-23",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94624",
+      "source": "insnews",
+      "title": "인카금융서비스, 제5기 사내강사 공개 선발… 설계사 전문성 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94624",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94622",
+      "source": "insnews",
+      "title": "11월 자동차보험 손해율 81.6%… 전년보다 10.4%p 개선",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94622",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94621",
+      "source": "insnews",
+      "title": "2027년 실손보험료 9.2% 오른다… 올해보다 1.4%p 높아",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94621",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94615",
+      "source": "insnews",
+      "title": "“실손24 인지도 높인다”… 홍보영상 공모전 수상작 10편 선정",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94615",
+      "published": "2026-12-23",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73507",
+      "source": "insweek",
+      "title": "2027년 실손의보 보험료 평균 9.2% 인상",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73507",
+      "published": "2026-12-23",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73503",
+      "source": "insweek",
+      "title": "보험개발원, 신임 부원장에 임주혁 손해보험부문 부문장 선임",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73503",
+      "published": "2026-12-23",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73506",
+      "source": "insweek",
+      "title": "보험개발원, '실손24 대국민 홍보영상 공모전' 수상작 선정",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73506",
+      "published": "2026-12-23",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73504",
+      "source": "insweek",
+      "title": "5세대 전환·할인특약 활용···실손보험료 부담 감소",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73504",
+      "published": "2026-12-22",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34653",
+      "source": "insjournal",
+      "title": "보험저널 뉴스레터 [2026년 12월 23일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34653",
+      "published": "2026-12-23",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34650",
+      "source": "insjournal",
+      "title": "[23일 보험주 마감시황] 14종목 일제히 상승…한화손보 4.54%↑·삼성화재 60만원선 눈앞",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34650",
+      "published": "2026-12-23",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34649",
+      "source": "insjournal",
+      "title": "연말 가족·친구 차 교대운전… '자동차보험' 가입 시각·단독사고 보상 안 따지면 수리비 폭탄",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34649",
+      "published": "2026-12-23",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34646",
+      "source": "insjournal",
+      "title": "내년 1월 보험료 인상, 담보별 차등 커진다…치료비·간병·수술비 요율 인상 폭 클 듯",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34646",
+      "published": "2026-12-23",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34647",
+      "source": "insjournal",
+      "title": "내년 실손보험료 평균 9.2% 인상…1세대 8%대·2~4세대 9%대 오른다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34647",
+      "published": "2026-12-23",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34627",
+      "source": "insjournal",
+      "title": "28·29일에야 열리는 4년 분급 수수료 테이블…'계약체결비용'부터 비금전적 지원까지 6대 쟁점 촉각",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34627",
+      "published": "2026-12-23",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34645",
+      "source": "insjournal",
+      "title": "\"계약자 보호와 무관하다\"는 당국의 역설…해준금 반박 자료, 3가지 허점",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34645",
+      "published": "2026-12-23",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34644",
+      "source": "insjournal",
+      "title": "새해 광고심의비 부담 가시권…커진 ‘유료화 가능성’에 영업현장 촉각",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34644",
+      "published": "2026-12-23",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111099",
+      "source": "fins",
+      "title": "출생아 두 자릿수 증가…인구 자연감소 폭 35% 축소",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111099",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111098",
+      "source": "fins",
+      "title": "농작물보험 사각지대 해소…내년 ‘재해준보험’ 첫 도입",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111098",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111097",
+      "source": "fins",
+      "title": "예보 부서장들 “세종 이전 결정 재검토 촉구”",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111097",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111096",
+      "source": "fins",
+      "title": "실손보험료 1·2세대 부담 커진다(종합)",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111096",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111094",
+      "source": "fins",
+      "title": "신한라이프 베트남법인, 내년 경영계획 확정…조직 정비",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111094",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111093",
+      "source": "fins",
+      "title": "보험연수원, 폐지 추진했던 부원장직 공개모집",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111093",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111091",
+      "source": "fins",
+      "title": "금융상품 비교공시 개편…맞춤형 상품 검색 쉬워진다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111091",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111090",
+      "source": "fins",
+      "title": "내년 실손보험료 평균 9.2% 인상…2~4세대 9%대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111090",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111089",
+      "source": "fins",
+      "title": "서울보증·예보 지방이전에 금융권 노조 ‘총력투쟁’ 예고",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111089",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111087",
+      "source": "fins",
+      "title": "車보험 손해율 5개월 연속 개선…11월 80.9% 기록",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111087",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135255542",
+      "source": "donga",
+      "title": "증권사 맘대로 계약 해지하고 마일리지 중단…공정위, 약관 시정 요청",
+      "url": "https://www.donga.com/news/Economy/article/all/20261223/135255542/1",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:LSVGD2WJLBCGVFWTTAFZZEXXPI",
+      "source": "chosun",
+      "title": "내년 실손보험료 평균 9.2% 오른다…5년 만에 최대 폭 인상",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/23/LSVGD2WJLBCGVFWTTAFZZEXXPI/",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:GQ4DEYZXMU3DCZTGMM3DSOJTMY",
+      "source": "chosun",
+      "title": "인카금융서비스, 사내강사 공개 모집… 설계사 내부 육성 속도",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/23/GQ4DEYZXMU3DCZTGMM3DSOJTMY/",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:HFSDIOLFGA3WCMLBHFSTMYJRGI",
+      "source": "chosun",
+      "title": "내년 실손보험료 평균 9.2% 인상… 1·2세대 인상 폭 커진다",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/23/HFSDIOLFGA3WCMLBHFSTMYJRGI/",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:GIYTMOLDMMZTAYTFGY2TKYRRGY",
+      "source": "chosun",
+      "title": "보험연수원, 부원장 공개 모집… 임원 선임 투명성 강화",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/23/GIYTMOLDMMZTAYTFGY2TKYRRGY/",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261223147800030",
+      "source": "yna",
+      "title": "내년 '보험 사각지대' 농작물 피해 보전…재해준보험 시범 도입",
+      "url": "https://www.yna.co.kr/view/AKR20261223147800030",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261223131400002",
+      "source": "yna",
+      "title": "내년 실손보험료 평균 9.2% 오른다…1∼4세대 인상",
+      "url": "https://www.yna.co.kr/view/AKR20261223131400002",
+      "published": "2026-12-23",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5400,7 +5859,7 @@
     {
       "source": "klia-press",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null,
       "note": null,
       "disabled": false
@@ -5448,7 +5907,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 64,
       "error": null,
       "note": null,
       "disabled": false
@@ -5456,7 +5915,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
@@ -5464,7 +5923,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 58,
       "error": null,
       "note": null,
       "disabled": false
@@ -5472,7 +5931,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
@@ -5488,7 +5947,7 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -5496,7 +5955,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 5,
+      "count": 9,
       "error": null,
       "note": null,
       "disabled": false
@@ -5504,7 +5963,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 3,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false
