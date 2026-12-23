@@ -435,6 +435,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:111083:ai",
+    "category": "life",
+    "title": "내년 장기요양보험료율 0.9994%로 확정 인상",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "개정안은 지난 10월 30일 제5차 장기요양위원회 의결 사항을 반영한 것으로, 내년 1월 1일부터 시행돼 직장가입자와 지역가입자 모두 1월분 보험료부터 변경된 요율이 적용된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-23",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111083"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "c:fins:111063:ai",
     "category": "general",
     "title": "보험사 계리가정 관리 상시감시체계 도입",
@@ -3548,27 +3570,5 @@
     "origin": "ai",
     "rate": null,
     "firstSeen": "2026-11-16"
-  },
-  {
-    "id": "c:fss-press:218711:2026-06-22",
-    "category": "general",
-    "title": "보험금 심사기준 변경 사실을 사전에 안내하여 소비자 피해와 분쟁을 예방하겠습니다",
-    "when": "exact",
-    "date": "2026-06-22",
-    "period": null,
-    "phrase": "'26.6.22.",
-    "quote": "ㅁ 이번 행정지도에 따른 소비자 안내의무는 '26.6.22.부터 시행되며, 보험금 심사기준 변경으로 소비자 피해가 발생할 우려가 있는 모든 보험상품에 적용됩니다.",
-    "status": "confirmed",
-    "past": false,
-    "announced": "2026-06-21",
-    "sources": [
-      {
-        "name": "금융감독원",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=218711&menuNo=200218"
-      }
-    ],
-    "origin": "rule",
-    "rate": null,
-    "firstSeen": "2026-10-23"
   }
 ]
