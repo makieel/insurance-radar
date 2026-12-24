@@ -485,6 +485,50 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:111112:ai",
+    "category": "general",
+    "title": "내년 기본자본 K-ICS 비율 규제 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "내년 기본자본 K-ICS 비율 규제 시행을 앞두고 보험사의 자본건전성 관리 부담도 커질 것으로 보인다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-24",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111112"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-24"
+  },
+  {
+    "id": "c:insjournal:34671:ai",
+    "category": "life",
+    "title": "내년 1월 보장성보험 4년 분급 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월",
+    "quote": "내년 1월 보장성보험 4년 분급 시행을 앞두고 보험사들이 수수료율 하락에도 설계사에게 지급하는 실제 수수료 금액을 유지할 방안을 고심하고 있다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-24",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34671"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-24"
+  },
+  {
     "id": "c:insnews:94652:ai",
     "category": "general",
     "title": "예금보험공사, 대국민 AI 안내 서비스 ‘예솜AI’ 개시",

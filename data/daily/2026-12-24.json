@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T04:48:02.316Z",
+  "generatedAt": "2026-12-24T13:12:07.285Z",
   "groups": [
     {
       "id": "g:insnews:94654",
@@ -529,6 +529,390 @@
       "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
+    },
+    {
+      "id": "g:hanwha:3594",
+      "topic": "general",
+      "kind": "insurer",
+      "title": "임직원이 직접 만든 AI 에이전트가 바꾼 일터",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3594",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "한화생명",
+          "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3594"
+        }
+      ],
+      "itemIds": [
+        "hanwha:3594"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94664",
+      "topic": "general",
+      "kind": "press",
+      "title": "KB손해보험, AX 중심 조직 재편…미래성장전략 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94664",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94664"
+        }
+      ],
+      "itemIds": [
+        "insnews:94664"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73533",
+      "topic": "industry",
+      "kind": "press",
+      "title": "백남성 농협중앙회 대외협력실 실장, NH농협생명 대표이사 최종후보 선정",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73533",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73533"
+        }
+      ],
+      "itemIds": [
+        "insweek:73533"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34678",
+      "topic": "general",
+      "kind": "press",
+      "title": "서울보증보험 본부장·부서장 \"부산 이전 결정 즉각 철회하라\"",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34678",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34678"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34678"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34676",
+      "topic": "industry",
+      "kind": "press",
+      "title": "금융당국, 24일 '제3차 판매수수료 제도 설명회'…세부 적용기준 안내",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34676",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34676"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34676"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34675",
+      "topic": "life",
+      "kind": "press",
+      "title": "보험저널 뉴스레터 [2026년 12월 24일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34675",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34675"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34675"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34659",
+      "topic": "general",
+      "kind": "press",
+      "title": "시장에서 주주들이 불만의 목소리를 높히는 한화생명의 구조적인 한계",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34659",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34659"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34659"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34673",
+      "topic": "life",
+      "kind": "press",
+      "title": "[단독] IBK기업은행, 내년 1월 6일 KDB생명 인수 공식 발표 예정…인수 주체·방식 촉각",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34673",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34673"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34673"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34658",
+      "topic": "general",
+      "kind": "press",
+      "title": "자회사가 번 돈으로 버티는 한화생명…'본체 34%' 수익 구조, 이대로 괜찮나",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34658",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34658"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34658"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34670",
+      "topic": "medical",
+      "kind": "press",
+      "title": "연말 건강검진 '용종' 제거…실손보험금만 청구하면 놓칠 수 있는 ‘수술비’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34670",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34670"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34670"
+      ],
+      "summary": "건강검진 중 발견한 용종 제거 비용은 치료 목적으로 인정되어 실손보험 청구가 가능해요. 또한 실손보험금과 별개로 가입한 건강보험의 수술비나 진단비 특약 조건에 해당하면 각각 보험금을 받을 수 있어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34671",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험사, 수수료율 낮아져도 지급액 방어 고심…보험료·사업비 조정 막판 시뮬레이션",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34671",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34671"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34671"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111112",
+      "topic": "life",
+      "kind": "press",
+      "title": "보험사, 금리 하락 방어했더니…상승 리스크 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111112",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111112"
+        }
+      ],
+      "itemIds": [
+        "fins:111112"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:donga:135262603",
+      "topic": "general",
+      "kind": "press",
+      "title": "건기식에 보험 결합한 ‘헬스인슈’…조윈·뉴트리원 라이선스 계약 체결",
+      "url": "https://www.donga.com/news/Economy/article/all/20261224/135262603/2",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261224/135262603/2"
+        }
+      ],
+      "itemIds": [
+        "donga:135262603"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:donga:135262107",
+      "topic": "life",
+      "kind": "press",
+      "title": "쇼엠인슈어런스, 김홍중 전 생보협회 수석상무 고문 위촉",
+      "url": "https://www.donga.com/news/Economy/article/all/20261224/135262107/1",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261224/135262107/1"
+        }
+      ],
+      "itemIds": [
+        "donga:135262107"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:GNQTKZJWMU2TMZLBGM2DOMJYMQ",
+      "topic": "general",
+      "kind": "press",
+      "title": "예보·서울보증보험 간부, 지방 이전 반발… “이전 결정 철회하라”",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/GNQTKZJWMU2TMZLBGM2DOMJYMQ/",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/GNQTKZJWMU2TMZLBGM2DOMJYMQ/"
+        }
+      ],
+      "itemIds": [
+        "chosun:GNQTKZJWMU2TMZLBGM2DOMJYMQ"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:HFRDSMZUMY4DEN3CGI2WGODBMI",
+      "topic": "general",
+      "kind": "press",
+      "title": "KB손보, 경영전략부문 신설… 보험 업무 전반에 AI 도입 확대",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/HFRDSMZUMY4DEN3CGI2WGODBMI/",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/HFRDSMZUMY4DEN3CGI2WGODBMI/"
+        }
+      ],
+      "itemIds": [
+        "chosun:HFRDSMZUMY4DEN3CGI2WGODBMI"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
     }
   ],
   "status": [
@@ -599,7 +983,7 @@
     {
       "source": "hanwha",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null,
       "note": null,
       "disabled": false
@@ -631,7 +1015,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 59,
       "error": null,
       "note": null,
       "disabled": false
@@ -639,7 +1023,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
@@ -647,7 +1031,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -655,7 +1039,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 53,
       "error": null,
       "note": null,
       "disabled": false
@@ -671,7 +1055,7 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -679,7 +1063,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null,
       "note": null,
       "disabled": false
@@ -689,7 +1073,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 145건)",
       "disabled": false
     },
     {

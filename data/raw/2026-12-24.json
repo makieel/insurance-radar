@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T04:48:02.316Z",
+  "generatedAt": "2026-12-24T13:12:07.285Z",
   "items": [
     {
       "id": "fsc-press:88450",
@@ -4268,7 +4268,7 @@
     {
       "id": "insjournal:34669",
       "source": "insjournal",
-      "title": "NH농협생명 차기 대표이사 후보에 백남성 대외협력실장",
+      "title": "NH농협생명 차기 대표에 백남성 대외협력실장… 정책보험·공공금융 전문성 선택",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34669",
       "published": "2026-12-24",
       "hints": [
@@ -5309,6 +5309,342 @@
       "published": "2026-12-24",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "hanwha:3594",
+      "source": "hanwha",
+      "title": "임직원이 직접 만든 AI 에이전트가 바꾼 일터",
+      "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3594",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94665",
+      "source": "insnews",
+      "title": "‘One KB’ 앞세운 KB금융… 사업부문 중심 경영체계 재편",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94665",
+      "published": "2026-12-24",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94669",
+      "source": "insnews",
+      "title": "[인사] KB라이프생명",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94669",
+      "published": "2026-12-24",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94668",
+      "source": "insnews",
+      "title": "[인사] KB국민은행",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94668",
+      "published": "2026-12-24",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94666",
+      "source": "insnews",
+      "title": "[인사] KB금융지주",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94666",
+      "published": "2026-12-24",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94664",
+      "source": "insnews",
+      "title": "KB손해보험, AX 중심 조직 재편…미래성장전략 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94664",
+      "published": "2026-12-24",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94663",
+      "source": "insnews",
+      "title": "[인사] KB손해보험",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94663",
+      "published": "2026-12-24",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94661",
+      "source": "insnews",
+      "title": "보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94661",
+      "published": "2026-12-24",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94660",
+      "source": "insnews",
+      "title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94660",
+      "published": "2026-12-24",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94659",
+      "source": "insnews",
+      "title": "우리금융다문화장학재단, 2027년 합창단원 모집… 1월 17일까지 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94659",
+      "published": "2026-12-24",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73547",
+      "source": "insweek",
+      "title": "KB손해보험 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73547",
+      "published": "2026-12-24",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73546",
+      "source": "insweek",
+      "title": "KB손해보험, 2027년 조직개편 및 임원 인사 실시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73546",
+      "published": "2026-12-24",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73533",
+      "source": "insweek",
+      "title": "백남성 농협중앙회 대외협력실 실장, NH농협생명 대표이사 최종후보 선정",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73533",
+      "published": "2026-12-24",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73532",
+      "source": "insweek",
+      "title": "교보생명, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73532",
+      "published": "2026-12-24",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34679",
+      "source": "insjournal",
+      "title": "KB라이프, 2027년 경영진 인사…이재원·박민하·한기혁 전무 승진",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34679",
+      "published": "2026-12-24",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34678",
+      "source": "insjournal",
+      "title": "서울보증보험 본부장·부서장 \"부산 이전 결정 즉각 철회하라\"",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34678",
+      "published": "2026-12-24",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34676",
+      "source": "insjournal",
+      "title": "금융당국, 24일 '제3차 판매수수료 제도 설명회'…세부 적용기준 안내",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34676",
+      "published": "2026-12-24",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34677",
+      "source": "insjournal",
+      "title": "KB손해보험, 2027년 조직개편·임원 인사…AX 기반 성장체계 재편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34677",
+      "published": "2026-12-24",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34675",
+      "source": "insjournal",
+      "title": "보험저널 뉴스레터 [2026년 12월 24일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34675",
+      "published": "2026-12-24",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34674",
+      "source": "insjournal",
+      "title": "[24일 보험주 마감시황] 12종목 약세 전환…미래에셋생명 9.84%↓·흥국화재 2.39%↑",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34674",
+      "published": "2026-12-24",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34659",
+      "source": "insjournal",
+      "title": "시장에서 주주들이 불만의 목소리를 높히는 한화생명의 구조적인 한계",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34659",
+      "published": "2026-12-24",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34673",
+      "source": "insjournal",
+      "title": "[단독] IBK기업은행, 내년 1월 6일 KDB생명 인수 공식 발표 예정…인수 주체·방식 촉각",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34673",
+      "published": "2026-12-24",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34658",
+      "source": "insjournal",
+      "title": "자회사가 번 돈으로 버티는 한화생명…'본체 34%' 수익 구조, 이대로 괜찮나",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34658",
+      "published": "2026-12-24",
+      "hints": [
+        "보험경영연구소"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34670",
+      "source": "insjournal",
+      "title": "연말 건강검진 '용종' 제거…실손보험금만 청구하면 놓칠 수 있는 ‘수술비’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34670",
+      "published": "2026-12-24",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34671",
+      "source": "insjournal",
+      "title": "보험사, 수수료율 낮아져도 지급액 방어 고심…보험료·사업비 조정 막판 시뮬레이션",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34671",
+      "published": "2026-12-24",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111116",
+      "source": "fins",
+      "title": "KB손보, 2027년 조직개편 및 임원 인사 단행",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111116",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111115",
+      "source": "fins",
+      "title": "[인사] KB라이프",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111115",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111112",
+      "source": "fins",
+      "title": "보험사, 금리 하락 방어했더니…상승 리스크 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111112",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135262603",
+      "source": "donga",
+      "title": "건기식에 보험 결합한 ‘헬스인슈’…조윈·뉴트리원 라이선스 계약 체결",
+      "url": "https://www.donga.com/news/Economy/article/all/20261224/135262603/2",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135262107",
+      "source": "donga",
+      "title": "쇼엠인슈어런스, 김홍중 전 생보협회 수석상무 고문 위촉",
+      "url": "https://www.donga.com/news/Economy/article/all/20261224/135262107/1",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:GNQTKZJWMU2TMZLBGM2DOMJYMQ",
+      "source": "chosun",
+      "title": "예보·서울보증보험 간부, 지방 이전 반발… “이전 결정 철회하라”",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/GNQTKZJWMU2TMZLBGM2DOMJYMQ/",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:HFRDSMZUMY4DEN3CGI2WGODBMI",
+      "source": "chosun",
+      "title": "KB손보, 경영전략부문 신설… 보험 업무 전반에 AI 도입 확대",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/HFRDSMZUMY4DEN3CGI2WGODBMI/",
+      "published": "2026-12-24",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5380,7 +5716,7 @@
     {
       "source": "hanwha",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null,
       "note": null,
       "disabled": false
@@ -5412,7 +5748,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 59,
       "error": null,
       "note": null,
       "disabled": false
@@ -5420,7 +5756,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
@@ -5428,7 +5764,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -5436,7 +5772,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 53,
       "error": null,
       "note": null,
       "disabled": false
@@ -5452,7 +5788,7 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -5460,7 +5796,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null,
       "note": null,
       "disabled": false
@@ -5470,7 +5806,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 145건)",
       "disabled": false
     },
     {
