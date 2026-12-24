@@ -485,6 +485,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:insnews:94652:ai",
+    "category": "general",
+    "title": "예금보험공사, 대국민 AI 안내 서비스 ‘예솜AI’ 개시",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "24일부터",
+    "quote": "예금보험공사(이하 예보)는 생성형 AI 기반 대화형 안내 서비스인 ‘예솜AI’를 24일부터 운영한다고 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-24",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94652"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-24"
+  },
+  {
     "id": "c:fins:111083:ai",
     "category": "life",
     "title": "내년 장기요양보험료율 0.9994%로 확정 인상",
