@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "type": "judge",
+    "id": "fins:111123",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111123",
+    "date": "2026-12-25",
+    "source": "fins"
+  },
+  {
+    "type": "judge",
+    "id": "fins:111122",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111122",
+    "date": "2026-12-25",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:111122",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111122",
+    "date": "2026-12-25",
+    "source": "fins"
+  }
+]

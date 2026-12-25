@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T04:32:53.827Z",
+  "generatedAt": "2026-12-25T13:00:23.059Z",
   "items": [
     {
       "id": "fsc-press:88450",
@@ -5291,6 +5291,24 @@
       "published": "2026-12-24",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "fins:111123",
+      "source": "fins",
+      "title": "‘쇼닥터’가 던진 질문…질병 위험과 공포마케팅의 경계",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111123",
+      "published": "2026-12-25",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111122",
+      "source": "fins",
+      "title": "비급여 가격통제 입법…실손보험 손해율 새 변수",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111122",
+      "published": "2026-12-25",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5418,7 +5436,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false

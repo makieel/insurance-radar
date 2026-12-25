@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T04:32:53.827Z",
+  "generatedAt": "2026-12-25T13:00:23.059Z",
   "groups": [
     {
       "id": "g:insjournal:34682",
@@ -97,6 +97,54 @@
       "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111123",
+      "topic": "general",
+      "kind": "press",
+      "title": "‘쇼닥터’가 던진 질문…질병 위험과 공포마케팅의 경계",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111123",
+      "published": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111123"
+        }
+      ],
+      "itemIds": [
+        "fins:111123"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111122",
+      "topic": "medical",
+      "kind": "press",
+      "title": "비급여 가격통제 입법…실손보험 손해율 새 변수",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111122",
+      "published": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111122"
+        }
+      ],
+      "itemIds": [
+        "fins:111122"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
     }
   ],
   "status": [
@@ -223,7 +271,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
