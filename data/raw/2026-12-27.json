@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:11:19.674Z",
+  "generatedAt": "2026-12-27T12:38:10.311Z",
   "items": [
     {
       "id": "fsc-press:88450",
@@ -5286,7 +5286,7 @@
     {
       "id": "chosun:WHAQM4F7RZDXDIS2KQRWBX2NZA",
       "source": "chosun",
-      "title": "‘3년간 보험료 반값’에…5세대 실손 갈아탄 한 달 새 1·2세대 가입자 23% 늘어",
+      "title": "‘3년간 보험료 반값’에…5세대 실손 갈아탄 1·2세대 가입자 한 달 새 23% 늘어",
       "url": "https://www.chosun.com/economy/economy_general/2026/12/27/WHAQM4F7RZDXDIS2KQRWBX2NZA/",
       "published": "2026-12-27",
       "hints": [],
@@ -5325,6 +5325,59 @@
       "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
       "url": "https://www.yna.co.kr/view/AKR20261224157700002",
       "published": "2026-12-25",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94681",
+      "source": "insnews",
+      "title": "KB금융그룹, 생산적금융 전환 과정 담은 ‘스토리북’ 발간",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94681",
+      "published": "2026-12-27",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94678",
+      "source": "insnews",
+      "title": "생명보험 민원 잇따라… 금감원, 소비자 유의사항 안내",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94678",
+      "published": "2026-12-27",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94676",
+      "source": "insnews",
+      "title": "성년 이후 ‘우리아이자립펀드’는… 보험사 장기 운용 역량 주목해야",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94676",
+      "published": "2026-12-27",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34684",
+      "source": "insjournal",
+      "title": "[4년 분급 필독] 3차 FAQ에도 GA 현장 궁금증 여전…실무 Q&A 5가지",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34684",
+      "published": "2026-12-27",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "chosun:MRSGMMBUGBSTIOBUMMYTAODGHE",
+      "source": "chosun",
+      "title": "저축상품이라며 종신보험 팔고 대출까지 권유…금감원 경고",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/MRSGMMBUGBSTIOBUMMYTAODGHE/",
+      "published": "2026-12-27",
       "hints": [],
       "attachments": []
     }
@@ -5430,7 +5483,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 53,
       "error": null,
       "note": null,
       "disabled": false
@@ -5446,7 +5499,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
       "note": null,
       "disabled": false
@@ -5478,7 +5531,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
       "note": null,
       "disabled": false

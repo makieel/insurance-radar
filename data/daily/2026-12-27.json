@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:11:19.674Z",
+  "generatedAt": "2026-12-27T12:38:10.311Z",
   "groups": [
     {
       "id": "g:insjournal:34667",
@@ -337,6 +337,78 @@
       "relevanceBy": "ai",
       "importance": 5,
       "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94678",
+      "topic": "general",
+      "kind": "press",
+      "title": "생명보험 민원 잇따라… 금감원, 소비자 유의사항 안내",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94678",
+      "published": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94678"
+        }
+      ],
+      "itemIds": [
+        "insnews:94678"
+      ],
+      "summary": "금융감독원이 생명보험 가입 및 유지 과정에서 발생한 종신보험 불완전판매, 보험료 미납 해지, 사망보험 피보험자의 계약철회 등 주요 민원사례를 공개하고 소비자 주의를 당부했어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94676",
+      "topic": "general",
+      "kind": "press",
+      "title": "성년 이후 ‘우리아이자립펀드’는… 보험사 장기 운용 역량 주목해야",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94676",
+      "published": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94676"
+        }
+      ],
+      "itemIds": [
+        "insnews:94676"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:MRSGMMBUGBSTIOBUMMYTAODGHE",
+      "topic": "life",
+      "kind": "press",
+      "title": "저축상품이라며 종신보험 팔고 대출까지 권유…금감원 경고",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/MRSGMMBUGBSTIOBUMMYTAODGHE/",
+      "published": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/MRSGMMBUGBSTIOBUMMYTAODGHE/"
+        }
+      ],
+      "itemIds": [
+        "chosun:MRSGMMBUGBSTIOBUMMYTAODGHE"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
     }
   ],
   "status": [
@@ -439,7 +511,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 53,
       "error": null,
       "note": null,
       "disabled": false
@@ -455,7 +527,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
       "note": null,
       "disabled": false
@@ -487,7 +559,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null,
       "note": null,
       "disabled": false
