@@ -485,6 +485,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:111138:ai",
+    "category": "medical",
+    "title": "비대면진료 월 2회 초과 시 건강보험 급여 제외",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "비대면진료 이용 횟수 자체에는 제한이 없지만 내년 1월 1일부터 동일 의료기관에서 월 2회까지만 건강보험 급여가 적용될 예정이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-27",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111138"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-27"
+  },
+  {
     "id": "c:fins:111112:ai",
     "category": "general",
     "title": "내년 기본자본 K-ICS 비율 규제 시행",
