@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T15:30:48.529Z",
+  "groups": [
+    {
+      "id": "g:insnews:94707",
+      "topic": "life",
+      "kind": "press",
+      "title": "금융권, 양자컴퓨터 보안 위협 대응… 차세대 암호체계 전환 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94707",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94707"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111157"
+        }
+      ],
+      "itemIds": [
+        "insnews:94707",
+        "fins:111157"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94704",
+      "topic": "general",
+      "kind": "press",
+      "title": "내년 풍수해·지진재해보험 주택 보장한도 25% 상향… 전통시장 적치물도 보상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94704",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94704"
+        }
+      ],
+      "itemIds": [
+        "insnews:94704"
+      ],
+      "summary": "내년부터 풍수해·지진재해보험의 주택 피해 보장한도가 25% 높아지고 단독주택 부속물과 전통시장 적치물도 특약을 통해 보장받을 수 있게 돼요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94703",
+      "topic": "life",
+      "kind": "press",
+      "title": "해약환급금준비금 67조원 돌파 … 보험사 적립 부담 낮춘다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94703",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94703"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228091900002"
+        }
+      ],
+      "itemIds": [
+        "insnews:94703",
+        "yna:AKR20261228091900002"
+      ],
+      "summary": "금융당국이 계약 초기 모집수수료로 인해 발생하는 음의 부채와 변액보험을 해약환급금준비금 산출 대상에서 제외하기로 했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73579",
+      "topic": "general",
+      "kind": "press",
+      "title": "교보생명, 스테이블코인 보험금지급 안전성·내부통제 검증",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73579",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73579"
+        }
+      ],
+      "itemIds": [
+        "insweek:73579"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34706",
+      "topic": "life",
+      "kind": "press",
+      "title": "체감납입 종신 첫선·더블종신 ‘중증치매’ 추가…ABL생명, 새해 종신보험 5종 재편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34706",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34706"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34706"
+      ],
+      "summary": "ABL생명이 새해 주력 종신보험 라인업을 5종으로 확대 재편하고 평준·체감납입 선택 및 중증치매 납입면제 유형을 신설했어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34708",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[28일 보험주 마감시황] ‘해약환급금준비금 완화’에 손보주 강세…현대해상 4.54%↑·삼성화재 60만원 돌파",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34708",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34708"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34708"
+      ],
+      "summary": "금융당국의 해약환급금준비금 제도 개편안 발표로 배당 여력 확대 기대감이 커지면서 28일 국내 증시에서 손해보험주가 강세를 보였어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34707",
+      "topic": "life",
+      "kind": "press",
+      "title": "‘67.6조’ 해약환급금준비금 족쇄 푼다…음의 부채·변액 제외, ‘표준보험부채’ 도입 검토",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34707",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34707"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34707"
+      ],
+      "summary": "금융당국이 2026년 연도말 결산부터 음의 부채와 변액보험을 해약환급금준비금 적립 대상에서 제외하고 2031년까지 6년간 단계적으로 환입하기로 했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34702",
+      "topic": "general",
+      "kind": "press",
+      "title": "비행기 3시간 늦어도 보험금은 제각각…해외여행보험 ‘2시간·4시간’의 차이",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34702",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34702"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34702"
+      ],
+      "summary": "해외여행보험 항공기 지연 보장은 실제 추가 지출 비용을 보상하는 실손형과 지연 시간에 따라 정해진 보험금을 지급하는 지수형으로 나뉘어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34701",
+      "topic": "general",
+      "kind": "press",
+      "title": "‘깜깜이’ 보험사별 계약체결비용…선지급·유지관리수수료 역산법",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34701",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34701"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34701"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111158",
+      "topic": "general",
+      "kind": "press",
+      "title": "[전문가 칼럼] 가족간병 보험금 청구, 입원 전에 확인해야 할 다섯 가지",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111158",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111158"
+        }
+      ],
+      "itemIds": [
+        "fins:111158"
+      ],
+      "summary": "가족간병 보험금을 청구할 때는 보장 계약 여부와 등록 시점을 확인하고 실제 간병 사실과 지급 내역을 기록해야 해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111154",
+      "topic": "general",
+      "kind": "press",
+      "title": "해약환급금준비금 38.8조원 감소…올해 결산부터 적용",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111154",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111154"
+        }
+      ],
+      "itemIds": [
+        "fins:111154"
+      ],
+      "summary": "금융당국이 올해 말 결산부터 음의 부채와 변액보험을 해약환급금준비금 적립 대상에서 제외하여 업계 준비금을 67조6000원에서 28조8000원으로 줄이기로 했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111151",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험사 스타트업 협업…기술 실증 넘어 사업화",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111151",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111151"
+        }
+      ],
+      "itemIds": [
+        "fins:111151"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:REEIC53TQREU7O4H3EBH24OO3E",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험사 해약 준비금 39조원 줄여 배당 여력 확대키로",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/28/REEIC53TQREU7O4H3EBH24OO3E/",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/28/REEIC53TQREU7O4H3EBH24OO3E/"
+        },
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/28/AOQAYQMLONAEJEQSPQ2UJZJFY4/"
+        }
+      ],
+      "itemIds": [
+        "chosun:REEIC53TQREU7O4H3EBH24OO3E",
+        "chosun:AOQAYQMLONAEJEQSPQ2UJZJFY4"
+      ],
+      "summary": "금융당국이 보험사의 해약환급금준비금을 39조원가량 줄이기로 했어요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:chosun:ITZLZEGD6RG45BPHTZWFEVQ3UU",
+      "topic": "industry",
+      "kind": "press",
+      "title": "빚내서 AI 투자하는 빅테크… 부도 보험료 사상 최고",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/28/ITZLZEGD6RG45BPHTZWFEVQ3UU/",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/28/ITZLZEGD6RG45BPHTZWFEVQ3UU/"
+        }
+      ],
+      "itemIds": [
+        "chosun:ITZLZEGD6RG45BPHTZWFEVQ3UU"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:chosun:GI3TKZBVMNQWEYZYGBRWKNDGGQ",
+      "topic": "life",
+      "kind": "press",
+      "title": "한미반도체, 임직원 암보험료 전액 지원… 최대 1억5000만원 보장",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/28/GI3TKZBVMNQWEYZYGBRWKNDGGQ/",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/28/GI3TKZBVMNQWEYZYGBRWKNDGGQ/"
+        }
+      ],
+      "itemIds": [
+        "chosun:GI3TKZBVMNQWEYZYGBRWKNDGGQ"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    }
+  ],
+  "status": [
+    {
+      "source": "fsc-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fsc-rule",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fss-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "fss-alert",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "knia-press",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
+      "disabled": false
+    },
+    {
+      "source": "knia-rates",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "klia-press",
+      "ok": true,
+      "count": 13,
+      "error": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
+      "disabled": false
+    },
+    {
+      "source": "kiri",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "hanwha",
+      "ok": false,
+      "count": 0,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "kyobo",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "samsungfire",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "meritz",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insnews",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insweek",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "insjournal",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "fins",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "joongang",
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed",
+      "note": "과거 기사 채우기 완료: 중앙일보",
+      "disabled": false
+    },
+    {
+      "source": "donga",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "disabled": false
+    },
+    {
+      "source": "chosun",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "yna",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "note": null,
+      "disabled": false
+    },
+    {
+      "source": "naver",
+      "ok": false,
+      "count": 0,
+      "error": null,
+      "note": "설정에서 꺼진 출처입니다.",
+      "disabled": true
+    }
+  ]
+}

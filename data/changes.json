@@ -510,6 +510,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:111154:ai",
+    "category": "life",
+    "title": "해약환급금준비금 산정 방식 개편 및 제도 적용",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월 중",
+    "quote": "금융당국은 내년 1월 중 보험업감독규정 개정을 마무리하고 올해 말 결산부터 개선된 제도를 적용할 예정이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-28",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111154"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "c:insjournal:34697:ai",
     "category": "medical",
     "title": "1·2세대 실손 5세대 전환 시 3년간 보험료 반값 할인 시행",
@@ -532,6 +554,28 @@
     "firstSeen": "2026-12-28"
   },
   {
+    "id": "c:insjournal:34707:ai",
+    "category": "life",
+    "title": "해약환급금준비금 음의 부채 및 변액 제외",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월 중",
+    "quote": "내년 1월 중 보험업감독규정 개정을 마치고 2026년 연도말 결산부터 곧바로 적용한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-28",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34707"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "c:insweek:73518:ai",
     "category": "medical",
     "title": "비대면진료 제도화 및 처방일수 제한",
@@ -552,6 +596,28 @@
     "origin": "ai",
     "rate": null,
     "firstSeen": "2026-12-28"
+  },
+  {
+    "id": "c:yna:AKR20261228091900002:ai",
+    "category": "life",
+    "title": "해약환급금준비금 적립 부담 완화 제도 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 중",
+    "quote": "금융위는 1월 중 감독규정 개정을 완료해 2026년 연도말 결산부터 적용한다",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-28",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261228091900002"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "c:fins:111138:ai",
