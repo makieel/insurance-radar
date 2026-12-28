@@ -463,6 +463,31 @@
     "firstSeen": "2026-12-23"
   },
   {
+    "id": "c:insweek:73539:ai",
+    "category": "life",
+    "title": "보험설계사 판매수수료 4년간 분급제 시행",
+    "when": "period",
+    "date": null,
+    "period": {
+      "start": "2027-01-01",
+      "end": "2027-01-31"
+    },
+    "phrase": "2027년 1월부터",
+    "quote": "오는 2027년 1월부터는 수수료를 4년간 분할 지급하기로 했다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-28",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73539"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-28"
+  },
+  {
     "id": "c:joongang:25465476:ai",
     "category": "life",
     "title": "18세 청년 생애 첫 연금보험료 국가 지원",
@@ -483,6 +508,50 @@
     "origin": "ai",
     "rate": null,
     "firstSeen": "2026-10-25"
+  },
+  {
+    "id": "c:insjournal:34697:ai",
+    "category": "medical",
+    "title": "1·2세대 실손 5세대 전환 시 3년간 보험료 반값 할인 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "11월 23일부터",
+    "quote": "이 같은 반등은 지난 11월 23일부터 시행된 ‘계약전환 할인제도’의 영향으로 풀이된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-28",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34697"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-28"
+  },
+  {
+    "id": "c:insweek:73518:ai",
+    "category": "medical",
+    "title": "비대면진료 제도화 및 처방일수 제한",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 1월부터",
+    "quote": "이와 함께 내년 1월부터 시범사업 기간 적용됐던 30%의 일률적인 비대면진료 수가 가산이 폐지되는 것도 손보사의 건당 보험금 지급 부담을 줄일 수 있는 요인이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-28",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73518"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-28"
   },
   {
     "id": "c:fins:111138:ai",
@@ -618,6 +687,10 @@
       {
         "name": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261223131400002"
+      },
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94623"
       }
     ],
     "origin": "ai",
@@ -2300,6 +2373,10 @@
       {
         "name": "조선일보",
         "url": "https://www.chosun.com/economy/economy_general/2026/11/19/4CHFUXEN6JF7FNRVKUSK63MYSA/"
+      },
+      {
+        "name": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261227/135272742/2"
       }
     ],
     "origin": "ai",
