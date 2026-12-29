@@ -124,6 +124,31 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "c:insweek:73587:ai",
+    "category": "general",
+    "title": "상급종합병원 진단에 보험사 의료자문 원칙적 제한",
+    "when": "period",
+    "date": null,
+    "period": {
+      "start": "2027-03-01",
+      "end": "2027-03-31"
+    },
+    "phrase": "2027년 3월부터",
+    "quote": "오는 2027년 3월부터 보험사는 상급종합병원 진단에 대해 원칙적으로 의료자문을 할 수 없게 된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "보험신보",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73587"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "c:fsc-press:88081:2027-01-01",
     "category": "general",
     "title": "계리가정보고서 도입 등 ｢보험업감독규정｣ 개정안 금융위원회 의결",
@@ -510,6 +535,94 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fins:111169:ai",
+    "category": "medical",
+    "title": "보험금 부지급률 성과지표 폐지 및 의료자문 내부통제 강화",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 3월부터",
+    "quote": "보험사별 내규 개정과 전산시스템 정비 등을 거쳐 내년 3월부터 전면 시행할 예정이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111169"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:fins:111173:ai",
+    "category": "general",
+    "title": "고용보험 가입 기준 개편 및 실업급여 보험료율 인상",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "이에 따라 내년 1월 1일부터 고용보험 가입 기준이 기존 월 60시간 이상 근로에서 월 보수 80만원 이상으로 변경된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111173"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:insjournal:34733:ai",
+    "category": "general",
+    "title": "상장 보험사 등 기업공시 기준 대폭 정비",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "내년 1월 1일부터 상장 보험사와 금융지주사, 상장 GA는 물론 사업보고서를 제출하는 주요 비상장 보험사까지 기업공시 기준이 대폭 정비된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34733"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:insjournal:34735:ai",
+    "category": "general",
+    "title": "고인 명의 자동납부 내역 일괄 조회 서비스 도입",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "12월 21일부터",
+    "quote": "이러한 유족의 불편을 덜기 위해 금융감독원과 금융결제원이 지난 12월 21일부터 ‘고인 명의 자동납부 내역 일괄 조회 서비스’를 도입했다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34735"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "c:fins:111154:ai",
     "category": "life",
     "title": "해약환급금준비금 산정 방식 개편 및 제도 적용",
@@ -528,6 +641,28 @@
       }
     ],
     "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:fss-press:250695:2026-12-28",
+    "category": "general",
+    "title": "보험회사 의료자문의 공정성, 투명성을 높여 소비자 권익을 보호하겠습니다.",
+    "when": "exact",
+    "date": "2026-12-28",
+    "period": null,
+    "phrase": "’26.12.28",
+    "quote": "* 개정 완료일 : ’26.12.28 【참고】 의료자문 제도개선 TF 개요 ￭ (운영) ’26.9~12월 ￭ (구성) 금감원(감독·검사·상품분쟁부서 등), 의료계, 보험업계 등 ￭ (과제) ① 국회 등 대외 개선 요구사항 ② 상품분쟁부서의 보험분쟁 현장조사 및 컨설팅 결과 ③ 검사부서의 의료자문 운영실태 점검결과 ④ 의사협회 의료자문 시범사업 실시 현황 등",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "금융감독원",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250695&menuNo=200218"
+      }
+    ],
+    "origin": "rule",
     "rate": null,
     "firstSeen": "2026-12-29"
   },

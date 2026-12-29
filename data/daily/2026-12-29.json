@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T15:30:48.529Z",
+  "generatedAt": "2026-12-29T05:51:00.083Z",
   "groups": [
     {
       "id": "g:insnews:94707",
@@ -376,39 +376,1072 @@
       "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
+    },
+    {
+      "id": "g:fss-press:250695",
+      "topic": "general",
+      "kind": "gov",
+      "title": "보험회사 의료자문의 공정성, 투명성을 높여 소비자 권익을 보호하겠습니다.",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250695&menuNo=200218",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "금융감독원",
+          "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250695&menuNo=200218"
+        }
+      ],
+      "itemIds": [
+        "fss-press:250695"
+      ],
+      "summary": "금융감독원은 생명·손해보험협회와 함께 보험금 지급심사 시 의료자문의 공정성을 높이는 '의료자문 표준내부통제기준'을 개정했어요. 또한 대한의사협회와의 의료자문 시범사업을 '27년 6월 말까지 연장하고 사업 대상을 자체 의료자문까지 확대할 예정이에요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94717",
+      "topic": "auto",
+      "kind": "press",
+      "title": "사륜구동도 빙판길에선 ‘미끌’… 미끄럼사고율 전륜차의 1.3배",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94717",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94717"
+        },
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111170"
+        }
+      ],
+      "itemIds": [
+        "insnews:94717",
+        "fins:111170"
+      ],
+      "summary": "삼성화재 교통안전문화연구소에 따르면 겨울철 눈길과 빙판길에서 사륜구동 차량의 미끄럼사고율이 전륜구동보다 약 1.3배 높은 것으로 나타났어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94714",
+      "topic": "auto",
+      "kind": "press",
+      "title": "더 낸 자동차보험료 돌려받을 수 있다… 휴면보험금도 통합 조회",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94714",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94714"
+        }
+      ],
+      "itemIds": [
+        "insnews:94714"
+      ],
+      "summary": "보험개발원은 군 운전병 복무경력이나 보험사기 피해사고 등으로 보험료가 잘못 할증된 경우 더 낸 보험료를 돌려받을 수 있는 과납보험료 및 휴면보험금 통합조회서비스를 운영하고 있어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94715",
+      "topic": "general",
+      "kind": "press",
+      "title": "에이플러스에셋 사랑나눔회, 전국 18개 단체에 2600만원 전달",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94715",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94715"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73586"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34726"
+        }
+      ],
+      "itemIds": [
+        "insnews:94715",
+        "insweek:73586",
+        "insjournal:34726"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94711",
+      "topic": "general",
+      "kind": "press",
+      "title": "DB손보, 이마트 전용 ‘올라! 펫보험’ 온라인 가입 서비스 선보여",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94711",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94711"
+        },
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34713"
+        }
+      ],
+      "itemIds": [
+        "insnews:94711",
+        "insjournal:34713"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73587",
+      "topic": "general",
+      "kind": "press",
+      "title": "상급종합병원 진단에 보험사 의료자문 원칙적 제한",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73587",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73587"
+        },
+        {
+          "name": "조선일보",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/29/MNSGGZDBGVRDKMLFHFTDQMZQMQ/"
+        }
+      ],
+      "itemIds": [
+        "insweek:73587",
+        "chosun:MNSGGZDBGVRDKMLFHFTDQMZQMQ"
+      ],
+      "summary": "오는 2027년 3월부터 보험사는 상급종합병원 진단에 대해 원칙적으로 의료자문을 할 수 없어요. 자체 의료자문을 할 때는 복수의 의료기관을 소비자에 제시하고 협의해 자문의를 선정해야 해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73584",
+      "topic": "auto",
+      "kind": "press",
+      "title": "삼성화재 교통안전문화연구소, \"눈길·빙판길서 AWD 미끄럼사고 위험, FWD의 1.28배”",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73584",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73584"
+        }
+      ],
+      "itemIds": [
+        "insweek:73584"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73582",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험개발원, ‘자동차보험 과납보험료 및 휴면보험금 통합조회서비스’ 안내",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73582",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73582"
+        }
+      ],
+      "itemIds": [
+        "insweek:73582"
+      ],
+      "summary": null,
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73585",
+      "topic": "general",
+      "kind": "press",
+      "title": "교보교육재단, ‘2026 전국 우리쌤 자랑대회’ 우수사연 40편 선정",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73585",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73585"
+        }
+      ],
+      "itemIds": [
+        "insweek:73585"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73581",
+      "topic": "general",
+      "kind": "press",
+      "title": "DB손해보험, ‘올라! 펫보험’ 온라인 채널 론칭",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73581",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73581"
+        }
+      ],
+      "itemIds": [
+        "insweek:73581"
+      ],
+      "summary": "DB손해보험은 반려동물 전문 브랜드 몰리스와 협업한 '올라! 펫보험'의 온라인 전용 홈페이지를 오픈하고 가입 채널을 확대했어요. 이 상품은 월 1만원 대의 보험료로 만 12세까지 신규 가입이 가능하고 갱신을 통해 20세까지 보장받을 수 있어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73583",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성생명, 연금계좌 활용 최대 148만5000원 세액공제",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73583",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73583"
+        }
+      ],
+      "itemIds": [
+        "insweek:73583"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34735",
+      "topic": "general",
+      "kind": "press",
+      "title": "고인 명의 보험료·공과금, 은행 1곳·서류 3장으로 한 번에 확인…상속인 자동납부 조회 가이드",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34735",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34735"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34735"
+      ],
+      "summary": "금융감독원과 금융결제원은 지난 12월 21일부터 은행·저축은행·상호금융·우체국 등 4,789개 금융회사 계좌에 등록된 자동납부 내역을 한 번에 확인할 수 있는 '고인 명의 자동납부 내역 일괄 조회 서비스'를 도입했어요. 상속인이 신분증, 고인의 기본증명서 상세본, 3개월 이내 가족관계증명서 상세본을 지참해 거래 금융회사 영업점 한 곳을 방문하면 조회할 수 있어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34734",
+      "topic": "life",
+      "kind": "press",
+      "title": "[단독] '보장성보험'이어 '변액·저축성 수수료'도 손본다…‘풍선효과’ 차단 포석",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34734",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34734"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34734"
+      ],
+      "summary": "금융당국은 보장성보험 판매수수료 규제에 따른 풍선효과를 차단하기 위해 내년 1월부터 변액·저축성보험의 수수료체계를 점검하고 개선방안을 검토할 예정이에요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34733",
+      "topic": "general",
+      "kind": "press",
+      "title": "임원 보수 ‘퇴직금 제외’·육아휴직 근속비율 신설···내년 1월 기업공시 대개편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34733",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34733"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34733"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34724",
+      "topic": "general",
+      "kind": "press",
+      "title": "해준금 푸는 대신 ‘표준보험부채’ 꺼낸 당국… ‘그림자 결산’ 강제하는 옥상옥 규제",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34724",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34724"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34724"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34725",
+      "topic": "general",
+      "kind": "press",
+      "title": "美 감독당국, AI ‘빠른 결과’ 아닌 ‘과정’ 검증… 국내 보험사 시사점",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34725",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34725"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34725"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34732",
+      "topic": "general",
+      "kind": "press",
+      "title": "“대학병원 진단받았는데 또 의료자문?”…내년 3월부터 제한·회신서 원문 공개",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34732",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34732"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34732"
+      ],
+      "summary": "내년 3월부터 상급종합병원에서 받은 진단이나 수술·입원치료에 대해서는 보험사의 불필요한 의료자문이 원칙적으로 제한돼요. 소비자가 원할 경우 의료자문 회신서 원문을 받아볼 수 있으며, 보험금 지급심사 담당 임직원의 보험금 부지급률 성과평가지표는 전면 폐지돼요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34718",
+      "topic": "auto",
+      "kind": "press",
+      "title": "“운전병·장기렌터카 경력 깜빡했다가 60만 원 환급”···잠자는 자동차보험금 99.6억 원 찾는 법",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34718",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34718"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34718"
+      ],
+      "summary": "보험개발원은 과거 운전경력이 반영되지 않거나 보험사기 피해 등으로 할인할증등급이 잘못 적용된 경우 과납보험료를 환급받을 수 있는 통합조회서비스를 운영하고 있어요. 최근 5년간 군 운전병 근무 사실 미제출로 인한 환급이 1,110건, 6,045만 원으로 전체 환급액의 65.3%를 차지했어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34727",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험연수원, 2027년 ‘독립경영 원년’ 선언···AI·해외·디지털자산 3대 혁신 가동",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34727",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34727"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34727"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34723",
+      "topic": "life",
+      "kind": "press",
+      "title": "같은 2조 원, 엇갈린 보험 M&A 성적표… ‘분할 수혈’ 푸본현대와 ‘정면 승부’ KB라이프",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34723",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34723"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34723"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34722",
+      "topic": "life",
+      "kind": "press",
+      "title": "“간병인 부를까, 직접 돌볼까”…현대해상, 1개 담보로 파견·일당 고르는 ‘하이브리드 간병’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34722",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34722"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34722"
+      ],
+      "summary": "현대해상은 2027년 1월부터 간병인 파견과 일당 지급을 선택할 수 있는 '간병인지원(사용선택형)' 담보를 신설하고, 하이카 운전자보험에 대한변협 법률서비스를 도입해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34719",
+      "topic": "general",
+      "kind": "press",
+      "title": "실제와 거꾸로 가는 미래 손해율 가정…생보사 CSM 과대평가 경고등",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34719",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34719"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34719"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34714",
+      "topic": "general",
+      "kind": "press",
+      "title": "전기장판·전기난로 화재 5년간 2354건…37명 숨지고 219명 다쳐",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34714",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34714"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34714"
+      ],
+      "summary": "AXA손해보험은 (무)AXA생활안심종합보험Ⅱ의 화재손해 특약을 통해 주택과 가재도구의 화재 직접손해는 물론 소방손해와 피난손해까지 보상해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34711",
+      "topic": "industry",
+      "kind": "press",
+      "title": "내년 1월 단기납종신 120% 환급률 무너져…GA 판매경쟁력은 시책비가 좌우할 듯",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34711",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34711"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34711"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111173",
+      "topic": "general",
+      "kind": "press",
+      "title": "고용보험 가입 기준 개편…보험료율 2%로 인상",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111173",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111173"
+        }
+      ],
+      "itemIds": [
+        "fins:111173"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111171",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험사 부동산 PF 규제 완화 내년 6월까지 연장",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111171",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111171"
+        }
+      ],
+      "itemIds": [
+        "fins:111171"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111169",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험금 안 주면 높은 평가?…보험사 ‘부지급률’ 성과지표 없앤다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111169",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111169"
+        }
+      ],
+      "itemIds": [
+        "fins:111169"
+      ],
+      "summary": "내년 3월부터 보험사는 보험금 지급심사 담당 임직원의 성과평가 시 부지급률 등 지급 거절을 유발하는 지표를 사용할 수 없으며, 상급종합병원 진단 등에 대한 의료자문이 원칙적으로 제한돼요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111168",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험개발원 “더 낸 자동차보험료·미수령 보험금 찾아가세요”",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111168",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111168"
+        }
+      ],
+      "itemIds": [
+        "fins:111168"
+      ],
+      "summary": "보험개발원은 군 운전 경력, 보험사기 피해 등으로 더 낸 자동차보험료와 연락 두절로 받지 못한 휴면보험금을 통합조회서비스를 통해 환급 및 확인하고 있어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111167",
+      "topic": "auto",
+      "kind": "press",
+      "title": "정비공임 6년 연속 인상…손보사 차보험 운영 부담↑",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111167",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111167"
+        }
+      ],
+      "itemIds": [
+        "fins:111167"
+      ],
+      "summary": "내년도 자동차보험 정비공임과 도장비가 각각 3.4%, 17% 인상되면서 손해보험사들의 보험금 지급 부담이 커졌어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111166",
+      "topic": "life",
+      "kind": "press",
+      "title": "[질병이 바뀐다, 보험은①] 전도장애·부정맥 진료비 1조원 돌파…심근경색보다 많다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111166",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111166"
+        }
+      ],
+      "itemIds": [
+        "fins:111166"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111165",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[신년사] 김용태 보험GA협회장 “소비자 신뢰 기반 질적 성장 이뤄야”",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111165",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111165"
+        }
+      ],
+      "itemIds": [
+        "fins:111165"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111164",
+      "topic": "life",
+      "kind": "press",
+      "title": "해약환급금준비금 완화…배당 재개 보험사보다 메리츠금융 수혜",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111164",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111164"
+        }
+      ],
+      "itemIds": [
+        "fins:111164"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111163",
+      "topic": "general",
+      "kind": "press",
+      "title": "분급제 시행 코앞…영업지침 부재에 판매현장 혼란",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111163",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111163"
+        }
+      ],
+      "itemIds": [
+        "fins:111163"
+      ],
+      "summary": "내년 판매수수료 분급제 시행을 앞두고 보험사별 상품 환산 성적 등 세부 영업기준이 아직 확정되지 않아 판매현장에서 혼란이 나타나고 있어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111162",
+      "topic": "general",
+      "kind": "press",
+      "title": "DB손보, 이마트 전용 펫보험 가입 채널 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111162",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111162"
+        }
+      ],
+      "itemIds": [
+        "fins:111162"
+      ],
+      "summary": "DB손해보험은 이마트 몰리스와 협업한 '올라! 펫보험'의 가입 채널을 오프라인에서 전용 홈페이지 등 온라인으로 확대해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111159",
+      "topic": "general",
+      "kind": "press",
+      "title": "우리아이자립펀드’ 19년 적립…보험사도 참여 길 열어야",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111159",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111159"
+        }
+      ],
+      "itemIds": [
+        "fins:111159"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111155",
+      "topic": "industry",
+      "kind": "press",
+      "title": "보험사 준비금 부담 완화…배당·자본관리 셈법 제각각",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111155",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111155"
+        }
+      ],
+      "itemIds": [
+        "fins:111155"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:donga:135283407",
+      "topic": "general",
+      "kind": "press",
+      "title": "‘N잡러’도 고용보험 가입한다…월수입 80만원 넘으면 신청 가능",
+      "url": "https://www.donga.com/news/Society/article/all/20261229/135283407/1",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261229/135283407/1"
+        }
+      ],
+      "itemIds": [
+        "donga:135283407"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261229104800530",
+      "topic": "general",
+      "kind": "press",
+      "title": "내년부터 기상 감정 통해 풍수해·지진보험 보험금 받을 수 있어",
+      "url": "https://www.yna.co.kr/view/AKR20261229104800530",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229104800530"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261229104800530"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261229064100530",
+      "topic": "general",
+      "kind": "press",
+      "title": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
+      "url": "https://www.yna.co.kr/view/AKR20261229064100530",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229064100530"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261229064100530"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261229091900002",
+      "topic": "general",
+      "kind": "press",
+      "title": "군 운전병 경력 미인정 1천110명, 보험료 6천만원 돌려받아",
+      "url": "https://www.yna.co.kr/view/AKR20261229091900002",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229091900002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261229091900002"
+      ],
+      "summary": "지난 5년간 군 운전병 경력 미인정 등으로 자동차 보험료를 더 낸 1천110명이 총 6천45만원을 환급받았으며, 휴면보험금은 99.6억원 수준이에요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:yna:AKR20261229068100002",
+      "topic": "general",
+      "kind": "press",
+      "title": "내년 3월부터 보험사 상급종합병원 진단 의료자문 제한된다",
+      "url": "https://www.yna.co.kr/view/AKR20261229068100002",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229068100002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261229068100002"
+      ],
+      "summary": "내년 3월부터 상급종합병원 진단에 대한 의료자문이 원칙적으로 제한되며, 자체 의료자문 시 소비자와 협의해 자문의를 선정하고 결과 원문을 제공해야 해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fsc-press:88471",
+      "topic": "industry",
+      "kind": "gov",
+      "title": "IFRS17의 내실화를 통해 보험산업의 지속가능한 성장을 뒷받침해 나가겠습니다.",
+      "url": "https://www.fsc.go.kr/no010101/88471",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "sources": [
+        {
+          "name": "금융위원회",
+          "url": "https://www.fsc.go.kr/no010101/88471"
+        }
+      ],
+      "itemIds": [
+        "fsc-press:88471"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
     }
   ],
   "status": [
     {
       "source": "fsc-press",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "ok": true,
+      "count": 61,
+      "error": null,
+      "note": "RSS 점검 중(404) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
       "disabled": false
     },
     {
       "source": "fsc-rule",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
       "disabled": false
     },
     {
       "source": "fss-press",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
       "disabled": false
     },
     {
       "source": "fss-alert",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "note": null,
       "disabled": false
     },
     {
@@ -416,7 +1449,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": "과거 기사 수집 중단: fetch failed",
+      "note": null,
       "disabled": false
     },
     {
@@ -432,7 +1465,7 @@
       "ok": true,
       "count": 13,
       "error": null,
-      "note": "과거 기사 채우기 완료: 정부·협회",
+      "note": null,
       "disabled": false
     },
     {
@@ -445,9 +1478,9 @@
     },
     {
       "source": "hanwha",
-      "ok": false,
-      "count": 0,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ok": true,
+      "count": 9,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -478,7 +1511,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 59,
       "error": null,
       "note": null,
       "disabled": false
@@ -486,7 +1519,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 57,
       "error": null,
       "note": null,
       "disabled": false
@@ -494,7 +1527,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 71,
       "error": null,
       "note": null,
       "disabled": false
@@ -502,31 +1535,31 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 66,
       "error": null,
       "note": null,
       "disabled": false
     },
     {
       "source": "joongang",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "fetch failed",
-      "note": "과거 기사 채우기 완료: 중앙일보",
+      "error": null,
+      "note": "오늘 보험 기사 없음(읽은 글 24건) / 과거 기사 채우기 완료: 중앙일보",
       "disabled": false
     },
     {
       "source": "donga",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
       "note": null,
       "disabled": false
@@ -534,7 +1567,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 2,
+      "count": 6,
       "error": null,
       "note": null,
       "disabled": false
