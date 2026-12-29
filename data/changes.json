@@ -535,6 +535,50 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:fsc-press:88488:2026-12-31",
+    "category": "general",
+    "title": "상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과",
+    "when": "exact",
+    "date": "2026-12-31",
+    "period": null,
+    "phrase": "'26.12.31일",
+    "quote": "[주요내용] 저축은행 특별계정의 운영기한을 '26.12.31일에서 '27.12.31일로 1년 연장하였다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "금융위원회",
+        "url": "https://www.fsc.go.kr/no010101/88488"
+      }
+    ],
+    "origin": "rule",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:donga:135284617:ai",
+    "category": "medical",
+    "title": "키트루다 피하주사 건강보험 적용",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "29일 한국MSD에 따르면 키트루다 피하주사가 보건복지부 고시에 따라 내년 1월 1일부터 암 13종, 19가지 적응증에서 건강보험 급여를 적용받는다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261229/135284617/1"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "c:fins:111169:ai",
     "category": "medical",
     "title": "보험금 부지급률 성과지표 폐지 및 의료자문 내부통제 강화",
@@ -579,6 +623,28 @@
     "firstSeen": "2026-12-29"
   },
   {
+    "id": "c:fsc-press:88488:2026-12-29",
+    "category": "general",
+    "title": "상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과",
+    "when": "exact",
+    "date": "2026-12-29",
+    "period": null,
+    "phrase": "'26.12.29일",
+    "quote": "'26.12.29일(화) 저축은행 특별계정의 운영기한 1년 연장을 담은 ｢예금자보호법｣ 개정안이 국회 본회의를 통과했다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "금융위원회",
+        "url": "https://www.fsc.go.kr/no010101/88488"
+      }
+    ],
+    "origin": "rule",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "c:insjournal:34733:ai",
     "category": "general",
     "title": "상장 보험사 등 기업공시 기준 대폭 정비",
@@ -616,6 +682,50 @@
       {
         "name": "보험저널",
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34735"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:insnews:94724:ai",
+    "category": "medical",
+    "title": "의료자문 표준내부통제기준 개정",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년 3월부터",
+    "quote": "보험사의 내규 개정과 전산시스템 정비 등 준비 기간을 거쳐 내년 3월부터 개정된 표준내부통제기준이 전면 시행될 수 있도록 지도할 예정이다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94724"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:insnews:94739:ai",
+    "category": "general",
+    "title": "풍수해·지진재해보험 기상감정 보상",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "기상청은 내년 1월 1일부터 시행되는 ‘풍수해·지진재해보험’에 기상감정 제도를 반영하는 내용의 약관 개정을 완료했다고 29일 밝혔다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-29",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94739"
       }
     ],
     "origin": "ai",

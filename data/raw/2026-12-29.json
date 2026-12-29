@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T05:51:00.083Z",
+  "generatedAt": "2026-12-29T14:29:58.419Z",
   "items": [
     {
       "id": "klia-press:123877",
@@ -5360,7 +5360,7 @@
     {
       "id": "insnews:94719",
       "source": "insnews",
-      "title": "자동차손해배상진흥원, 대구 공공임대주택서 ‘車사고 피해가족’ 발굴",
+      "title": "자동차손해배상진흥원, 대구 공공임대주택서 ‘車사고 피해가족’ 지원",
       "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94719",
       "published": "2026-12-29",
       "hints": [
@@ -5959,6 +5959,247 @@
       "published": "2026-12-29",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "fsc-press:88488",
+      "source": "fsc-press",
+      "title": "상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과",
+      "url": "https://www.fsc.go.kr/no010101/88488",
+      "published": "2026-12-29",
+      "hints": [
+        "구조개선정책과"
+      ],
+      "attachments": [
+        {
+          "name": "261229(보도참고) 상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과.hwpx",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88488&fileTy=ATTACH&fileNo=1",
+          "type": "hwp"
+        },
+        {
+          "name": "261229(보도참고) 상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과.pdf",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88488&fileTy=ATTACH&fileNo=2",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "insnews:94742",
+      "source": "insnews",
+      "title": "김재섭 의원 “금융안전망 빈틈 생겨선 안돼”… 예보 강제 이전 방지법 발의",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94742",
+      "published": "2026-12-29",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94741",
+      "source": "insnews",
+      "title": "금융권, 해킹 위협정보 실시간 공유… 사이버 공격 공동 대응 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94741",
+      "published": "2026-12-29",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94739",
+      "source": "insnews",
+      "title": "풍수해·지진재해보험, 기상특보 없어도 ‘기상감정’으로 보상 가능",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94739",
+      "published": "2026-12-29",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94737",
+      "source": "insnews",
+      "title": "하태경 보험연수원장 “2027년 독립경영 원년… AI·디지털자산 분야 혁신 추진”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94737",
+      "published": "2026-12-29",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94736",
+      "source": "insnews",
+      "title": "우리은행, 서울시정 알리는 ‘120다산콜재단’ 주거래은행 발탁",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94736",
+      "published": "2026-12-29",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94734",
+      "source": "insnews",
+      "title": "김용태 보험GA협회장 “양적 성장 넘어 신뢰 기반 질적 성장 이뤄야”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94734",
+      "published": "2026-12-29",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94733",
+      "source": "insnews",
+      "title": "해약환급금준비금 개편, 보험사 자본관리 부담 완화… 신용도 개선은 제한적",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94733",
+      "published": "2026-12-29",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94732",
+      "source": "insnews",
+      "title": "KB금융, 국민연금공단 ‘NPS 햇빛발전소’ 건립 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94732",
+      "published": "2026-12-29",
+      "hints": [
+        "보도자료"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94726",
+      "source": "insnews",
+      "title": "하나금융, 전국 장애인복지시설 15곳에 이동 차량 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94726",
+      "published": "2026-12-29",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94724",
+      "source": "insnews",
+      "title": "보험사 의료자문 남용 막는다… 소비자 선택권·알 권리 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94724",
+      "published": "2026-12-29",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34740",
+      "source": "insjournal",
+      "title": "보험저널 뉴스레터 [2026년 12월 29일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34740",
+      "published": "2026-12-29",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34739",
+      "source": "insjournal",
+      "title": "[29일 보험주 마감시황] 메리츠금융지주 3.28%↑·한화생명 3일째 상승…삼성화재 60만원선 사수",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34739",
+      "published": "2026-12-29",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34738",
+      "source": "insjournal",
+      "title": "진단비 20%·연만기 29% 낮췄다…한화손보, 365일 간병·여성 특화로 시장 공략",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34738",
+      "published": "2026-12-29",
+      "hints": [
+        "소비자선택"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34737",
+      "source": "insjournal",
+      "title": "보험·은행도 스마트계약·실시간 정산 테스트···내년 1월 블록체인 망분리 빗장 푼다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34737",
+      "published": "2026-12-29",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34736",
+      "source": "insjournal",
+      "title": "1·2세대 실손보험료 줄이는 법…5세대 전환할인·선택형 특약·해외 사전중지 조건 총정리",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34736",
+      "published": "2026-12-29",
+      "hints": [
+        "소비자선택"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111178",
+      "source": "fins",
+      "title": "풍수해보험 지급 기준 달라진다…손보사 반증 부담 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111178",
+      "published": "2026-12-29",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111177",
+      "source": "fins",
+      "title": "변액보험 준비금 부담 해소…생보사 배당 여력 커진다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111177",
+      "published": "2026-12-29",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111176",
+      "source": "fins",
+      "title": "준비금 완화에도 보험주 희비…메리츠 웃고 현대해상 울고",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111176",
+      "published": "2026-12-29",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111175",
+      "source": "fins",
+      "title": "DB손보 최대주주 측 지분율 30% 돌파…DB Inc.는 지분 매각",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111175",
+      "published": "2026-12-29",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135284617",
+      "source": "donga",
+      "title": "면역항암제 ‘키트루다 피하주사’ 내년부터 건강보험 적용",
+      "url": "https://www.donga.com/news/Economy/article/all/20261229/135284617/1",
+      "published": "2026-12-29",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135283917",
+      "source": "donga",
+      "title": "BMW 챔피언십 6년만에 복귀…총상금 368억원 판 커지는 KLPGA투어",
+      "url": "https://www.donga.com/news/Sports/article/all/20261229/135283917/1",
+      "published": "2026-12-29",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5966,7 +6207,7 @@
     {
       "source": "fsc-press",
       "ok": true,
-      "count": 61,
+      "count": 62,
       "error": null,
       "note": "RSS 점검 중(404) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
       "disabled": false
@@ -6062,7 +6303,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 59,
+      "count": 69,
       "error": null,
       "note": null,
       "disabled": false
@@ -6078,7 +6319,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 71,
+      "count": 76,
       "error": null,
       "note": null,
       "disabled": false
@@ -6086,7 +6327,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 66,
+      "count": 70,
       "error": null,
       "note": null,
       "disabled": false
@@ -6102,7 +6343,7 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null,
       "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
@@ -6112,7 +6353,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "note": null,
+      "note": "오늘 보험 기사 없음(읽은 글 100건)",
       "disabled": false
     },
     {
