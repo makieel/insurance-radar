@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T04:51:24.207Z",
+  "generatedAt": "2026-12-30T13:38:10.218Z",
   "groups": [
     {
       "id": "g:fsc-press:88497",
@@ -24,7 +24,7 @@
         "fsc-press:88497",
         "fss-press:250723"
       ],
-      "summary": null,
+      "summary": "2027년 1월 1일부터 보험계약을 장기간 유지할 유인이 강화되도록 판매수수료 분급제가 시행돼요.",
       "relevance": "high",
       "important": true,
       "relevanceBy": "ai",
@@ -53,7 +53,7 @@
         "klia-press:123879",
         "insjournal:34751"
       ],
-      "summary": null,
+      "summary": "2027년 달라지는 보험제도예요.",
       "relevance": "high",
       "important": true,
       "relevanceBy": "ai",
@@ -77,7 +77,7 @@
       "itemIds": [
         "hanwha:3595"
       ],
-      "summary": null,
+      "summary": "한화생명이 평균 하루 걸리던 신속민원을 반나절로 줄였어요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -101,7 +101,7 @@
       "itemIds": [
         "insnews:94754"
       ],
-      "summary": null,
+      "summary": "보험설계사에게 지급하는 판매수수료가 내년부터 최대 7년에 걸쳐 나눠 지급하는 방식으로 바뀌어요.",
       "relevance": "high",
       "important": true,
       "relevanceBy": "ai",
@@ -154,7 +154,7 @@
         "insnews:94751",
         "fins:111184"
       ],
-      "summary": null,
+      "summary": "한화생명이 신속민원 평균 처리기간을 기존 하루 남짓에서 반나절 수준으로 단축했어요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -202,7 +202,7 @@
       "itemIds": [
         "insnews:94753"
       ],
-      "summary": null,
+      "summary": "현대해상이 운전자보험 가입자의 변호사 선택권을 확대해요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -274,7 +274,7 @@
       "itemIds": [
         "insweek:73591"
       ],
-      "summary": null,
+      "summary": "현대해상은 대한변호사협회와 자동차사고 변호사선임 법률서비스의 건전한 운영을 위한 업무협약을 체결했어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -327,7 +327,7 @@
       "itemIds": [
         "insjournal:34765"
       ],
-      "summary": null,
+      "summary": "새해 첫날부터 수수료 4년 분급에 돌입해요.",
       "relevance": "high",
       "important": true,
       "relevanceBy": "ai",
@@ -375,7 +375,7 @@
       "itemIds": [
         "insjournal:34761"
       ],
-      "summary": null,
+      "summary": "내년 1분기 1단계에서는 본인계좌 간 이체와 결제 등을 실증하고, 2단계에서는 여행자보험 추천과 가입 영역까지 확대될 예정이에요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -399,7 +399,7 @@
       "itemIds": [
         "insjournal:34760"
       ],
-      "summary": null,
+      "summary": "도수치료 350만 원·50회 등의 보험금 한도가 적용돼요.",
       "relevance": "high",
       "important": true,
       "relevanceBy": "ai",
@@ -447,7 +447,7 @@
       "itemIds": [
         "insjournal:34754"
       ],
-      "summary": null,
+      "summary": "흥국화재가 유병자 문턱을 낮추고 비급여 암 연 1억3천만 원을 보장해요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -543,7 +543,7 @@
       "itemIds": [
         "insjournal:34747"
       ],
-      "summary": null,
+      "summary": "한화생명 고객신뢰혁신TF는 1년 성과를 거뒀어요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -615,7 +615,7 @@
       "itemIds": [
         "fins:111194"
       ],
-      "summary": null,
+      "summary": "내년부터 자동차보험 도수치료가 건강보험심사평가원의 선별집중심사 대상에 포함돼 진료비 관리가 강화돼요.",
       "relevance": "high",
       "important": true,
       "relevanceBy": "ai",
@@ -663,7 +663,7 @@
       "itemIds": [
         "fins:111192"
       ],
-      "summary": null,
+      "summary": "새해부터 보험 판매수수료 분급제가 시행되면서 보험업계의 수수료 지급체계가 장기 계약 유지와 관리 중심으로 전환돼요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -711,7 +711,7 @@
       "itemIds": [
         "fins:111188"
       ],
-      "summary": null,
+      "summary": "내년 하반기부터 인공지능(AI)이 보험 추천부터 가입까지 진행하는 실증을 추진해요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -735,7 +735,7 @@
       "itemIds": [
         "fins:111186"
       ],
-      "summary": null,
+      "summary": "내년 1월 1일부터 보험 판매수수료 분급제가 시행되고 미청구 실손보험금 안내 서비스가 도입돼요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -759,7 +759,7 @@
       "itemIds": [
         "fins:111182"
       ],
-      "summary": null,
+      "summary": "정부의 재가돌봄 확대에 따라 간병보험 보장구조 변화가 예고되었어요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -903,7 +903,7 @@
       "itemIds": [
         "chosun:PEAPEQWYXVB5THCNYAYGYZJ2WI"
       ],
-      "summary": null,
+      "summary": "금융위원회가 내년 1분기부터 AI가 직접 금융 거래를 수행하는 AI 에이전트 서비스 도입을 추진해요.",
       "relevance": "medium",
       "important": false,
       "relevanceBy": "ai",
@@ -927,7 +927,7 @@
       "itemIds": [
         "yna:AKR20261230059000530"
       ],
-      "summary": null,
+      "summary": "건강보험심사평가원은 도수치료와 척추 자기공명영상진단(MRI), 추나요법 등 8개 항목에 대해 내년도 자동차보험 선별집중심사를 실시해요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -975,7 +975,7 @@
       "itemIds": [
         "yna:AKR20261230066300002"
       ],
-      "summary": null,
+      "summary": "새해부터 실손보험 가입자는 최근 3년간 보험금을 청구하지 않은 것으로 추정되는 진료 내역을 실손24 앱에서 확인할 수 있어요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
@@ -999,11 +999,472 @@
       "itemIds": [
         "yna:AKR20261230048800064"
       ],
-      "summary": null,
+      "summary": "충북 괴산군은 자연재해로 인한 농가 피해를 덜어주기 위해 농작물재해보험 농민 부담률을 7.5%로 낮춰요.",
       "relevance": "high",
       "important": false,
       "relevanceBy": "ai",
       "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fsc-rule:4203",
+      "topic": "general",
+      "kind": "gov",
+      "title": "｢보험업감독규정｣ 일부개정고시안 규정변경예고",
+      "url": "https://www.fsc.go.kr/po040301/view?noticeId=4203",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "금융위원회 입법·규정변경예고",
+          "url": "https://www.fsc.go.kr/po040301/view?noticeId=4203"
+        }
+      ],
+      "itemIds": [
+        "fsc-rule:4203"
+      ],
+      "summary": "변액보험계약과 음의 보험부채는 해약환급금준비금 적립대상에서 제외하며, 해당 개정규정은 2026년도 말 결산부터 적용해요.",
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:kiri:234294",
+      "topic": "general",
+      "kind": "assoc",
+      "title": "보험연구원, 「글로벌 보험시장」 창간호 발간",
+      "url": "https://kiri.or.kr/community/materialView.do?bid=234294",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험연구원",
+          "url": "https://kiri.or.kr/community/materialView.do?bid=234294"
+        }
+      ],
+      "itemIds": [
+        "kiri:234294"
+      ],
+      "summary": "보험연구원은 해외 보험시장의 유용한 정보를 제공하기 위해 '글로벌 보험시장'을 창간했으며, 분기 1회 발간할 예정이에요.",
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94780",
+      "topic": "industry",
+      "kind": "press",
+      "title": "이준호 아이에프에이 대표, ‘사람 살리는 금융’ 릴레이 캠페인 참여",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94780",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94780"
+        }
+      ],
+      "itemIds": [
+        "insnews:94780"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94778",
+      "topic": "life",
+      "kind": "press",
+      "title": "노년층 자살률 낮아졌지만 10대·40대는 상승… 생애주기별 예방 필요",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94778",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94778"
+        }
+      ],
+      "itemIds": [
+        "insnews:94778"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94774",
+      "topic": "auto",
+      "kind": "press",
+      "title": "자동차손해배상진흥원, 공제조합 보험사기 대응 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94774",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94774"
+        }
+      ],
+      "itemIds": [
+        "insnews:94774"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94766",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[2027 달라지는 보험제도 ②] 판매수수료 일부 4년 분급… 기본자본비율 규제 도입",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94766",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94766"
+        }
+      ],
+      "itemIds": [
+        "insnews:94766"
+      ],
+      "summary": "2027년 새해부터 새로 체결하는 보장성 보험계약의 판매수수료 일부를 계약 유지 기간에 나눠 지급하는 분급제가 시행돼요. 보험사는 1월 1일부터 손실에 대비해 필요한 자본의 50% 이상을 기본자본으로 보유해야 해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94761",
+      "topic": "general",
+      "kind": "press",
+      "title": "[2027 달라지는 보험제도 ①] 가입한 특약만 담은 ‘맞춤형 약관’ 확대… 놓친 실손보험금도 찾는다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94761",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94761"
+        }
+      ],
+      "itemIds": [
+        "insnews:94761"
+      ],
+      "summary": "2027년 새해부터 가입한 특약만 담은 맞춤형 보험약관이 확대되고, 1분기 중 '실손24' 앱에서 미청구 실손보험금 찾기 서비스가 시작돼요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94756",
+      "topic": "auto",
+      "kind": "press",
+      "title": "자동차보험 도수치료, 내년 선별집중심사 대상 추가",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94756",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94756"
+        }
+      ],
+      "itemIds": [
+        "insnews:94756"
+      ],
+      "summary": "내년 자동차보험으로 청구하는 도수치료가 선별집중심사 대상에 새로 포함돼요. 건강보험심사평가원은 입원과 외래 청구 건을 모두 살필 방침이에요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insweek:73596",
+      "topic": "general",
+      "kind": "press",
+      "title": "한화생명, ‘고객신뢰혁신TF’ 성과공유회 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73596",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73596"
+        }
+      ],
+      "itemIds": [
+        "insweek:73596"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73593",
+      "topic": "general",
+      "kind": "press",
+      "title": "삼성생명, ‘제43회 전국 초등학교 왕중왕전 탁구대회’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73593",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73593"
+        }
+      ],
+      "itemIds": [
+        "insweek:73593"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34778",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험저널 뉴스레터 [2026년 12월 30일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34778",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34778"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34778"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34775",
+      "topic": "industry",
+      "kind": "press",
+      "title": "[4년 분급 준비 이모저모] 시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34775",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34775"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34775"
+      ],
+      "summary": null,
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34772",
+      "topic": "general",
+      "kind": "press",
+      "title": "NH농협손보 차기 대표에 김철회 부사장 내정···‘내부 승진’으로 영업력·조직 안정 방점",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34772",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34772"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230111700002"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34772",
+        "yna:AKR20261230111700002"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34770",
+      "topic": "life",
+      "kind": "press",
+      "title": "종신 보험료 후반 20%로 낮추고 건강·재가요양 넓혔다…NH농협생명 새해 주력 라인업",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34770",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34770"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34770"
+      ],
+      "summary": "오는 1월부터 NH농협생명 종신보험 등에 가입하면 납입 후반부인 제2납입기간에 초기 월 보험료의 20%에서 30%만 내게 돼요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111202",
+      "topic": "industry",
+      "kind": "press",
+      "title": "북미 보험대리점 M&A 둔화…투자 잣대도 달라졌다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111202",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111202"
+        }
+      ],
+      "itemIds": [
+        "fins:111202"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111198",
+      "topic": "auto",
+      "kind": "press",
+      "title": "현대해상, 운전자보험 가입자 변호사 선택권 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111198",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111198"
+        }
+      ],
+      "itemIds": [
+        "fins:111198"
+      ],
+      "summary": "현대해상은 대한변호사협회와 업무협약을 체결해 운전자보험 가입자가 변호사를 선임할 때 직접 선택하거나 추천받을 수 있는 선택권을 확대했어요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:donga:135291036",
+      "topic": "medical",
+      "kind": "press",
+      "title": "3년간 청구 안한 실손보험금 한눈에 확인, 청구 가능해진다",
+      "url": "https://www.donga.com/news/Economy/article/all/20261230/135291036/1",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261230/135291036/1"
+        }
+      ],
+      "itemIds": [
+        "donga:135291036"
+      ],
+      "summary": "내년부터 실손보험 가입자는 최근 3년간 청구하지 않은 실손보험금을 '실손24' 앱에서 확인하고 청구할 수 있어요. 2월부터 키즈풀과 키즈카페도 어린이놀이시설 배상책임보험에 가입해야 해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 5,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:kyobo:19832",
+      "topic": "general",
+      "kind": "insurer",
+      "title": "교보생명, 스테이블코인 활용 보험금 지급 기술 넘어 안정성까지 검증",
+      "url": "https://news.kyobo.com/%ea%b5%90%eb%b3%b4%ec%83%9d%eb%aa%85-%ec%8a%a4%ed%85%8c%ec%9d%b4%eb%b8%94%ec%bd%94%ec%9d%b8-%ed%99%9c%ec%9a%a9-%eb%b3%b4%ed%97%98%ea%b8%88-%ec%a7%80%ea%b8%89/",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "교보생명",
+          "url": "https://news.kyobo.com/%ea%b5%90%eb%b3%b4%ec%83%9d%eb%aa%85-%ec%8a%a4%ed%85%8c%ec%9d%b4%eb%b8%94%ec%bd%94%ec%9d%b8-%ed%99%9c%ec%9a%a9-%eb%b3%b4%ed%97%98%ea%b8%88-%ec%a7%80%ea%b8%89/"
+        }
+      ],
+      "itemIds": [
+        "kyobo:19832"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:kiri:233794",
+      "topic": "medical",
+      "kind": "assoc",
+      "title": "금융감독원·보험연구원, 「실손보험 백서 정책 토론회」 개최",
+      "url": "https://kiri.or.kr/community/materialView.do?bid=233794",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-30",
+      "sources": [
+        {
+          "name": "보험연구원",
+          "url": "https://kiri.or.kr/community/materialView.do?bid=233794"
+        }
+      ],
+      "itemIds": [
+        "kiri:233794"
+      ],
+      "summary": "금융감독원과 보험연구원은 실손보험의 문제점과 사회적 영향을 진단하고 향후 발전방향을 모색하기 위해 실손보험 백서 정책 토론회를 개최했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 1,
       "importanceVersion": 2
     }
   ],
@@ -1019,7 +1480,7 @@
     {
       "source": "fsc-rule",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null,
       "note": null,
       "disabled": false
@@ -1067,7 +1528,7 @@
     {
       "source": "kiri",
       "ok": true,
-      "count": 15,
+      "count": 17,
       "error": null,
       "note": null,
       "disabled": false
@@ -1082,9 +1543,9 @@
     },
     {
       "source": "kyobo",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "ok": true,
+      "count": 2,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -1107,7 +1568,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -1115,7 +1576,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 55,
       "error": null,
       "note": null,
       "disabled": false
@@ -1123,7 +1584,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
@@ -1131,7 +1592,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 55,
       "error": null,
       "note": null,
       "disabled": false
@@ -1147,15 +1608,15 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null,
       "note": null,
       "disabled": false
@@ -1163,7 +1624,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 6,
+      "count": 8,
       "error": null,
       "note": null,
       "disabled": false

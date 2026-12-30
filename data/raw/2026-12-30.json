@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T04:51:24.207Z",
+  "generatedAt": "2026-12-30T13:38:10.218Z",
   "items": [
     {
       "id": "fsc-press:88497",
@@ -2616,13 +2616,7 @@
       "url": "https://www.klia.or.kr/board/2/view.do?boardNo=123879&boardMngNo=2&seq=1",
       "published": "2026-12-30",
       "hints": [],
-      "attachments": [
-        {
-          "name": "261230 (보도자료) 2027년 달라지는 보험제도.pdf",
-          "url": "https://www.klia.or.kr/FileDown.do?fileNo=21800&seq=1",
-          "type": "pdf"
-        }
-      ]
+      "attachments": []
     },
     {
       "id": "klia-press:123877",
@@ -5326,6 +5320,504 @@
       "published": "2026-12-30",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "fsc-rule:4203",
+      "source": "fsc-rule",
+      "title": "｢보험업감독규정｣ 일부개정고시안 규정변경예고",
+      "url": "https://www.fsc.go.kr/po040301/view?noticeId=4203",
+      "published": "2026-12-30",
+      "hints": [
+        "규정변경예고",
+        "법률구분 : 행정규칙",
+        "예고기간 : 2026-12-30 ~ 2027-01-11"
+      ],
+      "attachments": [
+        {
+          "name": "1. [규정변경예고] 공고문(2026-853호) 보험업감독규정 일부개정고시안_F.hwpx",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=1",
+          "type": "hwp"
+        },
+        {
+          "name": "1. [규정변경예고] 공고문(2026-853호) 보험업감독규정 일부개정고시안_F.pdf",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=2",
+          "type": "pdf"
+        },
+        {
+          "name": "2. [개정안] 보험업감독규정 일부개정안_F.hwpx",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=3",
+          "type": "hwp"
+        },
+        {
+          "name": "2. [개정안] 보험업감독규정 일부개정안_F.pdf",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=4",
+          "type": "pdf"
+        },
+        {
+          "name": "3. [개정이유서] 보험업감독규정 일부개정고시안 조문별 재개정이유서_FF.hwpx",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=5",
+          "type": "hwp"
+        },
+        {
+          "name": "3. [개정이유서] 보험업감독규정 일부개정고시안 조문별 재개정이유서_FF.pdf",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=6",
+          "type": "pdf"
+        },
+        {
+          "name": "4. 규제영향분석서 미첨부 확인서(보험업감독규정 일부개정규정안).hwpx",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=7",
+          "type": "hwp"
+        },
+        {
+          "name": "4. 규제영향분석서 미첨부 확인서(보험업감독규정 일부개정규정안).pdf",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=8",
+          "type": "pdf"
+        },
+        {
+          "name": "5. 사전예고기간 단축 확인서(보험업감독규정).hwpx",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=9",
+          "type": "hwp"
+        },
+        {
+          "name": "5. 사전예고기간 단축 확인서(보험업감독규정).pdf",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=RULENOTICE&upperNo=4203&fileTy=ATTACH&fileNo=10",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "kiri:234294",
+      "source": "kiri",
+      "title": "보험연구원, 「글로벌 보험시장」 창간호 발간",
+      "url": "https://kiri.or.kr/community/materialView.do?bid=234294",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": [
+        {
+          "name": "보도자료_26-23_글로벌 보험시장 창간호 발간.pdf",
+          "url": "https://kiri.or.kr/community/boardDownloadFile.do?bid=234294&seq=1",
+          "type": "pdf"
+        },
+        {
+          "name": "글로벌 보험시장 창간호.pdf",
+          "url": "https://kiri.or.kr/community/boardDownloadFile.do?bid=234294&seq=2",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "kiri:233794",
+      "source": "kiri",
+      "title": "금융감독원·보험연구원, 「실손보험 백서 정책 토론회」 개최",
+      "url": "https://kiri.or.kr/community/materialView.do?bid=233794",
+      "published": "2026-12-03",
+      "hints": [],
+      "attachments": [
+        {
+          "name": "보도자료_26-21_실손보험 백서 정책 토론회_실손보험의 과거 현재를 평가하고 지속가능한 발전을 위한 과제 논의F.pdf",
+          "url": "https://kiri.or.kr/community/boardDownloadFile.do?bid=233794&seq=1",
+          "type": "pdf"
+        }
+      ]
+    },
+    {
+      "id": "kyobo:19832",
+      "source": "kyobo",
+      "title": "교보생명, 스테이블코인 활용 보험금 지급 기술 넘어 안정성까지 검증",
+      "url": "https://news.kyobo.com/%ea%b5%90%eb%b3%b4%ec%83%9d%eb%aa%85-%ec%8a%a4%ed%85%8c%ec%9d%b4%eb%b8%94%ec%bd%94%ec%9d%b8-%ed%99%9c%ec%9a%a9-%eb%b3%b4%ed%97%98%ea%b8%88-%ec%a7%80%ea%b8%89/",
+      "published": "2026-12-28",
+      "hints": [
+        "보도자료",
+        "보험금",
+        "스테이블코인",
+        "교보생명",
+        "web3"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "kyobo:19781",
+      "source": "kyobo",
+      "title": "교보생명, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "url": "https://news.kyobo.com/%ec%82%ac%eb%9e%8c-%ec%82%b4%eb%a6%ac%eb%8a%94-%ea%b8%88%ec%9c%b5-%eb%a6%b4%eb%a0%88%ec%9d%b4-%ec%ba%a0%ed%8e%98%ec%9d%b8-%eb%8f%99%ec%b0%b8/",
+      "published": "2026-12-24",
+      "hints": [
+        "회사소식",
+        "보도자료",
+        "꿈도깨비",
+        "희망다솜 장학사업",
+        "포용금융",
+        "1사1교금융교육",
+        "사람 살리는 금융 캠페인"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94781",
+      "source": "insnews",
+      "title": "금융권 AI 에이전트 도입 본격화… 이체·결제부터 단계적 실증",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94781",
+      "published": "2026-12-30",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94780",
+      "source": "insnews",
+      "title": "이준호 아이에프에이 대표, ‘사람 살리는 금융’ 릴레이 캠페인 참여",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94780",
+      "published": "2026-12-30",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94778",
+      "source": "insnews",
+      "title": "노년층 자살률 낮아졌지만 10대·40대는 상승… 생애주기별 예방 필요",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94778",
+      "published": "2026-12-30",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94777",
+      "source": "insnews",
+      "title": "[인사] KB손해보험",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94777",
+      "published": "2026-12-30",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94776",
+      "source": "insnews",
+      "title": "[인사] ABL생명",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94776",
+      "published": "2026-12-30",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94775",
+      "source": "insnews",
+      "title": "[인사] 동양생명",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94775",
+      "published": "2026-12-30",
+      "hints": [
+        "IN PLUS"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94774",
+      "source": "insnews",
+      "title": "자동차손해배상진흥원, 공제조합 보험사기 대응 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94774",
+      "published": "2026-12-30",
+      "hints": [
+        "금융"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94766",
+      "source": "insnews",
+      "title": "[2027 달라지는 보험제도 ②] 판매수수료 일부 4년 분급… 기본자본비율 규제 도입",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94766",
+      "published": "2026-12-30",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94761",
+      "source": "insnews",
+      "title": "[2027 달라지는 보험제도 ①] 가입한 특약만 담은 ‘맞춤형 약관’ 확대… 놓친 실손보험금도 찾는다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94761",
+      "published": "2026-12-30",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94758",
+      "source": "insnews",
+      "title": "하나금융, 지속가능성 공시 확대… AI·자연자본 리스크 관리 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94758",
+      "published": "2026-12-30",
+      "hints": [
+        "은행"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insnews:94756",
+      "source": "insnews",
+      "title": "자동차보험 도수치료, 내년 선별집중심사 대상 추가",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94756",
+      "published": "2026-12-30",
+      "hints": [
+        "보험"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73597",
+      "source": "insweek",
+      "title": "KB손해보험 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73597",
+      "published": "2026-12-30",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73596",
+      "source": "insweek",
+      "title": "한화생명, ‘고객신뢰혁신TF’ 성과공유회 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73596",
+      "published": "2026-12-30",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73595",
+      "source": "insweek",
+      "title": "ABL생명 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73595",
+      "published": "2026-12-30",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73594",
+      "source": "insweek",
+      "title": "동양생명 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73594",
+      "published": "2026-12-30",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insweek:73593",
+      "source": "insweek",
+      "title": "삼성생명, ‘제43회 전국 초등학교 왕중왕전 탁구대회’ 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73593",
+      "published": "2026-12-30",
+      "hints": [
+        "보험가 소식"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34780",
+      "source": "insjournal",
+      "title": "[인사] KB손보",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34780",
+      "published": "2026-12-30",
+      "hints": [
+        "인사·동정"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34778",
+      "source": "insjournal",
+      "title": "보험저널 뉴스레터 [2026년 12월 30일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34778",
+      "published": "2026-12-30",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34777",
+      "source": "insjournal",
+      "title": "[30일 보험주 마감시황] 올해 마지막 거래일 14종목 중 9종목 하락…미래에셋생명만 3.74% 강세",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34777",
+      "published": "2026-12-30",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34776",
+      "source": "insjournal",
+      "title": "[인사] ABL생명",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34776",
+      "published": "2026-12-30",
+      "hints": [
+        "인사·동정"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34775",
+      "source": "insjournal",
+      "title": "[4년 분급 준비 이모저모] 시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34775",
+      "published": "2026-12-30",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34774",
+      "source": "insjournal",
+      "title": "[인사] 동양생명",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34774",
+      "published": "2026-12-30",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34773",
+      "source": "insjournal",
+      "title": "새해 첫 월급부터 7980원 더 뗀다···2027년 국민연금 ‘10% 시대’, 직장인·자영업자 달라지는 혜택은",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34773",
+      "published": "2026-12-30",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34772",
+      "source": "insjournal",
+      "title": "NH농협손보 차기 대표에 김철회 부사장 내정···‘내부 승진’으로 영업력·조직 안정 방점",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34772",
+      "published": "2026-12-30",
+      "hints": [
+        "종합뉴스"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34770",
+      "source": "insjournal",
+      "title": "종신 보험료 후반 20%로 낮추고 건강·재가요양 넓혔다…NH농협생명 새해 주력 라인업",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34770",
+      "published": "2026-12-30",
+      "hints": [
+        "소비자선택"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "insjournal:34769",
+      "source": "insjournal",
+      "title": "[단독] 내년 1월 4년 분급 수수료테이블 나왔다…지급방식만 6가지, GA별 유불리 달라",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34769",
+      "published": "2026-12-30",
+      "hints": [
+        "기획특집&단독"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "fins:111202",
+      "source": "fins",
+      "title": "북미 보험대리점 M&A 둔화…투자 잣대도 달라졌다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111202",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111201",
+      "source": "fins",
+      "title": "[인사] KB손해보험",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111201",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111199",
+      "source": "fins",
+      "title": "[인사] ABL생명",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111199",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111198",
+      "source": "fins",
+      "title": "현대해상, 운전자보험 가입자 변호사 선택권 확대",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111198",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111197",
+      "source": "fins",
+      "title": "[인사] 동양생명",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111197",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "donga:135291036",
+      "source": "donga",
+      "title": "3년간 청구 안한 실손보험금 한눈에 확인, 청구 가능해진다",
+      "url": "https://www.donga.com/news/Economy/article/all/20261230/135291036/1",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "chosun:Q3IYYCMKSRESJARLV34Q6TRPW4",
+      "source": "chosun",
+      "title": "새해부터 보험설계사 수수료 최대 4년에 걸쳐 지급",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/30/Q3IYYCMKSRESJARLV34Q6TRPW4/",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261230160500002",
+      "source": "yna",
+      "title": "[인사] KB손해보험",
+      "url": "https://www.yna.co.kr/view/AKR20261230160500002",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "yna:AKR20261230111700002",
+      "source": "yna",
+      "title": "NH농협손보 차기 대표이사에 김철회 부사장 내정",
+      "url": "https://www.yna.co.kr/view/AKR20261230111700002",
+      "published": "2026-12-30",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5341,7 +5833,7 @@
     {
       "source": "fsc-rule",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null,
       "note": null,
       "disabled": false
@@ -5389,7 +5881,7 @@
     {
       "source": "kiri",
       "ok": true,
-      "count": 15,
+      "count": 17,
       "error": null,
       "note": null,
       "disabled": false
@@ -5404,9 +5896,9 @@
     },
     {
       "source": "kyobo",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://news.kyobo.com/feed/",
+      "ok": true,
+      "count": 2,
+      "error": null,
       "note": null,
       "disabled": false
     },
@@ -5429,7 +5921,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -5437,7 +5929,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 55,
       "error": null,
       "note": null,
       "disabled": false
@@ -5445,7 +5937,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 60,
       "error": null,
       "note": null,
       "disabled": false
@@ -5453,7 +5945,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 55,
       "error": null,
       "note": null,
       "disabled": false
@@ -5469,15 +5961,15 @@
     {
       "source": "donga",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
-      "note": "오늘 보험 기사 없음(읽은 글 50건) / 과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
+      "note": "과거 기사 수집 중단: 동아일보 기사 제목이나 본문을 찾을 수 없습니다.",
       "disabled": false
     },
     {
       "source": "chosun",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null,
       "note": null,
       "disabled": false
@@ -5485,7 +5977,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 6,
+      "count": 8,
       "error": null,
       "note": null,
       "disabled": false

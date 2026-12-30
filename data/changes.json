@@ -579,6 +579,28 @@
     "firstSeen": "2026-12-29"
   },
   {
+    "id": "c:donga:135291036:ai",
+    "category": "medical",
+    "title": "미청구 실손보험금 조회 및 청구 가능",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년부터",
+    "quote": "내년부터 실손보험 가입자는 최근 3년간 청구하지 않은 실손보험금을 ‘실손24’ 애플리케이션에서 확인하고 청구할 수 있게 된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261230/135291036/1"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
     "id": "c:fins:111194:ai",
     "category": "auto",
     "title": "자동차보험 도수치료 선별집중심사 대상 포함",
@@ -601,6 +623,28 @@
     "firstSeen": "2026-12-30"
   },
   {
+    "id": "c:fsc-rule:4203:notice",
+    "category": "general",
+    "title": "｢보험업감독규정｣ 일부개정고시안 규정변경예고",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "예고기간 ~1.11",
+    "quote": "예고기간 : 2026-12-30 ~ 2027-01-11",
+    "status": "proposed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "금융위원회 입법·규정변경예고",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4203"
+      }
+    ],
+    "origin": "rule",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
     "id": "c:insjournal:34765:ai",
     "category": "general",
     "title": "판매수수료 분급제도 2027년 1월 1일 시행",
@@ -616,6 +660,50 @@
       {
         "name": "보험저널",
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34765"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "c:insnews:94756:ai",
+    "category": "auto",
+    "title": "내년 자동차보험 선별집중심사 도수치료 추가",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "내년 자동차보험으로 청구하는 도수치료가 선별집중심사 대상에 새로 포함된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94756"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "c:insnews:94761:ai",
+    "category": "general",
+    "title": "2027년 달라지는 보험 제도 및 의무보험 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2027년",
+    "quote": "2027년 새해부터 가입한 특약만 담은 맞춤형 보험약관이 확대되고, 최근 3년간 청구하지 않은 실손의료보험금을 앱(App)에서 확인할 수 있게 된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "한국보험신문",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94761"
       }
     ],
     "origin": "ai",
