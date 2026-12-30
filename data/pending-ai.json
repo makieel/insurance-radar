@@ -1,1 +1,184 @@
-[]
+[
+  {
+    "type": "summary",
+    "id": "g:fsc-press:88497",
+    "url": "https://www.fsc.go.kr/no010101/88497",
+    "date": "2026-12-30",
+    "source": "fsc-press"
+  },
+  {
+    "type": "summary",
+    "id": "g:klia-press:123879",
+    "url": "https://www.klia.or.kr/board/2/view.do?boardNo=123879&boardMngNo=2&seq=1",
+    "date": "2026-12-30",
+    "source": "klia-press"
+  },
+  {
+    "type": "summary",
+    "id": "g:hanwha:3595",
+    "url": "https://company.hanwhalife.com/ko/about/company-overview/newsroom/press/3595",
+    "date": "2026-12-30",
+    "source": "hanwha"
+  },
+  {
+    "type": "summary",
+    "id": "g:insnews:94751",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94751",
+    "date": "2026-12-30",
+    "source": "insnews"
+  },
+  {
+    "type": "summary",
+    "id": "g:insnews:94753",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94753",
+    "date": "2026-12-30",
+    "source": "insnews"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34765",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34765",
+    "date": "2026-12-30",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34760",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34760",
+    "date": "2026-12-30",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34754",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34754",
+    "date": "2026-12-30",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:111188",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111188",
+    "date": "2026-12-30",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:111182",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111182",
+    "date": "2026-12-30",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:chosun:G44TMMBVGQ3TMODFGI3GEOLGGY",
+    "url": "https://www.chosun.com/economy/economy_general/2026/12/30/G44TMMBVGQ3TMODFGI3GEOLGGY/",
+    "date": "2026-12-30",
+    "source": "chosun"
+  },
+  {
+    "type": "summary",
+    "id": "g:yna:AKR20261230071800002",
+    "url": "https://www.yna.co.kr/view/AKR20261230071800002",
+    "date": "2026-12-30",
+    "source": "yna"
+  },
+  {
+    "type": "summary",
+    "id": "g:yna:AKR20261230066300002",
+    "url": "https://www.yna.co.kr/view/AKR20261230066300002",
+    "date": "2026-12-30",
+    "source": "yna"
+  },
+  {
+    "type": "summary",
+    "id": "g:yna:AKR20261230048800064",
+    "url": "https://www.yna.co.kr/view/AKR20261230048800064",
+    "date": "2026-12-30",
+    "source": "yna"
+  },
+  {
+    "type": "summary",
+    "id": "g:insnews:94754",
+    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94754",
+    "date": "2026-12-30",
+    "source": "insnews"
+  },
+  {
+    "type": "summary",
+    "id": "g:insweek:73591",
+    "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73591",
+    "date": "2026-12-30",
+    "source": "insweek"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34761",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34761",
+    "date": "2026-12-30",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34755",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34755",
+    "date": "2026-12-30",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:insjournal:34747",
+    "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34747",
+    "date": "2026-12-30",
+    "source": "insjournal"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:111194",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111194",
+    "date": "2026-12-30",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:111192",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111192",
+    "date": "2026-12-30",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:111186",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111186",
+    "date": "2026-12-30",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:fins:111179",
+    "url": "http://www.fins.co.kr/news/articleView.html?idxno=111179",
+    "date": "2026-12-30",
+    "source": "fins"
+  },
+  {
+    "type": "summary",
+    "id": "g:chosun:GIZGEM3FMQ3GIODFGQYWGYJXHE",
+    "url": "https://www.chosun.com/economy/stock-finance/2026/12/30/GIZGEM3FMQ3GIODFGQYWGYJXHE/",
+    "date": "2026-12-30",
+    "source": "chosun"
+  },
+  {
+    "type": "summary",
+    "id": "g:chosun:PEAPEQWYXVB5THCNYAYGYZJ2WI",
+    "url": "https://www.chosun.com/economy/stock-finance/2026/12/30/PEAPEQWYXVB5THCNYAYGYZJ2WI/",
+    "date": "2026-12-30",
+    "source": "chosun"
+  },
+  {
+    "type": "summary",
+    "id": "g:yna:AKR20261230059000530",
+    "url": "https://www.yna.co.kr/view/AKR20261230059000530",
+    "date": "2026-12-30",
+    "source": "yna"
+  }
+]

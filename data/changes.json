@@ -535,6 +535,28 @@
     "firstSeen": "2026-10-25"
   },
   {
+    "id": "c:klia-press:123879:2027-01-01",
+    "category": "general",
+    "title": "2027년 달라지는 보험제도",
+    "when": "exact",
+    "date": "2027-01-01",
+    "period": null,
+    "phrase": "’27.1.1.",
+    "quote": "❶ (판매수수료 분급제도 시행) 설계사 판매수수료의 일부를 계약이 유지되는 동안 나누어 지급하여, 가입 이후에도 꾸준한 계약관리를 유도함 (’27.1.1.) ❷ (보험사기 관련 제재 강화) 보험사기 전력자 등의 보험모집 방지를 위해 보험설계사 등의 등록 결격사유를 확대하고 등록취소 절차를 간소화함 (’27.3.9.) - 2 - 3. 보험회사의 재무건전성과",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "생명보험협회",
+        "url": "https://www.klia.or.kr/board/2/view.do?boardNo=123879&boardMngNo=2&seq=1"
+      }
+    ],
+    "origin": "rule",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
     "id": "c:fsc-press:88488:2026-12-31",
     "category": "general",
     "title": "상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과",
@@ -555,6 +577,116 @@
     "origin": "rule",
     "rate": null,
     "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "c:fins:111194:ai",
+    "category": "auto",
+    "title": "자동차보험 도수치료 선별집중심사 대상 포함",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년부터",
+    "quote": "내년부터 자동차보험 도수치료가 건강보험심사평가원의 선별집중심사 대상에 포함된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111194"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "c:insjournal:34765:ai",
+    "category": "general",
+    "title": "판매수수료 분급제도 2027년 1월 1일 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "2027년 1월 1일",
+    "quote": "보험계약 초기에 집중 지급되던 판매수수료를 계약 유지 기간에 걸쳐 최대 7년간 나눠 주는 ‘판매수수료 분급제도’가 2027년 1월 1일 본격 시행된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34765"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "c:klia-press:123879:2026-12-30",
+    "category": "general",
+    "title": "2027년 달라지는 보험제도",
+    "when": "exact",
+    "date": "2026-12-30",
+    "period": null,
+    "phrase": "2026.12.30.",
+    "quote": "- 1 - 2027년 달라지는 보험 제도 보 도 자 료 배포 시부터 보도가능 작성부서 생명보험협회 홍보부 손해보험협회 홍보부 책 임 자 부장 양재섭 (☏ 2262-6506) 부장 박상조 (☏ 3702-8651) 담 당 자 팀장 이 훈 (☏ 2262-6636) 팀장 송인호 (☏ 3702-8582) 배 포 일 2026.12.30.(수) 배포부서 생명보험협회 홍",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "생명보험협회",
+        "url": "https://www.klia.or.kr/board/2/view.do?boardNo=123879&boardMngNo=2&seq=1"
+      }
+    ],
+    "origin": "rule",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "c:yna:AKR20261230048800064:ai",
+    "category": "general",
+    "title": "괴산군, 농작물재해보험 농민 자부담률 인하",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "내년",
+    "quote": "군은 그동안 보험료의 90%를 국비와 지방비로 지원해 왔는데 내년에는 군비 4억원을 추가해 농민 자부담률을 10%에서 약 7.5%로 낮춘다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261230048800064"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "c:yna:AKR20261230066300002:ai",
+    "category": "general",
+    "title": "새해부터 미청구 실손보험금 조회 및 의무보험 확대",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월 1일부터",
+    "quote": "내년 1월 1일부터는 설계사에게 보험계약 체결 초기에 집중적으로 지급하던 수수료의 일부를 계약이 유지되는 동안 나눠 지급한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-30",
+    "sources": [
+      {
+        "name": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261230066300002"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-30"
   },
   {
     "id": "c:donga:135284617:ai",
