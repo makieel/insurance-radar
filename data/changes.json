@@ -601,6 +601,28 @@
     "firstSeen": "2026-12-29"
   },
   {
+    "id": "c:insjournal:34795:ai",
+    "category": "life",
+    "title": "농협손보, 건강보험 가입연령 확대 및 누수 면책 폐지",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1월부터",
+    "quote": "보험저널 NH농협손해보험은 1월부터 무사고 전환 15년 할인을 적용하는 ‘NH 5.N.5 굿플러스 건강보험’의 최대 가입 연령을 기존 40세에서 60세로 확대한다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-31",
+    "sources": [
+      {
+        "name": "보험저널",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34795"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-31"
+  },
+  {
     "id": "c:donga:135291036:ai",
     "category": "medical",
     "title": "미청구 실손보험금 조회 및 청구 가능",

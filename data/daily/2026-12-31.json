@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T04:55:36.538Z",
+  "generatedAt": "2026-12-31T13:52:07.354Z",
   "groups": [
     {
       "id": "g:insjournal:34794",
@@ -659,31 +659,444 @@
       "relevanceBy": "ai",
       "importance": 2,
       "importanceVersion": 2
+    },
+    {
+      "id": "g:insnews:94740",
+      "topic": "general",
+      "kind": "press",
+      "title": "[2027 신년사/하태경 보험연수원 원장] “2027년 독립경영의 원년, 글로벌 AI 보험연수원으로 도약하겠습니다”(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94740",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94740"
+        }
+      ],
+      "itemIds": [
+        "insnews:94740"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94772",
+      "topic": "general",
+      "kind": "press",
+      "title": "[2027 신년사/이병래 손해보험협회 회장] “거센 변화의 파도 넘어 미래 경쟁력 확보”(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94772",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94772"
+        }
+      ],
+      "itemIds": [
+        "insnews:94772"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94795",
+      "topic": "life",
+      "kind": "press",
+      "title": "[2027 신년사/김철주 생명보험협회 회장] “신뢰와 혁신으로 생명보험 산업의 새로운 도약을”(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94795",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94795"
+        }
+      ],
+      "itemIds": [
+        "insnews:94795"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94801",
+      "topic": "industry",
+      "kind": "press",
+      "title": "롯데손보, 90% 무상감자 주총 승인… 자본금 2793억원 감소",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94801",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94801"
+        },
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73603"
+        }
+      ],
+      "itemIds": [
+        "insnews:94801",
+        "insweek:73603"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insnews:94799",
+      "topic": "general",
+      "kind": "press",
+      "title": "한은·예보 등 6개 기관 노조 광화문 집결… 지방이전 철회 촉구",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94799",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "한국보험신문",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94799"
+        }
+      ],
+      "itemIds": [
+        "insnews:94799"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insweek:73600",
+      "topic": "general",
+      "kind": "press",
+      "title": "교보생명, 저소득 다문화가정 겨울나기 물품 지원",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73600",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험신보",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73600"
+        }
+      ],
+      "itemIds": [
+        "insweek:73600"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34804",
+      "topic": "life",
+      "kind": "press",
+      "title": "DB손보, 간병인 하루 최대 20만원씩 365일…새해 간병·요양, '가족돌봄’ 강화",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34804",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34804"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34804"
+      ],
+      "summary": "DB손해보험은 간병인 사용일당을 상해와 질병 모두 하루 최대 20만원씩 365일까지 지급하며, 고당지 간편과 초경증 상품의 보험료를 약 4% 낮췄어요. 또한 80세 만기 시 병력과 관계없이 무심사로 100세까지 연장할 수 있는 만기연장 플랜을 도입했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34803",
+      "topic": "general",
+      "kind": "press",
+      "title": "보험저널 뉴스레터 [2026년 12월 31일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34803",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34803"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34803"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34801",
+      "topic": "general",
+      "kind": "press",
+      "title": "메리츠화재, ‘5.10.5’ 연만기 암진단비 초기 보험료 83% 낮아…뇌·심 후유장해 최대 5000만원",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34801",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34801"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34801"
+      ],
+      "summary": "메리츠화재는 건강고지 상품 '5.10.5'에 15~70세가 가입할 수 있는 연만기 갱신형을 추가해 주요 진단비의 초기 보험료를 대폭 낮췄어요. 또한 편마비, 치매, 인공심박동기 영구삽입 등을 보장하는 뇌·심장질환 2대 후유장해 담보를 최대 5000만원까지 선보였어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34800",
+      "topic": "medical",
+      "kind": "press",
+      "title": "삼성화재, ‘반복 치료비’에 초점…비급여 암 연 최대 1억5000만원·투석 월 50만원",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34800",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34800"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34800"
+      ],
+      "summary": "삼성화재는 비급여 암 통합치료비를 2개 담보 합산 연간 최대 1억5000만원까지 보장하고, 무릎 연골 줄기세포치료를 매년 반복 보장하는 근골격계 치료비 담보를 선보였어요. 유병자 상품 '당당한 새로고침'에는 최대 90세까지 가입해 110세까지 보장받는 연만기형을 추가했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34799",
+      "topic": "auto",
+      "kind": "press",
+      "title": "똑같이 50km 견인해도 추가요금 ‘0원·8만8000원’…새해 강추위 앞두고 챙길 '자동차보험' 특약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34799",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34799"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34799"
+      ],
+      "summary": "겨울철 한파와 빙판길로 인한 장거리 견인 시 현대해상 하이카서비스 확장 특약 등은 추가 요금 부담을 줄여줘요. 손해보험업계의 겨울철 긴급출동 중 배터리 충전이 59.3%를 차지해 사전 점검이 필요해요.",
+      "relevance": "high",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34798",
+      "topic": "life",
+      "kind": "press",
+      "title": "금융위 \"1250% 평균 아닌 상한\" 지시에 4년 분급 수수료 최대 300%p 축소 우려 … 새 지급안 1월 6일이후 나온다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34798",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34798"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34798"
+      ],
+      "summary": "금융위원회가 계약체결비용 1250%를 최대치로 적용하고 전년 대비 증액을 제한하면서 보험사들의 판매수수료 총량이 200~300%p가량 줄어들 우려가 나오고 있어요. 이에 따라 일부 보험사는 기존 수수료 지급안을 철회하고 재산정에 나서 통보 시점이 지연될 것으로 보여요.",
+      "relevance": "medium",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": 4,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:insjournal:34797",
+      "topic": "industry",
+      "kind": "press",
+      "title": "4년 분급 맞는 보험설계사…새해 프리랜서 원천세 인하에도 수수료 원천징수율은 ‘3.3%’ 유지",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34797",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34797"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34797"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:insjournal:34795",
+      "topic": "general",
+      "kind": "press",
+      "title": "NH농협손보, ‘무사고 전환 15년 할인’ 가입연령 40→60세…누수 4종 90일 면책 없앴다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34795",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험저널",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34795"
+        }
+      ],
+      "itemIds": [
+        "insjournal:34795"
+      ],
+      "summary": "NH농협손해보험은 무사고 전환 15년 할인의 최대 가입 연령을 60세로 확대하고 비급여 암·순환계 통합치료비 등 신규 특약 8종을 추가했어요. 가정종합보험의 주택 누수 관련 핵심 담보 4종은 90일 면책기간을 없애 가입 즉시 보장해요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 3,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111225",
+      "topic": "general",
+      "kind": "press",
+      "title": "롯데손보 무상감자 확정…다음 관문은 유상증자(종합)",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111225",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111225"
+        }
+      ],
+      "itemIds": [
+        "fins:111225"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111224",
+      "topic": "general",
+      "kind": "press",
+      "title": "롯데손보, 10대 1 무상감자 확정…재무건전성 개선 추진",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111224",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111224"
+        }
+      ],
+      "itemIds": [
+        "fins:111224"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:yna:AKR20261231141900002",
+      "topic": "general",
+      "kind": "press",
+      "title": "롯데손보, 임시주총서 무상감자 승인…재무구조 개선",
+      "url": "https://www.yna.co.kr/view/AKR20261231141900002",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231141900002"
+        }
+      ],
+      "itemIds": [
+        "yna:AKR20261231141900002"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": true,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
     }
   ],
   "status": [
     {
       "source": "fsc-press",
-      "ok": true,
+      "ok": false,
       "count": 61,
-      "error": null,
-      "note": "RSS 점검 중(404) → 목록 페이지로 수집 / 과거 기사 수집 중단: 과거 기사 수집 제한 시간에 도달했습니다.",
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
       "source": "fsc-rule",
-      "ok": true,
+      "ok": false,
       "count": 10,
-      "error": null,
-      "note": null,
+      "error": "fetch failed",
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
       "source": "fss-press",
       "ok": true,
-      "count": 10,
+      "count": 88,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -691,7 +1104,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -699,7 +1112,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "note": null,
+      "note": "과거 기사 수집 중단: fetch failed",
       "disabled": false
     },
     {
@@ -713,9 +1126,9 @@
     {
       "source": "klia-press",
       "ok": true,
-      "count": 10,
+      "count": 14,
       "error": null,
-      "note": null,
+      "note": "과거 기사 채우기 완료: 정부·협회",
       "disabled": false
     },
     {
@@ -761,7 +1174,7 @@
     {
       "source": "insnews",
       "ok": true,
-      "count": 50,
+      "count": 61,
       "error": null,
       "note": null,
       "disabled": false
@@ -769,7 +1182,7 @@
     {
       "source": "insweek",
       "ok": true,
-      "count": 50,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
@@ -777,7 +1190,7 @@
     {
       "source": "insjournal",
       "ok": true,
-      "count": 50,
+      "count": 59,
       "error": null,
       "note": null,
       "disabled": false
@@ -785,7 +1198,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 54,
       "error": null,
       "note": null,
       "disabled": false
@@ -809,7 +1222,7 @@
     {
       "source": "chosun",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null,
       "note": null,
       "disabled": false
@@ -817,7 +1230,7 @@
     {
       "source": "yna",
       "ok": true,
-      "count": 8,
+      "count": 10,
       "error": null,
       "note": null,
       "disabled": false
