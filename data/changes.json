@@ -557,6 +557,28 @@
     "firstSeen": "2026-12-30"
   },
   {
+    "id": "c:fins:111217:ai",
+    "category": "medical",
+    "title": "필수의료 배상보험 지원 확대 및 형사특례 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "5월 27일부터",
+    "quote": "내년 5월 27일부터는 의료사고에 따른 의료진의 형사부담을 완화하기 위한 제도도 시행된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2026-12-31",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111217"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2026-12-31"
+  },
+  {
     "id": "c:fsc-press:88488:2026-12-31",
     "category": "general",
     "title": "상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과",
