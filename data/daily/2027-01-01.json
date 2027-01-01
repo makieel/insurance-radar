@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T05:16:16.016Z",
+  "generatedAt": "2027-01-01T14:28:13.332Z",
   "groups": [
     {
       "id": "g:insnews:94789",
@@ -73,6 +73,54 @@
       "relevanceBy": "ai",
       "importance": null,
       "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111227",
+      "topic": "life",
+      "kind": "press",
+      "title": "TV 속 의사의 경고…보험은 얼마나 들어야 할까",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111227",
+      "published": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111227"
+        }
+      ],
+      "itemIds": [
+        "fins:111227"
+      ],
+      "summary": "보험의 우선순위는 질병에 대한 두려움의 크기가 아니라 사고 발생 시 감당해야 할 경제적 손실을 기준으로 판단해야 해요. 암보험의 적정 가입금액은 치료비와 소득 감소, 간병비 등을 종합적으로 고려해야 해요. 지나치게 많은 보험에 가입했다가 중도 해지하면 보장을 받기 어려우므로 기존 계약으로 위험에 대비할 수 있는지 확인하는 것이 우선이에요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
+    },
+    {
+      "id": "g:fins:111226",
+      "topic": "life",
+      "kind": "press",
+      "title": "[질병이 바뀐다, 보험은④·끝] 80세 이상 3명 중 1명 장기요양 인정…여성은 40% 육박",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111226",
+      "published": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111226"
+        }
+      ],
+      "itemIds": [
+        "fins:111226"
+      ],
+      "summary": "2025년 65세 이상 의료보장 적용인구 중 장기요양인정자 비중은 10.9%로 집계되었어요. 80세 이상의 장기요양 인정 비중은 32.9%로 상승했으며, 특히 80세 이상 여성의 장기요양 인정 비중은 40%에 육박했어요. 65세 이상 전체 고령층에서도 여성의 장기요양 인정 비중이 남성의 두 배에 달했어요.",
+      "relevance": "medium",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": 2,
+      "importanceVersion": 2
     }
   ],
   "status": [
@@ -199,7 +247,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false

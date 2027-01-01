@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T05:16:16.016Z",
+  "generatedAt": "2027-01-01T14:28:13.332Z",
   "items": [
     {
       "id": "fsc-press:88497",
@@ -5298,6 +5298,24 @@
       "published": "2026-12-31",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "fins:111227",
+      "source": "fins",
+      "title": "TV 속 의사의 경고…보험은 얼마나 들어야 할까",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111227",
+      "published": "2027-01-01",
+      "hints": [],
+      "attachments": []
+    },
+    {
+      "id": "fins:111226",
+      "source": "fins",
+      "title": "[질병이 바뀐다, 보험은④·끝] 80세 이상 3명 중 1명 장기요양 인정…여성은 40% 육박",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111226",
+      "published": "2027-01-01",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5425,7 +5443,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 52,
       "error": null,
       "note": null,
       "disabled": false
