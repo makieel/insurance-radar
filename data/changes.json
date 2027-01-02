@@ -149,6 +149,50 @@
     "firstSeen": "2026-12-29"
   },
   {
+    "id": "c:fins:111220:ai",
+    "category": "life",
+    "title": "보험 판매수수료 4년 분급제 시행",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "올해부터",
+    "quote": "지난해 가입 7년 시점에 해약환급률이 100%에 도달하는 종신보험, 이른바 ‘700종신’의 판매가 중단된 데 이어 올해부터 보험 판매수수료 4년 분급제가 시행된다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2027-01-02",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111220"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2027-01-02"
+  },
+  {
+    "id": "c:fins:111229:ai",
+    "category": "medical",
+    "title": "희귀질환 77개 산정특례 추가 적용 및 민영보험 보장",
+    "when": "phrase",
+    "date": null,
+    "period": null,
+    "phrase": "1일부터",
+    "quote": "보건복지부는 이달 1일부터 다발-계통 위축 등 77개 희귀질환에 건강보험 산정특례를 추가 적용했다.",
+    "status": "confirmed",
+    "past": false,
+    "announced": "2027-01-02",
+    "sources": [
+      {
+        "name": "보험매일",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111229"
+      }
+    ],
+    "origin": "ai",
+    "rate": null,
+    "firstSeen": "2027-01-02"
+  },
+  {
     "id": "c:fsc-press:88081:2027-01-01",
     "category": "general",
     "title": "계리가정보고서 도입 등 ｢보험업감독규정｣ 개정안 금융위원회 의결",
