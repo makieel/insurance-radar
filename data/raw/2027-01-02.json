@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T04:46:24.664Z",
+  "generatedAt": "2027-01-02T12:58:44.301Z",
   "items": [
     {
       "id": "fsc-press:88497",
@@ -5307,6 +5307,15 @@
       "published": "2026-12-31",
       "hints": [],
       "attachments": []
+    },
+    {
+      "id": "fins:111232",
+      "source": "fins",
+      "title": "[보험, 그 별난 이야기] 130년 전, 조선의 소도 보험에 들었다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111232",
+      "published": "2027-01-02",
+      "hints": [],
+      "attachments": []
     }
   ],
   "rates": [],
@@ -5434,7 +5443,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
       "note": null,
       "disabled": false

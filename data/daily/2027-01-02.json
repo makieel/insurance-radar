@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T04:46:24.664Z",
+  "generatedAt": "2027-01-02T12:58:44.301Z",
   "groups": [
     {
       "id": "g:insjournal:34806",
@@ -90,6 +90,30 @@
       ],
       "itemIds": [
         "chosun:G4ZTOMBSMNTGEMRQMZQWEZBYHA"
+      ],
+      "summary": null,
+      "relevance": "low",
+      "important": false,
+      "relevanceBy": "ai",
+      "importance": null,
+      "importanceVersion": null
+    },
+    {
+      "id": "g:fins:111232",
+      "topic": "general",
+      "kind": "press",
+      "title": "[보험, 그 별난 이야기] 130년 전, 조선의 소도 보험에 들었다",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=111232",
+      "published": "2027-01-02",
+      "firstSeen": "2027-01-02",
+      "sources": [
+        {
+          "name": "보험매일",
+          "url": "http://www.fins.co.kr/news/articleView.html?idxno=111232"
+        }
+      ],
+      "itemIds": [
+        "fins:111232"
       ],
       "summary": null,
       "relevance": "low",
@@ -223,7 +247,7 @@
     {
       "source": "fins",
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
       "note": null,
       "disabled": false
